@@ -1,12 +1,2202 @@
-{
-  "questionEnglish": "Which movement was started to protect trees from being cut down by embracing them?",
-  "questionOdia": "ଗଛଗୁଡ଼ିକୁ କୁଣ୍ଢାଇ ଧରି କାଟିବାରୁ ରକ୍ଷା କରିବା ପାଇଁ କେଉଁ ଆନ୍ଦୋଳନ ଆରମ୍ଭ ହୋଇଥିଲା?",
-  "options": [
-    "Chipko Movement",
-    "Silent Valley Movement",
-    "Narmada Bachao Andolan",
-    "Bhoodan Movement"
-  ],
-  "answer": "Chipko Movement",
-  "explanation": "The Chipko Movement involved villagers embracing trees to prevent their cutting and protect forest resources."
-}
+[
+  {
+    "question": "What is a clause?",
+    "options": [
+      "A group of words forming part of a sentence with its own subject and predicate",
+      "A list of adjectives without verbs",
+      "A sentence ending with an exclamation mark",
+      "Any single word in a dictionary"
+    ],
+    "answer": "A group of words forming part of a sentence with its own subject and predicate",
+    "explanation": "Chapter VII defines a clause as a group of words forming part of a longer sentence with its own subject and predicate."
+  },
+  {
+    "question": "What type of sentence contains only one clause?",
+    "options": [
+      "Complex sentence",
+      "Simple sentence",
+      "Compound sentence",
+      "Fragmented sentence"
+    ],
+    "answer": "Simple sentence",
+    "explanation": "Single-clause sentences are simple sentences."
+  },
+  {
+    "question": "Which three types of subordinate clauses are listed in Chapter VII?",
+    "options": [
+      "Active, passive, and finite clauses",
+      "Declarative, interrogative, and imperative clauses",
+      "Noun clauses, relative (adjective) clauses, and adverb clauses",
+      "Main, coordinate, and parenthetic clauses"
+    ],
+    "answer": "Noun clauses, relative (adjective) clauses, and adverb clauses",
+    "explanation": "Chapter VII identifies noun clauses, relative/adjective clauses, and adverb clauses as the three subordinate types."
+  },
+  {
+    "question": "In 'Everybody in the family went to the cinema but Mohan stayed at home', what is 'but Mohan stayed at home'?",
+    "options": [
+      "A noun clause",
+      "A relative clause",
+      "A non-finite phrase",
+      "A coordinate main clause"
+    ],
+    "answer": "A coordinate main clause",
+    "explanation": "Both parts are independent and joined by the coordinating conjunction 'but'."
+  },
+  {
+    "question": "In 'Mohan stayed at home when everyone else was at the cinema', what is 'when everyone else was at the cinema'?",
+    "options": [
+      "A subordinate clause",
+      "A coordinate main clause",
+      "A simple sentence",
+      "An interjection"
+    ],
+    "answer": "A subordinate clause",
+    "explanation": "It cannot stand alone and depends on the main clause 'Mohan stayed at home'."
+  },
+  {
+    "question": "In 'He posted the letter after sealing it', 'after sealing it' is a:",
+    "options": [
+      "relative clause",
+      "non-finite clause",
+      "noun clause in apposition",
+      "coordinate main clause"
+    ],
+    "answer": "non-finite clause",
+    "explanation": "It contains the non-finite verb form 'sealing'."
+  },
+  {
+    "question": "In 'He posted the letter after he had sealed it', 'after he had sealed it' is a:",
+    "options": [
+      "coordinate main clause",
+      "simple sentence",
+      "finite subordinate clause",
+      "noun clause"
+    ],
+    "answer": "finite subordinate clause",
+    "explanation": "'Had' carries past tense, making it a finite subordinate clause."
+  },
+  {
+    "question": "Which words usually introduce a noun clause in Chapter VII?",
+    "options": [
+      "only adverbs of place",
+      "only coordinating conjunctions",
+      "only prepositions",
+      "wh-words, if, or that"
+    ],
+    "answer": "wh-words, if, or that",
+    "explanation": "Chapter VII states that a noun clause usually begins with a wh-word, if, or that (sometimes hidden)."
+  },
+  {
+    "question": "In 'What he says is correct', how does the noun clause 'What he says' function?",
+    "options": [
+      "As the subject of the sentence",
+      "As a relative modifier",
+      "In apposition to a noun",
+      "As the object of a preposition"
+    ],
+    "answer": "As the subject of the sentence",
+    "explanation": "'What he says' is the subject of the verb 'is'."
+  },
+  {
+    "question": "In 'That his father has come home is true', what is the grammatical role of 'That his father has come home'?",
+    "options": [
+      "Adverb clause",
+      "Subject of the sentence",
+      "Coordinate clause",
+      "Object of a preposition"
+    ],
+    "answer": "Subject of the sentence",
+    "explanation": "The noun clause serves as the subject of 'is true'."
+  },
+  {
+    "question": "In 'Radha said that she was happy', 'that she was happy' works as:",
+    "options": [
+      "the subject of the sentence",
+      "a relative clause",
+      "the object of a transitive verb",
+      "an adverb of time"
+    ],
+    "answer": "the object of a transitive verb",
+    "explanation": "It is the object of the transitive verb 'said'."
+  },
+  {
+    "question": "In 'The difficulty was how we would arrange the fund', 'how we would arrange the fund' functions as:",
+    "options": [
+      "an adverb of place",
+      "a coordinate main clause",
+      "a relative clause",
+      "a complement of a verb of incomplete predication"
+    ],
+    "answer": "a complement of a verb of incomplete predication",
+    "explanation": "It completes the linking verb 'was'."
+  },
+  {
+    "question": "In 'You should pay attention to what I say', 'what I say' works as:",
+    "options": [
+      "the object of a preposition",
+      "a relative clause",
+      "a subject complement",
+      "a coordinate main clause"
+    ],
+    "answer": "the object of a preposition",
+    "explanation": "It follows and is governed by the preposition 'to'."
+  },
+  {
+    "question": "In 'The news that his father has come is true', 'that his father has come' is:",
+    "options": [
+      "an adverb clause of reason",
+      "in apposition to the noun phrase 'the news'",
+      "a non-finite participle",
+      "a coordinate clause"
+    ],
+    "answer": "in apposition to the noun phrase 'the news'",
+    "explanation": "It explains/identifies the noun phrase 'the news'."
+  },
+  {
+    "question": "In 'It is true that his father has come', 'that his father has come' is:",
+    "options": [
+      "a relative clause",
+      "an object of 'is'",
+      "in apposition to the subject 'it'",
+      "a coordinate clause"
+    ],
+    "answer": "in apposition to the subject 'it'",
+    "explanation": "Chapter VII notes that in 'It is true that...', the clause is in apposition to 'it'."
+  },
+  {
+    "question": "In 'Ajay remembers that it was a Friday', 'that it was a Friday' is a:",
+    "options": [
+      "phrase functioning as subject",
+      "pronoun",
+      "prepositional phrase",
+      "clause functioning as object"
+    ],
+    "answer": "clause functioning as object",
+    "explanation": "Chapter VII contrasts 'that it was a Friday' (clause) with 'the Independence Day' (phrase) and 'it' (pronoun)."
+  },
+  {
+    "question": "Why are relative clauses also called adjective clauses?",
+    "options": [
+      "Because they modify nouns like adjectives",
+      "Because they replace main verbs",
+      "Because they never contain verbs",
+      "Because they always start with 'because'"
+    ],
+    "answer": "Because they modify nouns like adjectives",
+    "explanation": "Relative clauses qualify or describe nouns/pronouns that precede them."
+  },
+  {
+    "question": "Which pronouns commonly introduce relative clauses?",
+    "options": [
+      "and, but, or, so",
+      "who, whom, which, that, whose",
+      "if, whether",
+      "although, though, unless"
+    ],
+    "answer": "who, whom, which, that, whose",
+    "explanation": "Chapter VII lists who, whom, which, that, whose, etc. as relative pronouns."
+  },
+  {
+    "question": "When can a relative pronoun be dropped in a defining relative clause?",
+    "options": [
+      "Never under any circumstances",
+      "After a comma in all cases",
+      "When it is the object of the verb in the relative clause",
+      "When it is a non-defining clause"
+    ],
+    "answer": "When it is the object of the verb in the relative clause",
+    "explanation": "Example: 'I have already read the book you gave me' omits 'which/that'."
+  },
+  {
+    "question": "What is a defining (identifying) relative clause?",
+    "options": [
+      "A coordinating clause joined by 'but'",
+      "A clause that stands alone as a sentence",
+      "An optional clause that always takes 'that'",
+      "An essential clause that restricts/identifies the noun before it"
+    ],
+    "answer": "An essential clause that restricts/identifies the noun before it",
+    "explanation": "It is necessary to specify which person or thing is meant."
+  },
+  {
+    "question": "What is a non-defining (non-identifying) relative clause?",
+    "options": [
+      "An extra-information clause set off by commas",
+      "A clause that must use 'that'",
+      "A clause after 'anybody' or 'something'",
+      "A clause whose pronoun can be dropped"
+    ],
+    "answer": "An extra-information clause set off by commas",
+    "explanation": "It adds extra information and is separated by commas."
+  },
+  {
+    "question": "Can a non-defining relative clause use the relative pronoun 'that'?",
+    "options": [
+      "Only in questions",
+      "No",
+      "Yes, always",
+      "Only after plural nouns"
+    ],
+    "answer": "No",
+    "explanation": "Chapter VII explicitly states that non-defining relative clauses cannot take 'that'."
+  },
+  {
+    "question": "Can the relative pronoun be dropped in a non-defining relative clause?",
+    "options": [
+      "Yes, always",
+      "Only in speech",
+      "No",
+      "Only before verbs"
+    ],
+    "answer": "No",
+    "explanation": "In non-defining clauses, the relative pronoun cannot be dropped."
+  },
+  {
+    "question": "Can a non-defining relative clause be used after indefinite pronouns like 'someone' or 'anything'?",
+    "options": [
+      "Only in passive sentences",
+      "Only with 'who'",
+      "Yes, always",
+      "No"
+    ],
+    "answer": "No",
+    "explanation": "Chapter VII notes non-defining clauses are not used after indefinite pronouns like anyone, somebody, or something."
+  },
+  {
+    "question": "In 'Satish scored a goal in the last minute, which was fortunate', what does 'which was fortunate' qualify?",
+    "options": [
+      "The whole main clause",
+      "Only the word 'minute'",
+      "Only the word 'Satish'",
+      "The preposition 'in'"
+    ],
+    "answer": "The whole main clause",
+    "explanation": "Chapter VII notes a non-defining clause can qualify the whole preceding clause."
+  },
+  {
+    "question": "In Activity-1, classify 'Under the queen's chair'.",
+    "options": [
+      "Clause (C)",
+      "Phrase (P)",
+      "Conjunction",
+      "Sentence (S)"
+    ],
+    "answer": "Phrase (P)",
+    "explanation": "It has no subject-predicate finite structure; it is a prepositional phrase."
+  },
+  {
+    "question": "In Activity-1, classify 'Where have you been?'.",
+    "options": [
+      "Phrase (P)",
+      "Adverbial only",
+      "Sentence (S)",
+      "Relative clause"
+    ],
+    "answer": "Sentence (S)",
+    "explanation": "It is a complete interrogative sentence."
+  },
+  {
+    "question": "In Activity-1, classify 'After sealing the letter'.",
+    "options": [
+      "Coordinating conjunction",
+      "Complete independent sentence",
+      "Interjection",
+      "Clause (C) / non-finite clause"
+    ],
+    "answer": "Clause (C) / non-finite clause",
+    "explanation": "It is a subordinate non-finite clause introduced by 'after'."
+  },
+  {
+    "question": "In Activity-4 proverbs, 'All _____ is not gold' is completed with:",
+    "options": [
+      "that glitters",
+      "whom glitters",
+      "who glitters",
+      "whose glitters"
+    ],
+    "answer": "that glitters",
+    "explanation": "The proverb is 'All that glitters is not gold.'"
+  },
+  {
+    "question": "In Activity-4 proverbs, 'People _____ live in glass houses should not throw stones' uses:",
+    "options": [
+      "whose",
+      "who",
+      "what",
+      "which"
+    ],
+    "answer": "who",
+    "explanation": "'Who' refers to people in the proverb."
+  },
+  {
+    "question": "In Activity-5, 'A greengrocer is a person who sells fruits and vegetables' has a:",
+    "options": [
+      "noun clause complement",
+      "non-defining relative clause (N)",
+      "defining relative clause (D)",
+      "coordinate clause"
+    ],
+    "answer": "defining relative clause (D)",
+    "explanation": "'Who sells fruits and vegetables' defines what a greengrocer is."
+  },
+  {
+    "question": "In Activity-5, 'Bhola, who is a greengrocer, goes to the fields every morning' has a:",
+    "options": [
+      "defining relative clause (D)",
+      "noun clause object",
+      "conditional clause",
+      "non-defining relative clause (N)"
+    ],
+    "answer": "non-defining relative clause (N)",
+    "explanation": "Set off by commas, it gives extra information about Bhola."
+  },
+  {
+    "question": "In Activity-6, 'Mother Teresa who faithfully served the poor is called a saint now' needs:",
+    "options": [
+      "commas around 'who faithfully served the poor'",
+      "semicolons",
+      "no punctuation",
+      "a question mark"
+    ],
+    "answer": "commas around 'who faithfully served the poor'",
+    "explanation": "It is a non-defining relative clause giving extra information about Mother Teresa."
+  },
+  {
+    "question": "In Activity-6, 'He has stopped attending classes which is unfortunate' needs:",
+    "options": [
+      "quotation marks",
+      "a comma before 'which is unfortunate'",
+      "a period after 'classes'",
+      "no punctuation"
+    ],
+    "answer": "a comma before 'which is unfortunate'",
+    "explanation": "A sentential non-defining relative clause takes a comma before 'which'."
+  },
+  {
+    "question": "In Activity-7, 'The house _____ I lived as a child has been pulled down' is best completed with:",
+    "options": [
+      "whose",
+      "whom",
+      "in which / where",
+      "who"
+    ],
+    "answer": "in which / where",
+    "explanation": "It refers to the place where the speaker lived."
+  },
+  {
+    "question": "In Activity-7, 'Stop him! He's the man _____ stole my purse' is completed with:",
+    "options": [
+      "which",
+      "whose",
+      "where",
+      "who"
+    ],
+    "answer": "who",
+    "explanation": "'Who' refers to the subject 'the man' who stole the purse."
+  },
+  {
+    "question": "In Activity-7, 'Could everybody _____ answer sheets are with me raise their hands?' uses:",
+    "options": [
+      "whose",
+      "who",
+      "which",
+      "whom"
+    ],
+    "answer": "whose",
+    "explanation": "'Whose' shows possession over the answer sheets."
+  },
+  {
+    "question": "In Activity-7, 'They have invented a television set _____ is as small as a watch' uses:",
+    "options": [
+      "who",
+      "which / that",
+      "whom",
+      "whose"
+    ],
+    "answer": "which / that",
+    "explanation": "A television set is a non-human thing, so 'which' or 'that' is used."
+  },
+  {
+    "question": "In Chapter VII Activity-3, which term matches: 'a person who drives a vehicle'?",
+    "options": [
+      "An actor",
+      "A journalist",
+      "A driver",
+      "A farmer"
+    ],
+    "answer": "A driver",
+    "explanation": "Chapter VII Activity-3 defines professions using 'who' clauses."
+  },
+  {
+    "question": "In Chapter VII Activity-3, which term matches: 'a person who acts in plays or films'?",
+    "options": [
+      "A driver",
+      "A journalist",
+      "A farmer",
+      "An actor"
+    ],
+    "answer": "An actor",
+    "explanation": "Chapter VII Activity-3 defines roles using relative clauses."
+  },
+  {
+    "question": "In Chapter VII Activity-3, which term matches: 'a person who reports news'?",
+    "options": [
+      "A journalist",
+      "A driver",
+      "A farmer",
+      "An actor"
+    ],
+    "answer": "A journalist",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "In Chapter VII Activity-3, which term matches: 'a person who cultivates crops'?",
+    "options": [
+      "A journalist",
+      "A farmer",
+      "An actor",
+      "A driver"
+    ],
+    "answer": "A farmer",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "In Chapter VII Activity-3, which term matches: 'a person receiving medical treatment'?",
+    "options": [
+      "A journalist",
+      "A driver",
+      "A patient",
+      "An actor"
+    ],
+    "answer": "A patient",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "In Chapter VII Activity-3, which term matches: 'a person who teaches students'?",
+    "options": [
+      "An actor",
+      "A journalist",
+      "A driver",
+      "A teacher"
+    ],
+    "answer": "A teacher",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "In Chapter VII Activity-3, which term matches: 'a person who repairs water pipes'?",
+    "options": [
+      "A plumber",
+      "A driver",
+      "An actor",
+      "A journalist"
+    ],
+    "answer": "A plumber",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "In Chapter VII Activity-3, which term matches: 'a person who treats illnesses'?",
+    "options": [
+      "A driver",
+      "A doctor",
+      "An actor",
+      "A journalist"
+    ],
+    "answer": "A doctor",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "In Chapter VII Activity-3, which term matches: 'a place where patients are treated'?",
+    "options": [
+      "A journalist",
+      "A driver",
+      "A hospital",
+      "An actor"
+    ],
+    "answer": "A hospital",
+    "explanation": "Chapter VII Activity-3 defines places using 'where' clauses."
+  },
+  {
+    "question": "In Chapter VII Activity-3, which term matches: 'a verb that takes a direct object'?",
+    "options": [
+      "A driver",
+      "A journalist",
+      "An actor",
+      "A transitive verb"
+    ],
+    "answer": "A transitive verb",
+    "explanation": "Chapter VII Activity-3 defines grammatical terms with 'which' clauses."
+  },
+  {
+    "question": "Definition check (1): which word is defined by 'person who drives a vehicle'?",
+    "options": [
+      "A driver",
+      "An actor",
+      "A farmer",
+      "A journalist"
+    ],
+    "answer": "A driver",
+    "explanation": "Chapter VII Activity-3 defines professions using 'who' clauses."
+  },
+  {
+    "question": "Definition check (1): which word is defined by 'person who acts in plays or films'?",
+    "options": [
+      "A farmer",
+      "An actor",
+      "A driver",
+      "A journalist"
+    ],
+    "answer": "An actor",
+    "explanation": "Chapter VII Activity-3 defines roles using relative clauses."
+  },
+  {
+    "question": "Definition check (1): which word is defined by 'person who reports news'?",
+    "options": [
+      "A driver",
+      "A farmer",
+      "A journalist",
+      "An actor"
+    ],
+    "answer": "A journalist",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Definition check (1): which word is defined by 'person who cultivates crops'?",
+    "options": [
+      "A journalist",
+      "A driver",
+      "An actor",
+      "A farmer"
+    ],
+    "answer": "A farmer",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Definition check (1): which word is defined by 'person receiving medical treatment'?",
+    "options": [
+      "A patient",
+      "A driver",
+      "A journalist",
+      "An actor"
+    ],
+    "answer": "A patient",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Definition check (1): which word is defined by 'person who teaches students'?",
+    "options": [
+      "A journalist",
+      "A teacher",
+      "A driver",
+      "An actor"
+    ],
+    "answer": "A teacher",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Definition check (1): which word is defined by 'person who repairs water pipes'?",
+    "options": [
+      "A driver",
+      "A journalist",
+      "A plumber",
+      "An actor"
+    ],
+    "answer": "A plumber",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Definition check (1): which word is defined by 'person who treats illnesses'?",
+    "options": [
+      "A journalist",
+      "An actor",
+      "A driver",
+      "A doctor"
+    ],
+    "answer": "A doctor",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Definition check (1): which word is defined by 'place where patients are treated'?",
+    "options": [
+      "A hospital",
+      "A driver",
+      "A journalist",
+      "An actor"
+    ],
+    "answer": "A hospital",
+    "explanation": "Chapter VII Activity-3 defines places using 'where' clauses."
+  },
+  {
+    "question": "Definition check (1): which word is defined by 'verb that takes a direct object'?",
+    "options": [
+      "An actor",
+      "A transitive verb",
+      "A journalist",
+      "A driver"
+    ],
+    "answer": "A transitive verb",
+    "explanation": "Chapter VII Activity-3 defines grammatical terms with 'which' clauses."
+  },
+  {
+    "question": "Relative-clause exercise (2): identify the term for 'person who drives a vehicle'.",
+    "options": [
+      "An actor",
+      "A journalist",
+      "A driver",
+      "A farmer"
+    ],
+    "answer": "A driver",
+    "explanation": "Chapter VII Activity-3 defines professions using 'who' clauses."
+  },
+  {
+    "question": "Relative-clause exercise (2): identify the term for 'person who acts in plays or films'.",
+    "options": [
+      "A farmer",
+      "A journalist",
+      "A driver",
+      "An actor"
+    ],
+    "answer": "An actor",
+    "explanation": "Chapter VII Activity-3 defines roles using relative clauses."
+  },
+  {
+    "question": "Relative-clause exercise (2): identify the term for 'person who reports news'.",
+    "options": [
+      "A journalist",
+      "An actor",
+      "A farmer",
+      "A driver"
+    ],
+    "answer": "A journalist",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Relative-clause exercise (2): identify the term for 'person who cultivates crops'.",
+    "options": [
+      "A journalist",
+      "A farmer",
+      "An actor",
+      "A driver"
+    ],
+    "answer": "A farmer",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Relative-clause exercise (2): identify the term for 'person receiving medical treatment'.",
+    "options": [
+      "An actor",
+      "A driver",
+      "A patient",
+      "A journalist"
+    ],
+    "answer": "A patient",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Relative-clause exercise (2): identify the term for 'person who teaches students'.",
+    "options": [
+      "An actor",
+      "A driver",
+      "A journalist",
+      "A teacher"
+    ],
+    "answer": "A teacher",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Relative-clause exercise (2): identify the term for 'person who repairs water pipes'.",
+    "options": [
+      "A plumber",
+      "An actor",
+      "A journalist",
+      "A driver"
+    ],
+    "answer": "A plumber",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Relative-clause exercise (2): identify the term for 'person who treats illnesses'.",
+    "options": [
+      "An actor",
+      "A doctor",
+      "A driver",
+      "A journalist"
+    ],
+    "answer": "A doctor",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Relative-clause exercise (2): identify the term for 'place where patients are treated'.",
+    "options": [
+      "A driver",
+      "An actor",
+      "A hospital",
+      "A journalist"
+    ],
+    "answer": "A hospital",
+    "explanation": "Chapter VII Activity-3 defines places using 'where' clauses."
+  },
+  {
+    "question": "Relative-clause exercise (2): identify the term for 'verb that takes a direct object'.",
+    "options": [
+      "A driver",
+      "An actor",
+      "A journalist",
+      "A transitive verb"
+    ],
+    "answer": "A transitive verb",
+    "explanation": "Chapter VII Activity-3 defines grammatical terms with 'which' clauses."
+  },
+  {
+    "question": "Vocabulary drill (3): what is the term described as 'person who drives a vehicle'?",
+    "options": [
+      "A driver",
+      "A journalist",
+      "A farmer",
+      "An actor"
+    ],
+    "answer": "A driver",
+    "explanation": "Chapter VII Activity-3 defines professions using 'who' clauses."
+  },
+  {
+    "question": "Vocabulary drill (3): what is the term described as 'person who acts in plays or films'?",
+    "options": [
+      "A driver",
+      "An actor",
+      "A farmer",
+      "A journalist"
+    ],
+    "answer": "An actor",
+    "explanation": "Chapter VII Activity-3 defines roles using relative clauses."
+  },
+  {
+    "question": "Vocabulary drill (3): what is the term described as 'person who reports news'?",
+    "options": [
+      "An actor",
+      "A driver",
+      "A journalist",
+      "A farmer"
+    ],
+    "answer": "A journalist",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Vocabulary drill (3): what is the term described as 'person who cultivates crops'?",
+    "options": [
+      "An actor",
+      "A driver",
+      "A journalist",
+      "A farmer"
+    ],
+    "answer": "A farmer",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Vocabulary drill (3): what is the term described as 'person receiving medical treatment'?",
+    "options": [
+      "A patient",
+      "A journalist",
+      "A driver",
+      "An actor"
+    ],
+    "answer": "A patient",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Vocabulary drill (3): what is the term described as 'person who teaches students'?",
+    "options": [
+      "A driver",
+      "A teacher",
+      "An actor",
+      "A journalist"
+    ],
+    "answer": "A teacher",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Vocabulary drill (3): what is the term described as 'person who repairs water pipes'?",
+    "options": [
+      "A journalist",
+      "An actor",
+      "A plumber",
+      "A driver"
+    ],
+    "answer": "A plumber",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Vocabulary drill (3): what is the term described as 'person who treats illnesses'?",
+    "options": [
+      "An actor",
+      "A driver",
+      "A journalist",
+      "A doctor"
+    ],
+    "answer": "A doctor",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Vocabulary drill (3): what is the term described as 'place where patients are treated'?",
+    "options": [
+      "A hospital",
+      "A journalist",
+      "An actor",
+      "A driver"
+    ],
+    "answer": "A hospital",
+    "explanation": "Chapter VII Activity-3 defines places using 'where' clauses."
+  },
+  {
+    "question": "Vocabulary drill (3): what is the term described as 'verb that takes a direct object'?",
+    "options": [
+      "A driver",
+      "A transitive verb",
+      "An actor",
+      "A journalist"
+    ],
+    "answer": "A transitive verb",
+    "explanation": "Chapter VII Activity-3 defines grammatical terms with 'which' clauses."
+  },
+  {
+    "question": "Exam practice (4): choose the correct term for 'person who drives a vehicle'.",
+    "options": [
+      "A farmer",
+      "An actor",
+      "A driver",
+      "A journalist"
+    ],
+    "answer": "A driver",
+    "explanation": "Chapter VII Activity-3 defines professions using 'who' clauses."
+  },
+  {
+    "question": "Exam practice (4): choose the correct term for 'person who acts in plays or films'.",
+    "options": [
+      "A journalist",
+      "A driver",
+      "A farmer",
+      "An actor"
+    ],
+    "answer": "An actor",
+    "explanation": "Chapter VII Activity-3 defines roles using relative clauses."
+  },
+  {
+    "question": "Exam practice (4): choose the correct term for 'person who reports news'.",
+    "options": [
+      "A journalist",
+      "A farmer",
+      "A driver",
+      "An actor"
+    ],
+    "answer": "A journalist",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Exam practice (4): choose the correct term for 'person who cultivates crops'.",
+    "options": [
+      "A journalist",
+      "A farmer",
+      "An actor",
+      "A driver"
+    ],
+    "answer": "A farmer",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Exam practice (4): choose the correct term for 'person receiving medical treatment'.",
+    "options": [
+      "An actor",
+      "A journalist",
+      "A patient",
+      "A driver"
+    ],
+    "answer": "A patient",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Exam practice (4): choose the correct term for 'person who teaches students'.",
+    "options": [
+      "A driver",
+      "A journalist",
+      "An actor",
+      "A teacher"
+    ],
+    "answer": "A teacher",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Exam practice (4): choose the correct term for 'person who repairs water pipes'.",
+    "options": [
+      "A plumber",
+      "An actor",
+      "A journalist",
+      "A driver"
+    ],
+    "answer": "A plumber",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Exam practice (4): choose the correct term for 'person who treats illnesses'.",
+    "options": [
+      "A driver",
+      "A doctor",
+      "An actor",
+      "A journalist"
+    ],
+    "answer": "A doctor",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Exam practice (4): choose the correct term for 'place where patients are treated'.",
+    "options": [
+      "A driver",
+      "A journalist",
+      "A hospital",
+      "An actor"
+    ],
+    "answer": "A hospital",
+    "explanation": "Chapter VII Activity-3 defines places using 'where' clauses."
+  },
+  {
+    "question": "Exam practice (4): choose the correct term for 'verb that takes a direct object'.",
+    "options": [
+      "A driver",
+      "A journalist",
+      "An actor",
+      "A transitive verb"
+    ],
+    "answer": "A transitive verb",
+    "explanation": "Chapter VII Activity-3 defines grammatical terms with 'which' clauses."
+  },
+  {
+    "question": "Clause-definition drill (5): match 'person who drives a vehicle'.",
+    "options": [
+      "A driver",
+      "A farmer",
+      "A journalist",
+      "An actor"
+    ],
+    "answer": "A driver",
+    "explanation": "Chapter VII Activity-3 defines professions using 'who' clauses."
+  },
+  {
+    "question": "Clause-definition drill (5): match 'person who acts in plays or films'.",
+    "options": [
+      "A farmer",
+      "An actor",
+      "A driver",
+      "A journalist"
+    ],
+    "answer": "An actor",
+    "explanation": "Chapter VII Activity-3 defines roles using relative clauses."
+  },
+  {
+    "question": "Clause-definition drill (5): match 'person who reports news'.",
+    "options": [
+      "An actor",
+      "A farmer",
+      "A journalist",
+      "A driver"
+    ],
+    "answer": "A journalist",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Clause-definition drill (5): match 'person who cultivates crops'.",
+    "options": [
+      "A driver",
+      "A journalist",
+      "An actor",
+      "A farmer"
+    ],
+    "answer": "A farmer",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Clause-definition drill (5): match 'person receiving medical treatment'.",
+    "options": [
+      "A patient",
+      "A journalist",
+      "A driver",
+      "An actor"
+    ],
+    "answer": "A patient",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Clause-definition drill (5): match 'person who teaches students'.",
+    "options": [
+      "An actor",
+      "A teacher",
+      "A driver",
+      "A journalist"
+    ],
+    "answer": "A teacher",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Clause-definition drill (5): match 'person who repairs water pipes'.",
+    "options": [
+      "A driver",
+      "An actor",
+      "A plumber",
+      "A journalist"
+    ],
+    "answer": "A plumber",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Clause-definition drill (5): match 'person who treats illnesses'.",
+    "options": [
+      "An actor",
+      "A journalist",
+      "A driver",
+      "A doctor"
+    ],
+    "answer": "A doctor",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Clause-definition drill (5): match 'place where patients are treated'.",
+    "options": [
+      "A hospital",
+      "An actor",
+      "A driver",
+      "A journalist"
+    ],
+    "answer": "A hospital",
+    "explanation": "Chapter VII Activity-3 defines places using 'where' clauses."
+  },
+  {
+    "question": "Clause-definition drill (5): match 'verb that takes a direct object'.",
+    "options": [
+      "An actor",
+      "A transitive verb",
+      "A journalist",
+      "A driver"
+    ],
+    "answer": "A transitive verb",
+    "explanation": "Chapter VII Activity-3 defines grammatical terms with 'which' clauses."
+  },
+  {
+    "question": "Workbook check (6): which noun fits 'person who drives a vehicle'?",
+    "options": [
+      "A farmer",
+      "An actor",
+      "A driver",
+      "A journalist"
+    ],
+    "answer": "A driver",
+    "explanation": "Chapter VII Activity-3 defines professions using 'who' clauses."
+  },
+  {
+    "question": "Workbook check (6): which noun fits 'person who acts in plays or films'?",
+    "options": [
+      "A farmer",
+      "A driver",
+      "A journalist",
+      "An actor"
+    ],
+    "answer": "An actor",
+    "explanation": "Chapter VII Activity-3 defines roles using relative clauses."
+  },
+  {
+    "question": "Workbook check (6): which noun fits 'person who reports news'?",
+    "options": [
+      "A journalist",
+      "An actor",
+      "A farmer",
+      "A driver"
+    ],
+    "answer": "A journalist",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Workbook check (6): which noun fits 'person who cultivates crops'?",
+    "options": [
+      "An actor",
+      "A farmer",
+      "A driver",
+      "A journalist"
+    ],
+    "answer": "A farmer",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Workbook check (6): which noun fits 'person receiving medical treatment'?",
+    "options": [
+      "An actor",
+      "A journalist",
+      "A patient",
+      "A driver"
+    ],
+    "answer": "A patient",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Workbook check (6): which noun fits 'person who teaches students'?",
+    "options": [
+      "A driver",
+      "A journalist",
+      "An actor",
+      "A teacher"
+    ],
+    "answer": "A teacher",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Workbook check (6): which noun fits 'person who repairs water pipes'?",
+    "options": [
+      "A plumber",
+      "A driver",
+      "A journalist",
+      "An actor"
+    ],
+    "answer": "A plumber",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Workbook check (6): which noun fits 'person who treats illnesses'?",
+    "options": [
+      "A journalist",
+      "A doctor",
+      "An actor",
+      "A driver"
+    ],
+    "answer": "A doctor",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Workbook check (6): which noun fits 'place where patients are treated'?",
+    "options": [
+      "A journalist",
+      "A driver",
+      "A hospital",
+      "An actor"
+    ],
+    "answer": "A hospital",
+    "explanation": "Chapter VII Activity-3 defines places using 'where' clauses."
+  },
+  {
+    "question": "Workbook check (6): which noun fits 'verb that takes a direct object'?",
+    "options": [
+      "A journalist",
+      "A driver",
+      "An actor",
+      "A transitive verb"
+    ],
+    "answer": "A transitive verb",
+    "explanation": "Chapter VII Activity-3 defines grammatical terms with 'which' clauses."
+  },
+  {
+    "question": "Review item (7): select the term for 'person who drives a vehicle'.",
+    "options": [
+      "A driver",
+      "An actor",
+      "A farmer",
+      "A journalist"
+    ],
+    "answer": "A driver",
+    "explanation": "Chapter VII Activity-3 defines professions using 'who' clauses."
+  },
+  {
+    "question": "Review item (7): select the term for 'person who acts in plays or films'.",
+    "options": [
+      "A driver",
+      "An actor",
+      "A farmer",
+      "A journalist"
+    ],
+    "answer": "An actor",
+    "explanation": "Chapter VII Activity-3 defines roles using relative clauses."
+  },
+  {
+    "question": "Review item (7): select the term for 'person who reports news'.",
+    "options": [
+      "A driver",
+      "A farmer",
+      "A journalist",
+      "An actor"
+    ],
+    "answer": "A journalist",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Review item (7): select the term for 'person who cultivates crops'.",
+    "options": [
+      "A journalist",
+      "An actor",
+      "A driver",
+      "A farmer"
+    ],
+    "answer": "A farmer",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Review item (7): select the term for 'person receiving medical treatment'.",
+    "options": [
+      "A patient",
+      "A driver",
+      "An actor",
+      "A journalist"
+    ],
+    "answer": "A patient",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Review item (7): select the term for 'person who teaches students'.",
+    "options": [
+      "A journalist",
+      "A teacher",
+      "A driver",
+      "An actor"
+    ],
+    "answer": "A teacher",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Review item (7): select the term for 'person who repairs water pipes'.",
+    "options": [
+      "A driver",
+      "An actor",
+      "A plumber",
+      "A journalist"
+    ],
+    "answer": "A plumber",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Review item (7): select the term for 'person who treats illnesses'.",
+    "options": [
+      "An actor",
+      "A journalist",
+      "A driver",
+      "A doctor"
+    ],
+    "answer": "A doctor",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Review item (7): select the term for 'place where patients are treated'.",
+    "options": [
+      "A hospital",
+      "An actor",
+      "A journalist",
+      "A driver"
+    ],
+    "answer": "A hospital",
+    "explanation": "Chapter VII Activity-3 defines places using 'where' clauses."
+  },
+  {
+    "question": "Review item (7): select the term for 'verb that takes a direct object'.",
+    "options": [
+      "A journalist",
+      "A transitive verb",
+      "An actor",
+      "A driver"
+    ],
+    "answer": "A transitive verb",
+    "explanation": "Chapter VII Activity-3 defines grammatical terms with 'which' clauses."
+  },
+  {
+    "question": "Grammar check (8): 'person who drives a vehicle' defines which term?",
+    "options": [
+      "An actor",
+      "A journalist",
+      "A driver",
+      "A farmer"
+    ],
+    "answer": "A driver",
+    "explanation": "Chapter VII Activity-3 defines professions using 'who' clauses."
+  },
+  {
+    "question": "Grammar check (8): 'person who acts in plays or films' defines which term?",
+    "options": [
+      "A farmer",
+      "A driver",
+      "A journalist",
+      "An actor"
+    ],
+    "answer": "An actor",
+    "explanation": "Chapter VII Activity-3 defines roles using relative clauses."
+  },
+  {
+    "question": "Grammar check (8): 'person who reports news' defines which term?",
+    "options": [
+      "A journalist",
+      "A farmer",
+      "An actor",
+      "A driver"
+    ],
+    "answer": "A journalist",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Grammar check (8): 'person who cultivates crops' defines which term?",
+    "options": [
+      "A journalist",
+      "A farmer",
+      "An actor",
+      "A driver"
+    ],
+    "answer": "A farmer",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Grammar check (8): 'person receiving medical treatment' defines which term?",
+    "options": [
+      "An actor",
+      "A driver",
+      "A patient",
+      "A journalist"
+    ],
+    "answer": "A patient",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Grammar check (8): 'person who teaches students' defines which term?",
+    "options": [
+      "A journalist",
+      "An actor",
+      "A driver",
+      "A teacher"
+    ],
+    "answer": "A teacher",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Grammar check (8): 'person who repairs water pipes' defines which term?",
+    "options": [
+      "A plumber",
+      "An actor",
+      "A driver",
+      "A journalist"
+    ],
+    "answer": "A plumber",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Grammar check (8): 'person who treats illnesses' defines which term?",
+    "options": [
+      "A driver",
+      "A doctor",
+      "An actor",
+      "A journalist"
+    ],
+    "answer": "A doctor",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Grammar check (8): 'place where patients are treated' defines which term?",
+    "options": [
+      "A driver",
+      "An actor",
+      "A hospital",
+      "A journalist"
+    ],
+    "answer": "A hospital",
+    "explanation": "Chapter VII Activity-3 defines places using 'where' clauses."
+  },
+  {
+    "question": "Grammar check (8): 'verb that takes a direct object' defines which term?",
+    "options": [
+      "An actor",
+      "A driver",
+      "A journalist",
+      "A transitive verb"
+    ],
+    "answer": "A transitive verb",
+    "explanation": "Chapter VII Activity-3 defines grammatical terms with 'which' clauses."
+  },
+  {
+    "question": "Final check (9): which term corresponds to 'person who drives a vehicle'?",
+    "options": [
+      "A driver",
+      "A farmer",
+      "A journalist",
+      "An actor"
+    ],
+    "answer": "A driver",
+    "explanation": "Chapter VII Activity-3 defines professions using 'who' clauses."
+  },
+  {
+    "question": "Final check (9): which term corresponds to 'person who acts in plays or films'?",
+    "options": [
+      "A farmer",
+      "An actor",
+      "A journalist",
+      "A driver"
+    ],
+    "answer": "An actor",
+    "explanation": "Chapter VII Activity-3 defines roles using relative clauses."
+  },
+  {
+    "question": "Final check (9): which term corresponds to 'person who reports news'?",
+    "options": [
+      "An actor",
+      "A farmer",
+      "A journalist",
+      "A driver"
+    ],
+    "answer": "A journalist",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Final check (9): which term corresponds to 'person who cultivates crops'?",
+    "options": [
+      "An actor",
+      "A driver",
+      "A journalist",
+      "A farmer"
+    ],
+    "answer": "A farmer",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Final check (9): which term corresponds to 'person receiving medical treatment'?",
+    "options": [
+      "A patient",
+      "A journalist",
+      "A driver",
+      "An actor"
+    ],
+    "answer": "A patient",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Final check (9): which term corresponds to 'person who teaches students'?",
+    "options": [
+      "An actor",
+      "A teacher",
+      "A driver",
+      "A journalist"
+    ],
+    "answer": "A teacher",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Final check (9): which term corresponds to 'person who repairs water pipes'?",
+    "options": [
+      "A driver",
+      "An actor",
+      "A plumber",
+      "A journalist"
+    ],
+    "answer": "A plumber",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Final check (9): which term corresponds to 'person who treats illnesses'?",
+    "options": [
+      "A journalist",
+      "A driver",
+      "An actor",
+      "A doctor"
+    ],
+    "answer": "A doctor",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Final check (9): which term corresponds to 'place where patients are treated'?",
+    "options": [
+      "A hospital",
+      "A driver",
+      "A journalist",
+      "An actor"
+    ],
+    "answer": "A hospital",
+    "explanation": "Chapter VII Activity-3 defines places using 'where' clauses."
+  },
+  {
+    "question": "Final check (9): which term corresponds to 'verb that takes a direct object'?",
+    "options": [
+      "A journalist",
+      "A transitive verb",
+      "An actor",
+      "A driver"
+    ],
+    "answer": "A transitive verb",
+    "explanation": "Chapter VII Activity-3 defines grammatical terms with 'which' clauses."
+  },
+  {
+    "question": "Test item (10): identify 'person who drives a vehicle'.",
+    "options": [
+      "A farmer",
+      "An actor",
+      "A driver",
+      "A journalist"
+    ],
+    "answer": "A driver",
+    "explanation": "Chapter VII Activity-3 defines professions using 'who' clauses."
+  },
+  {
+    "question": "Test item (10): identify 'person who acts in plays or films'.",
+    "options": [
+      "A farmer",
+      "A journalist",
+      "A driver",
+      "An actor"
+    ],
+    "answer": "An actor",
+    "explanation": "Chapter VII Activity-3 defines roles using relative clauses."
+  },
+  {
+    "question": "Test item (10): identify 'person who reports news'.",
+    "options": [
+      "A journalist",
+      "A driver",
+      "A farmer",
+      "An actor"
+    ],
+    "answer": "A journalist",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Test item (10): identify 'person who cultivates crops'.",
+    "options": [
+      "An actor",
+      "A farmer",
+      "A journalist",
+      "A driver"
+    ],
+    "answer": "A farmer",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Test item (10): identify 'person receiving medical treatment'.",
+    "options": [
+      "An actor",
+      "A journalist",
+      "A patient",
+      "A driver"
+    ],
+    "answer": "A patient",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Test item (10): identify 'person who teaches students'.",
+    "options": [
+      "A journalist",
+      "An actor",
+      "A driver",
+      "A teacher"
+    ],
+    "answer": "A teacher",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Test item (10): identify 'person who repairs water pipes'.",
+    "options": [
+      "A plumber",
+      "An actor",
+      "A journalist",
+      "A driver"
+    ],
+    "answer": "A plumber",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Test item (10): identify 'person who treats illnesses'.",
+    "options": [
+      "A driver",
+      "A doctor",
+      "An actor",
+      "A journalist"
+    ],
+    "answer": "A doctor",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Test item (10): identify 'place where patients are treated'.",
+    "options": [
+      "A driver",
+      "A journalist",
+      "A hospital",
+      "An actor"
+    ],
+    "answer": "A hospital",
+    "explanation": "Chapter VII Activity-3 defines places using 'where' clauses."
+  },
+  {
+    "question": "Test item (10): identify 'verb that takes a direct object'.",
+    "options": [
+      "An actor",
+      "A driver",
+      "A journalist",
+      "A transitive verb"
+    ],
+    "answer": "A transitive verb",
+    "explanation": "Chapter VII Activity-3 defines grammatical terms with 'which' clauses."
+  },
+  {
+    "question": "Class drill (11): what matches 'person who drives a vehicle'?",
+    "options": [
+      "A driver",
+      "An actor",
+      "A farmer",
+      "A journalist"
+    ],
+    "answer": "A driver",
+    "explanation": "Chapter VII Activity-3 defines professions using 'who' clauses."
+  },
+  {
+    "question": "Class drill (11): what matches 'person who acts in plays or films'?",
+    "options": [
+      "A journalist",
+      "An actor",
+      "A driver",
+      "A farmer"
+    ],
+    "answer": "An actor",
+    "explanation": "Chapter VII Activity-3 defines roles using relative clauses."
+  },
+  {
+    "question": "Class drill (11): what matches 'person who reports news'?",
+    "options": [
+      "A driver",
+      "An actor",
+      "A journalist",
+      "A farmer"
+    ],
+    "answer": "A journalist",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Class drill (11): what matches 'person who cultivates crops'?",
+    "options": [
+      "A journalist",
+      "A driver",
+      "An actor",
+      "A farmer"
+    ],
+    "answer": "A farmer",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Class drill (11): what matches 'person receiving medical treatment'?",
+    "options": [
+      "A patient",
+      "A driver",
+      "An actor",
+      "A journalist"
+    ],
+    "answer": "A patient",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Class drill (11): what matches 'person who teaches students'?",
+    "options": [
+      "A driver",
+      "A teacher",
+      "An actor",
+      "A journalist"
+    ],
+    "answer": "A teacher",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Class drill (11): what matches 'person who repairs water pipes'?",
+    "options": [
+      "A driver",
+      "A journalist",
+      "A plumber",
+      "An actor"
+    ],
+    "answer": "A plumber",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Class drill (11): what matches 'person who treats illnesses'?",
+    "options": [
+      "A journalist",
+      "A driver",
+      "An actor",
+      "A doctor"
+    ],
+    "answer": "A doctor",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Class drill (11): what matches 'place where patients are treated'?",
+    "options": [
+      "A hospital",
+      "A driver",
+      "An actor",
+      "A journalist"
+    ],
+    "answer": "A hospital",
+    "explanation": "Chapter VII Activity-3 defines places using 'where' clauses."
+  },
+  {
+    "question": "Class drill (11): what matches 'verb that takes a direct object'?",
+    "options": [
+      "A journalist",
+      "A transitive verb",
+      "An actor",
+      "A driver"
+    ],
+    "answer": "A transitive verb",
+    "explanation": "Chapter VII Activity-3 defines grammatical terms with 'which' clauses."
+  },
+  {
+    "question": "Concept check (12): 'person who drives a vehicle' refers to:",
+    "options": [
+      "An actor",
+      "A journalist",
+      "A driver",
+      "A farmer"
+    ],
+    "answer": "A driver",
+    "explanation": "Chapter VII Activity-3 defines professions using 'who' clauses."
+  },
+  {
+    "question": "Concept check (12): 'person who acts in plays or films' refers to:",
+    "options": [
+      "A farmer",
+      "A driver",
+      "A journalist",
+      "An actor"
+    ],
+    "answer": "An actor",
+    "explanation": "Chapter VII Activity-3 defines roles using relative clauses."
+  },
+  {
+    "question": "Concept check (12): 'person who reports news' refers to:",
+    "options": [
+      "A journalist",
+      "A driver",
+      "A farmer",
+      "An actor"
+    ],
+    "answer": "A journalist",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Concept check (12): 'person who cultivates crops' refers to:",
+    "options": [
+      "A journalist",
+      "A farmer",
+      "A driver",
+      "An actor"
+    ],
+    "answer": "A farmer",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Concept check (12): 'person receiving medical treatment' refers to:",
+    "options": [
+      "A driver",
+      "An actor",
+      "A patient",
+      "A journalist"
+    ],
+    "answer": "A patient",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Concept check (12): 'person who teaches students' refers to:",
+    "options": [
+      "An actor",
+      "A journalist",
+      "A driver",
+      "A teacher"
+    ],
+    "answer": "A teacher",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Concept check (12): 'person who repairs water pipes' refers to:",
+    "options": [
+      "A plumber",
+      "An actor",
+      "A driver",
+      "A journalist"
+    ],
+    "answer": "A plumber",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Concept check (12): 'person who treats illnesses' refers to:",
+    "options": [
+      "An actor",
+      "A doctor",
+      "A journalist",
+      "A driver"
+    ],
+    "answer": "A doctor",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Concept check (12): 'place where patients are treated' refers to:",
+    "options": [
+      "An actor",
+      "A journalist",
+      "A hospital",
+      "A driver"
+    ],
+    "answer": "A hospital",
+    "explanation": "Chapter VII Activity-3 defines places using 'where' clauses."
+  },
+  {
+    "question": "Concept check (12): 'verb that takes a direct object' refers to:",
+    "options": [
+      "A journalist",
+      "An actor",
+      "A driver",
+      "A transitive verb"
+    ],
+    "answer": "A transitive verb",
+    "explanation": "Chapter VII Activity-3 defines grammatical terms with 'which' clauses."
+  },
+  {
+    "question": "Quiz item (13): pick the term for 'person who drives a vehicle'.",
+    "options": [
+      "A driver",
+      "An actor",
+      "A journalist",
+      "A farmer"
+    ],
+    "answer": "A driver",
+    "explanation": "Chapter VII Activity-3 defines professions using 'who' clauses."
+  },
+  {
+    "question": "Quiz item (13): pick the term for 'person who acts in plays or films'.",
+    "options": [
+      "A farmer",
+      "An actor",
+      "A journalist",
+      "A driver"
+    ],
+    "answer": "An actor",
+    "explanation": "Chapter VII Activity-3 defines roles using relative clauses."
+  },
+  {
+    "question": "Quiz item (13): pick the term for 'person who reports news'.",
+    "options": [
+      "An actor",
+      "A driver",
+      "A journalist",
+      "A farmer"
+    ],
+    "answer": "A journalist",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Quiz item (13): pick the term for 'person who cultivates crops'.",
+    "options": [
+      "A driver",
+      "A journalist",
+      "An actor",
+      "A farmer"
+    ],
+    "answer": "A farmer",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Quiz item (13): pick the term for 'person receiving medical treatment'.",
+    "options": [
+      "A patient",
+      "A driver",
+      "A journalist",
+      "An actor"
+    ],
+    "answer": "A patient",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Quiz item (13): pick the term for 'person who teaches students'.",
+    "options": [
+      "A journalist",
+      "A teacher",
+      "An actor",
+      "A driver"
+    ],
+    "answer": "A teacher",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Quiz item (13): pick the term for 'person who repairs water pipes'.",
+    "options": [
+      "An actor",
+      "A driver",
+      "A plumber",
+      "A journalist"
+    ],
+    "answer": "A plumber",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Quiz item (13): pick the term for 'person who treats illnesses'.",
+    "options": [
+      "An actor",
+      "A journalist",
+      "A driver",
+      "A doctor"
+    ],
+    "answer": "A doctor",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Quiz item (13): pick the term for 'place where patients are treated'.",
+    "options": [
+      "A hospital",
+      "An actor",
+      "A driver",
+      "A journalist"
+    ],
+    "answer": "A hospital",
+    "explanation": "Chapter VII Activity-3 defines places using 'where' clauses."
+  },
+  {
+    "question": "Quiz item (13): pick the term for 'verb that takes a direct object'.",
+    "options": [
+      "A driver",
+      "A transitive verb",
+      "An actor",
+      "A journalist"
+    ],
+    "answer": "A transitive verb",
+    "explanation": "Chapter VII Activity-3 defines grammatical terms with 'which' clauses."
+  },
+  {
+    "question": "Study check (14): which word matches 'person who drives a vehicle'?",
+    "options": [
+      "A farmer",
+      "An actor",
+      "A driver",
+      "A journalist"
+    ],
+    "answer": "A driver",
+    "explanation": "Chapter VII Activity-3 defines professions using 'who' clauses."
+  },
+  {
+    "question": "Study check (14): which word matches 'person who acts in plays or films'?",
+    "options": [
+      "A journalist",
+      "A farmer",
+      "A driver",
+      "An actor"
+    ],
+    "answer": "An actor",
+    "explanation": "Chapter VII Activity-3 defines roles using relative clauses."
+  },
+  {
+    "question": "Study check (14): which word matches 'person who reports news'?",
+    "options": [
+      "A journalist",
+      "A farmer",
+      "An actor",
+      "A driver"
+    ],
+    "answer": "A journalist",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Study check (14): which word matches 'person who cultivates crops'?",
+    "options": [
+      "A driver",
+      "A farmer",
+      "An actor",
+      "A journalist"
+    ],
+    "answer": "A farmer",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Study check (14): which word matches 'person receiving medical treatment'?",
+    "options": [
+      "A driver",
+      "A journalist",
+      "A patient",
+      "An actor"
+    ],
+    "answer": "A patient",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Study check (14): which word matches 'person who teaches students'?",
+    "options": [
+      "A journalist",
+      "A driver",
+      "An actor",
+      "A teacher"
+    ],
+    "answer": "A teacher",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Study check (14): which word matches 'person who repairs water pipes'?",
+    "options": [
+      "A plumber",
+      "An actor",
+      "A driver",
+      "A journalist"
+    ],
+    "answer": "A plumber",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Study check (14): which word matches 'person who treats illnesses'?",
+    "options": [
+      "An actor",
+      "A doctor",
+      "A journalist",
+      "A driver"
+    ],
+    "answer": "A doctor",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Study check (14): which word matches 'place where patients are treated'?",
+    "options": [
+      "A driver",
+      "An actor",
+      "A hospital",
+      "A journalist"
+    ],
+    "answer": "A hospital",
+    "explanation": "Chapter VII Activity-3 defines places using 'where' clauses."
+  },
+  {
+    "question": "Study check (14): which word matches 'verb that takes a direct object'?",
+    "options": [
+      "A driver",
+      "A journalist",
+      "An actor",
+      "A transitive verb"
+    ],
+    "answer": "A transitive verb",
+    "explanation": "Chapter VII Activity-3 defines grammatical terms with 'which' clauses."
+  },
+  {
+    "question": "Summary item (15): 'person who drives a vehicle' is a:",
+    "options": [
+      "A driver",
+      "A journalist",
+      "A farmer",
+      "An actor"
+    ],
+    "answer": "A driver",
+    "explanation": "Chapter VII Activity-3 defines professions using 'who' clauses."
+  },
+  {
+    "question": "Summary item (15): 'person who acts in plays or films' is a:",
+    "options": [
+      "A journalist",
+      "An actor",
+      "A driver",
+      "A farmer"
+    ],
+    "answer": "An actor",
+    "explanation": "Chapter VII Activity-3 defines roles using relative clauses."
+  },
+  {
+    "question": "Summary item (15): 'person who reports news' is a:",
+    "options": [
+      "A farmer",
+      "A driver",
+      "A journalist",
+      "An actor"
+    ],
+    "answer": "A journalist",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Summary item (15): 'person who cultivates crops' is a:",
+    "options": [
+      "An actor",
+      "A journalist",
+      "A driver",
+      "A farmer"
+    ],
+    "answer": "A farmer",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Summary item (15): 'person receiving medical treatment' is a:",
+    "options": [
+      "A patient",
+      "A driver",
+      "An actor",
+      "A journalist"
+    ],
+    "answer": "A patient",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Summary item (15): 'person who teaches students' is a:",
+    "options": [
+      "A driver",
+      "A teacher",
+      "An actor",
+      "A journalist"
+    ],
+    "answer": "A teacher",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Summary item (15): 'person who repairs water pipes' is a:",
+    "options": [
+      "A journalist",
+      "An actor",
+      "A plumber",
+      "A driver"
+    ],
+    "answer": "A plumber",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Summary item (15): 'person who treats illnesses' is a:",
+    "options": [
+      "A journalist",
+      "A driver",
+      "An actor",
+      "A doctor"
+    ],
+    "answer": "A doctor",
+    "explanation": "Chapter VII Activity-3 uses relative clauses for definitions."
+  },
+  {
+    "question": "Summary item (15): 'place where patients are treated' is a:",
+    "options": [
+      "A hospital",
+      "A driver",
+      "A journalist",
+      "An actor"
+    ],
+    "answer": "A hospital",
+    "explanation": "Chapter VII Activity-3 defines places using 'where' clauses."
+  },
+  {
+    "question": "Summary item (15): 'verb that takes a direct object' is a:",
+    "options": [
+      "A driver",
+      "A transitive verb",
+      "A journalist",
+      "An actor"
+    ],
+    "answer": "A transitive verb",
+    "explanation": "Chapter VII Activity-3 defines grammatical terms with 'which' clauses."
+  },
+  {
+    "question": "Extra item (16): term for 'person who drives a vehicle':",
+    "options": [
+      "An actor",
+      "A journalist",
+      "A driver",
+      "A farmer"
+    ],
+    "answer": "A driver",
+    "explanation": "Chapter VII Activity-3 defines professions using 'who' clauses."
+  },
+  {
+    "question": "Extra item (16): term for 'person who acts in plays or films':",
+    "options": [
+      "A driver",
+      "A journalist",
+      "A farmer",
+      "An actor"
+    ],
+    "answer": "An actor",
+    "explanation": "Chapter VII Activity-3 defines roles using relative clauses."
+  }
+]
