@@ -1,12 +1,2202 @@
-{
-  "questionEnglish": "Which movement was started to protect trees from being cut down by embracing them?",
-  "questionOdia": "ଗଛଗୁଡ଼ିକୁ କୁଣ୍ଢାଇ ଧରି କାଟିବାରୁ ରକ୍ଷା କରିବା ପାଇଁ କେଉଁ ଆନ୍ଦୋଳନ ଆରମ୍ଭ ହୋଇଥିଲା?",
-  "options": [
-    "Chipko Movement",
-    "Silent Valley Movement",
-    "Narmada Bachao Andolan",
-    "Bhoodan Movement"
-  ],
-  "answer": "Chipko Movement",
-  "explanation": "The Chipko Movement involved villagers embracing trees to prevent their cutting and protect forest resources."
-}
+[
+  {
+    "question": "Who is the author of the essay 'School's Goodbye'?",
+    "options": [
+      "Lord Eustace Percy",
+      "R.K. Narayan",
+      "Charles Dickens",
+      "William Wordsworth"
+    ],
+    "answer": "Lord Eustace Percy",
+    "explanation": "The essay 'School's Goodbye' was written by Lord Eustace Percy."
+  },
+  {
+    "question": "What former position did Lord Eustace Percy hold in Britain?",
+    "options": [
+      "Chief Justice",
+      "Minister of Education",
+      "Prime Minister",
+      "Foreign Secretary"
+    ],
+    "answer": "Minister of Education",
+    "explanation": "Lord Eustace Percy was a former Minister of Education in Britain."
+  },
+  {
+    "question": "To whom is the message in 'School's Goodbye' primarily addressed?",
+    "options": [
+      "Parents and guardians",
+      "Retired teachers",
+      "School-leaving students",
+      "University professors"
+    ],
+    "answer": "School-leaving students",
+    "explanation": "The essay is a farewell message addressed to students who are about to leave school."
+  },
+  {
+    "question": "According to the lead-in, why will a student's last day at school be sorrowful?",
+    "options": [
+      "They failed the test examination",
+      "They have no friends",
+      "They dislike the teachers",
+      "They are leaving it for good"
+    ],
+    "answer": "They are leaving it for good",
+    "explanation": "The last day at school is sorrowful because students are leaving it permanently and cannot enjoy school life again."
+  },
+  {
+    "question": "Saying goodbye to school is compared in the lead-in to saying goodbye to whom?",
+    "options": [
+      "One's own family",
+      "A stranger",
+      "A business partner",
+      "A rival team"
+    ],
+    "answer": "One's own family",
+    "explanation": "Because students feel emotionally attached to their school, leaving it feels like saying goodbye to their own family."
+  },
+  {
+    "question": "Where do students move out to after leaving school, according to the lead-in?",
+    "options": [
+      "A quiet island",
+      "The wider world",
+      "A library",
+      "Another primary school"
+    ],
+    "answer": "The wider world",
+    "explanation": "Students move out from school to the wider world to prepare for facing life's challenges."
+  },
+  {
+    "question": "What does the speaker desire to send the students before they leave school?",
+    "options": [
+      "A list of strict rules",
+      "Money for higher studies",
+      "Best wishes for their future welfare",
+      "Certificates of sports"
+    ],
+    "answer": "Best wishes for their future welfare",
+    "explanation": "The speaker opens the text by saying, 'before you go we desire to send you our best wishes for your future welfare.'"
+  },
+  {
+    "question": "What wrong notion might students have when parting from school?",
+    "options": [
+      "That school was a waste of time",
+      "That teachers are no longer helpful",
+      "That they will never work again",
+      "That their education is finished"
+    ],
+    "answer": "That their education is finished",
+    "explanation": "The speaker hopes students will not think that their education is finished once they leave school."
+  },
+  {
+    "question": "What must a student continue doing to succeed in any trade or profession?",
+    "options": [
+      "Continue their education",
+      "Forget their school days",
+      "Change jobs every month",
+      "Avoid reading books"
+    ],
+    "answer": "Continue their education",
+    "explanation": "If you are ambitious to succeed in any trade or profession, you must continue your education."
+  },
+  {
+    "question": "According to the author, to whom does success in life come?",
+    "options": [
+      "Those who avoid hard work",
+      "Those who work hard and continue learning",
+      "Those who gamble",
+      "Those who rely only on luck"
+    ],
+    "answer": "Those who work hard and continue learning",
+    "explanation": "The text states: 'Success in life is not easily secured; it only comes to those who work hard and continue learning.'"
+  },
+  {
+    "question": "What does the essay tell students about their future?",
+    "options": [
+      "How to become wealthy businessmen",
+      "How to win Olympic medals",
+      "How to become good human beings and citizens",
+      "How to travel the world"
+    ],
+    "answer": "How to become good human beings and citizens",
+    "explanation": "The 'About the Author' section notes that it tells students how to become good human beings and citizens in future."
+  },
+  {
+    "question": "What will students very soon be required to choose after leaving school?",
+    "options": [
+      "A new school",
+      "A foreign country",
+      "A political party",
+      "A trade or profession"
+    ],
+    "answer": "A trade or profession",
+    "explanation": "The author says, 'Very soon you will require to choose a trade or profession.'"
+  },
+  {
+    "question": "With what attitude should one choose a trade or profession?",
+    "options": [
+      "With the greatest care",
+      "In a great hurry",
+      "Only by copying friends",
+      "Without any thought"
+    ],
+    "answer": "With the greatest care",
+    "explanation": "The speaker advises choosing a profession 'with the greatest care'."
+  },
+  {
+    "question": "What kind of occupation should students avoid as far as they can?",
+    "options": [
+      "Any occupation requiring hard work",
+      "Any occupation that leads nowhere",
+      "Any occupation suggested by teachers",
+      "Any occupation involving teamwork"
+    ],
+    "answer": "Any occupation that leads nowhere",
+    "explanation": "Students are advised to 'avoid as far as you can any occupation that leads nowhere.'"
+  },
+  {
+    "question": "What kind of work should students aim at?",
+    "options": [
+      "Work that lasts only a few days",
+      "Work that requires no effort",
+      "Work with the promise of an interesting and happy future",
+      "Work that pays without learning"
+    ],
+    "answer": "Work with the promise of an interesting and happy future",
+    "explanation": "The text advises aiming at work that has the promise of an interesting and happy future."
+  },
+  {
+    "question": "What should you do if you are forced to take a temporary job at first?",
+    "options": [
+      "Stay in it forever without trying",
+      "Quit immediately and stay idle",
+      "Complain to your friends",
+      "Try to get a job to your liking as soon as possible"
+    ],
+    "answer": "Try to get a job to your liking as soon as possible",
+    "explanation": "If forced to take a short-term job, you should try to get one that is to your liking as soon as possible."
+  },
+  {
+    "question": "Whom should you ask for advice if you are in doubt about choosing a profession?",
+    "options": [
+      "One of your teachers",
+      "A bad companion",
+      "A gambler",
+      "A stranger on the street"
+    ],
+    "answer": "One of your teachers",
+    "explanation": "The text says: 'If at any time you are in doubt as to the choice you should make, do not hesitate to ask advice from one of your teachers.'"
+  },
+  {
+    "question": "What is the meaning of the phrase 'for good' as used in the chapter?",
+    "options": [
+      "For a short time",
+      "Permanently",
+      "For a holiday",
+      "For a week"
+    ],
+    "answer": "Permanently",
+    "explanation": "In the vocabulary matching exercise, 'for good' means 'permanently'."
+  },
+  {
+    "question": "What does the phrase 'part from' mean in the glossary?",
+    "options": [
+      "To help someone",
+      "To praise someone",
+      "To leave someone",
+      "To meet someone"
+    ],
+    "answer": "To leave someone",
+    "explanation": "According to the glossary, 'part from' means 'to leave someone'."
+  },
+  {
+    "question": "What is the meaning of 'welfare' according to the glossary?",
+    "options": [
+      "Professional skill",
+      "Strict discipline",
+      "Wealth and luxury only",
+      "The health and happiness of people"
+    ],
+    "answer": "The health and happiness of people",
+    "explanation": "The glossary defines 'welfare' as 'the health and happiness of people'."
+  },
+  {
+    "question": "On what does success in life largely depend?",
+    "options": [
+      "Good health",
+      "Good luck",
+      "Idling",
+      "Great wealth"
+    ],
+    "answer": "Good health",
+    "explanation": "The text states: 'Success in life depends largely on good health.'"
+  },
+  {
+    "question": "Which of the following helps keep the body fit?",
+    "options": [
+      "Sleeping all day",
+      "Cleanliness, fresh air, regular habits, and suitable recreations",
+      "Smoking and drinking",
+      "Staying indoors without air"
+    ],
+    "answer": "Cleanliness, fresh air, regular habits, and suitable recreations",
+    "explanation": "The author recommends cleanliness, fresh air, regular habits, and suitable recreations to keep the body fit."
+  },
+  {
+    "question": "What does the author advise regarding anything that will sap your health?",
+    "options": [
+      "Try it once",
+      "Share it with friends",
+      "Avoid it",
+      "Ignore its effects"
+    ],
+    "answer": "Avoid it",
+    "explanation": "The text explicitly says: 'Avoid anything that will sap your health.'"
+  },
+  {
+    "question": "What does 'sap' mean in the glossary?",
+    "options": [
+      "Protect carefully",
+      "Clean thoroughly",
+      "Make stronger",
+      "Gradually weaken"
+    ],
+    "answer": "Gradually weaken",
+    "explanation": "According to the glossary, 'sap' means 'gradually weaken'."
+  },
+  {
+    "question": "What effect does smoking in one's youth have on the body?",
+    "options": [
+      "It stunts the body",
+      "It strengthens the muscles",
+      "It increases height",
+      "It improves stamina"
+    ],
+    "answer": "It stunts the body",
+    "explanation": "The author warns that 'Smoking in your youth stunts the body, and clouds the brain.'"
+  },
+  {
+    "question": "What effect does smoking in one's youth have on the brain?",
+    "options": [
+      "It sharpens memory",
+      "It clouds the brain",
+      "It improves focus",
+      "It calms the mind"
+    ],
+    "answer": "It clouds the brain",
+    "explanation": "Smoking in youth clouds the brain, meaning it makes the mind uncertain or confused."
+  },
+  {
+    "question": "What does 'stunt' mean in the glossary?",
+    "options": [
+      "To help someone grow quickly",
+      "To speak loudly",
+      "To prevent something or somebody from growing properly",
+      "To run very fast"
+    ],
+    "answer": "To prevent something or somebody from growing properly",
+    "explanation": "The glossary defines 'stunt' as 'to prevent something or somebody from growing properly'."
+  },
+  {
+    "question": "What does 'cloud' mean in the context of 'clouds the brain'?",
+    "options": [
+      "To brighten up",
+      "To bring rain",
+      "To cool down",
+      "To make uncertain or confused"
+    ],
+    "answer": "To make uncertain or confused",
+    "explanation": "In the glossary, 'cloud' means 'to make uncertain or confused'."
+  },
+  {
+    "question": "What does the author advise us to be in all things?",
+    "options": [
+      "Temperate",
+      "Greedy",
+      "Reckless",
+      "Selfish"
+    ],
+    "answer": "Temperate",
+    "explanation": "The text states: 'Be temperate in all things, and beware of drink.'"
+  },
+  {
+    "question": "What is called 'the deadly enemy of health and efficiency'?",
+    "options": [
+      "Cleanliness",
+      "Drink",
+      "Fresh air",
+      "Recreation"
+    ],
+    "answer": "Drink",
+    "explanation": "The author warns to beware of drink, calling it 'the deadly enemy of health and efficiency.'"
+  },
+  {
+    "question": "What does the phrase 'beware of' mean?",
+    "options": [
+      "Be fond of something",
+      "Be proud of something",
+      "Be careful, be on your guard against something",
+      "Forget about something"
+    ],
+    "answer": "Be careful, be on your guard against something",
+    "explanation": "According to the glossary, 'beware of' means 'be careful, be on your guard against something'."
+  },
+  {
+    "question": "What is described as 'a priceless possession'?",
+    "options": [
+      "Money",
+      "A job",
+      "A house",
+      "Character"
+    ],
+    "answer": "Character",
+    "explanation": "The text says: 'Above all remember that your character is a priceless possession.'"
+  },
+  {
+    "question": "How should one keep one's character?",
+    "options": [
+      "Untarnished",
+      "Unimportant",
+      "Hidden",
+      "Weak"
+    ],
+    "answer": "Untarnished",
+    "explanation": "Because character is a priceless possession, we should keep it untarnished (without any black spot)."
+  },
+  {
+    "question": "What does 'untarnished' mean?",
+    "options": [
+      "Old and broken",
+      "Free from any black spot; pure and bright",
+      "Dirty and ruined",
+      "Expensive and rare"
+    ],
+    "answer": "Free from any black spot; pure and bright",
+    "explanation": "The glossary defines 'untarnish' as 'free from / without any black spot'."
+  },
+  {
+    "question": "What does 'above all' mean?",
+    "options": [
+      "Rarely",
+      "Finally",
+      "Most importantly",
+      "At the top of a hill"
+    ],
+    "answer": "Most importantly",
+    "explanation": "According to the glossary, 'above all' means 'most importantly'."
+  },
+  {
+    "question": "How should one behave with everybody to keep character untarnished?",
+    "options": [
+      "Be rude to everybody",
+      "Be jealous of everybody",
+      "Ignore everybody",
+      "Be considerate to everybody"
+    ],
+    "answer": "Be considerate to everybody",
+    "explanation": "The author advises being 'truthful in all things, considerate to everybody'."
+  },
+  {
+    "question": "What does 'considerate' mean in the glossary?",
+    "options": [
+      "Unselfish, giving thought to the happiness and comfort of others",
+      "Thinking only about oneself",
+      "Being very wealthy",
+      "Always arguing"
+    ],
+    "answer": "Unselfish, giving thought to the happiness and comfort of others",
+    "explanation": "The glossary defines 'considerate' as unselfish and giving thought to the happiness and comfort of others."
+  },
+  {
+    "question": "How should you treat your rivals according to the essay?",
+    "options": [
+      "Cheat your rivals",
+      "Be fair to your rivals",
+      "Hate your rivals",
+      "Avoid your rivals"
+    ],
+    "answer": "Be fair to your rivals",
+    "explanation": "The author tells students to be 'fair to your rivals'."
+  },
+  {
+    "question": "How should you treat all who are weak and suffering?",
+    "options": [
+      "Laugh at them",
+      "Leave them alone",
+      "Be kind and helpful to them",
+      "Blame them"
+    ],
+    "answer": "Be kind and helpful to them",
+    "explanation": "Students are advised to be 'kind and helpful to all who are weak and suffering'."
+  },
+  {
+    "question": "For what should you have the courage to stand up?",
+    "options": [
+      "What is easy and popular",
+      "What brings quick money",
+      "What harms others",
+      "What is good, pure and noble"
+    ],
+    "answer": "What is good, pure and noble",
+    "explanation": "The text says: 'do not be afraid to have courage to stand up for what is good, pure and noble.'"
+  },
+  {
+    "question": "What is described as 'a mean game trying to get something for nothing and at somebody's cost'?",
+    "options": [
+      "Gambling",
+      "Sports",
+      "Reading",
+      "Chess"
+    ],
+    "answer": "Gambling",
+    "explanation": "The author advises avoiding gambling in every form because it is a mean game at somebody's cost."
+  },
+  {
+    "question": "What does the author advise us to do for 'hard times'?",
+    "options": [
+      "Forget about the future",
+      "Make provision for hard times",
+      "Spend all earnings immediately",
+      "Borrow money from rivals"
+    ],
+    "answer": "Make provision for hard times",
+    "explanation": "The text gives the concise advice: 'Make provision for hard times.'"
+  },
+  {
+    "question": "What should be avoided in your leisure hours?",
+    "options": [
+      "Good companionship",
+      "Reading good books",
+      "Mere idling",
+      "Interesting hobbies"
+    ],
+    "answer": "Mere idling",
+    "explanation": "The author states: 'In your leisure hours, avoid mere idling.'"
+  },
+  {
+    "question": "How should you fill your leisure hours?",
+    "options": [
+      "With sleeping and gossiping",
+      "With mere idling",
+      "With gambling and drinking",
+      "With interesting hobbies, good books, and good companionships"
+    ],
+    "answer": "With interesting hobbies, good books, and good companionships",
+    "explanation": "Leisure hours should be filled with interesting hobbies, good books, and associations that influence you for good."
+  },
+  {
+    "question": "Complete the saying from the text: 'To a large extent, you will be known by the _____ you keep.'",
+    "options": [
+      "company",
+      "money",
+      "books",
+      "clothes"
+    ],
+    "answer": "company",
+    "explanation": "The text states: 'To a large extent, you will be known by the company you keep.'"
+  },
+  {
+    "question": "Which phrase describes the ideal combination of mind and body mentioned at the end of the essay?",
+    "options": [
+      "A fast mind in a weak body",
+      "A sound mind in a sound body",
+      "A rich mind in a tired body",
+      "A proud mind in a strong body"
+    ],
+    "answer": "A sound mind in a sound body",
+    "explanation": "The concluding paragraph begins with 'With a sound mind in a sound body...'."
+  },
+  {
+    "question": "Along with a sound mind, sound body, good character, and courteous manners, what else is required to be a real success?",
+    "options": [
+      "Avoiding all duties",
+      "Fame on television",
+      "Loyalty to the duties of your nation and its high ideals",
+      "Large property"
+    ],
+    "answer": "Loyalty to the duties of your nation and its high ideals",
+    "explanation": "The essay highlights 'loyalty to the duties of your nation and its high ideals' as essential for real success."
+  },
+  {
+    "question": "By following the author's advice, what will you become to your family?",
+    "options": [
+      "A burden to your family",
+      "A rival to your family",
+      "A stranger to your family",
+      "A credit to your family"
+    ],
+    "answer": "A credit to your family",
+    "explanation": "The author writes that you will, by God's grace, be 'a credit to your family, a good citizen, and in your whole life, a real success.'"
+  },
+  {
+    "question": "What does 'recreation' mean in the glossary?",
+    "options": [
+      "A hobby, amusement, game or pastime",
+      "Hard manual labour",
+      "A final examination",
+      "A medical treatment"
+    ],
+    "answer": "A hobby, amusement, game or pastime",
+    "explanation": "The glossary defines 'recreation' as 'a hobby, amusement, game or pastime'."
+  },
+  {
+    "question": "What does 'ambitious' mean according to the glossary?",
+    "options": [
+      "Satisfied with nothing",
+      "Actively seeking success, wealth, status etc.",
+      "Feeling lazy and tired",
+      "Afraid of challenges"
+    ],
+    "answer": "Actively seeking success, wealth, status etc.",
+    "explanation": "The glossary defines 'ambitious' as 'actively seeking success, wealth, status etc.'"
+  },
+  {
+    "question": "What does 'succeed' mean in the glossary?",
+    "options": [
+      "To give up easily",
+      "To delay a task",
+      "To achieve a desired aim",
+      "To fail repeatedly"
+    ],
+    "answer": "To achieve a desired aim",
+    "explanation": "According to the glossary, 'succeed' means 'to achieve a desired aim'."
+  },
+  {
+    "question": "What does 'secure' mean in the glossary?",
+    "options": [
+      "To sell something",
+      "To lose something",
+      "To hide something",
+      "To obtain something"
+    ],
+    "answer": "To obtain something",
+    "explanation": "The glossary defines 'secure' as 'to obtain something'."
+  },
+  {
+    "question": "What does 'as far as' mean in the glossary?",
+    "options": [
+      "To the extent that",
+      "Far away from home",
+      "For a long time",
+      "As fast as possible"
+    ],
+    "answer": "To the extent that",
+    "explanation": "In the glossary, 'as far as' means 'to the extent that'."
+  },
+  {
+    "question": "What does the formal phrase 'as to' mean?",
+    "options": [
+      "Instead of",
+      "About, concerning",
+      "Because of",
+      "In addition to"
+    ],
+    "answer": "About, concerning",
+    "explanation": "The glossary defines 'as to (formal)' as 'about, concerning'."
+  },
+  {
+    "question": "Which word means 'polite or well-mannered'?",
+    "options": [
+      "Mean",
+      "Sorrowful",
+      "Courteous",
+      "Deadly"
+    ],
+    "answer": "Courteous",
+    "explanation": "In the matching exercise, 'courteous' matches 'polite or well-mannered'."
+  },
+  {
+    "question": "Which word means 'mercy' in the vocabulary matching exercise?",
+    "options": [
+      "Sap",
+      "Stunt",
+      "Fair",
+      "Grace"
+    ],
+    "answer": "Grace",
+    "explanation": "In Section I(i), 'grace' matches 'mercy'."
+  },
+  {
+    "question": "Which word means 'chiefly or mainly'?",
+    "options": [
+      "Largely",
+      "Above all",
+      "Untarnished",
+      "For good"
+    ],
+    "answer": "Largely",
+    "explanation": "In the matching exercise, 'largely' matches 'chiefly or mainly'."
+  },
+  {
+    "question": "Which word matches 'habit of betting money'?",
+    "options": [
+      "Welfare",
+      "Gambling",
+      "Provision",
+      "Recreation"
+    ],
+    "answer": "Gambling",
+    "explanation": "In Section I(i), 'gambling' matches 'habit of betting money'."
+  },
+  {
+    "question": "Which word matches 'honest' in the vocabulary matching exercise?",
+    "options": [
+      "Mean",
+      "Deadly",
+      "Fair",
+      "Sorrowful"
+    ],
+    "answer": "Fair",
+    "explanation": "In Section I(i), 'fair' matches 'honest'."
+  },
+  {
+    "question": "What is the single word for 'too valuable to have a price'?",
+    "options": [
+      "Temporary",
+      "Costly",
+      "Worthless",
+      "Priceless"
+    ],
+    "answer": "Priceless",
+    "explanation": "In Section I(ii), 'too valuable to have a price' is expressed by 'priceless'."
+  },
+  {
+    "question": "What is the single word for 'quality of being loyal'?",
+    "options": [
+      "Loyalty",
+      "Ambition",
+      "Courtesy",
+      "Efficiency"
+    ],
+    "answer": "Loyalty",
+    "explanation": "In Section I(ii), 'quality of being loyal' is 'loyalty'."
+  },
+  {
+    "question": "What is the single word for 'quality of being efficient'?",
+    "options": [
+      "Provision",
+      "Efficiency",
+      "Welfare",
+      "Loyalty"
+    ],
+    "answer": "Efficiency",
+    "explanation": "The single word for 'quality of being efficient' is 'efficiency'."
+  },
+  {
+    "question": "What is the single word for 'profession or a job of a person'?",
+    "options": [
+      "Education",
+      "Recreation",
+      "Occupation",
+      "Association"
+    ],
+    "answer": "Occupation",
+    "explanation": "A person's profession or job is called an 'occupation'."
+  },
+  {
+    "question": "What is the noun form of the verb 'calculate'?",
+    "options": [
+      "Calculated",
+      "Calculating",
+      "Calculatorly",
+      "Calculation"
+    ],
+    "answer": "Calculation",
+    "explanation": "Converting the verb 'calculate' to a noun gives 'calculation'."
+  },
+  {
+    "question": "What is the noun form of the verb 'associate'?",
+    "options": [
+      "Association",
+      "Associating",
+      "Associatehood",
+      "Associated"
+    ],
+    "answer": "Association",
+    "explanation": "The noun form of 'associate' is 'association'."
+  },
+  {
+    "question": "What is the noun form of the verb 'consider'?",
+    "options": [
+      "Considering",
+      "Consideration",
+      "Considerate",
+      "Considered"
+    ],
+    "answer": "Consideration",
+    "explanation": "The noun form of 'consider' is 'consideration'."
+  },
+  {
+    "question": "What is the noun form of the verb 'educate'?",
+    "options": [
+      "Educated",
+      "Educating",
+      "Education",
+      "Educative"
+    ],
+    "answer": "Education",
+    "explanation": "The noun form of 'educate' is 'education'."
+  },
+  {
+    "question": "What is the noun form of the verb 'hesitate'?",
+    "options": [
+      "Hesitant",
+      "Hesitating",
+      "Hesitated",
+      "Hesitation"
+    ],
+    "answer": "Hesitation",
+    "explanation": "The noun form of 'hesitate' is 'hesitation'."
+  },
+  {
+    "question": "What is the noun form of the verb 'profess'?",
+    "options": [
+      "Profession",
+      "Professing",
+      "Professional",
+      "Professed"
+    ],
+    "answer": "Profession",
+    "explanation": "The noun form of 'profess' is 'profession'."
+  },
+  {
+    "question": "What is the noun form of the verb 'occupy'?",
+    "options": [
+      "Occupied",
+      "Occupation",
+      "Occupier",
+      "Occupying"
+    ],
+    "answer": "Occupation",
+    "explanation": "The noun form of 'occupy' is 'occupation'."
+  },
+  {
+    "question": "What is the correct '-ing' form of the verb 'decide'?",
+    "options": [
+      "decidding",
+      "decideing",
+      "deciding",
+      "decidying"
+    ],
+    "answer": "deciding",
+    "explanation": "Drop the final silent 'e' before adding '-ing': decide → deciding."
+  },
+  {
+    "question": "What is the correct '-ing' form of the verb 'make'?",
+    "options": [
+      "makking",
+      "makeing",
+      "maiking",
+      "making"
+    ],
+    "answer": "making",
+    "explanation": "Drop the final 'e' before adding '-ing': make → making."
+  },
+  {
+    "question": "What is the correct '-ing' form of the verb 'occupy'?",
+    "options": [
+      "occupying",
+      "occuppying",
+      "occuping",
+      "occupeing"
+    ],
+    "answer": "occupying",
+    "explanation": "Keep the 'y' and add '-ing': occupy → occupying."
+  },
+  {
+    "question": "What is the correct '-ing' form of the verb 'part'?",
+    "options": [
+      "partting",
+      "parting",
+      "parteing",
+      "partyng"
+    ],
+    "answer": "parting",
+    "explanation": "Simply add '-ing' to 'part': part → parting."
+  },
+  {
+    "question": "What is the correct '-ing' form of the verb 'begin'?",
+    "options": [
+      "beegning",
+      "beginng",
+      "beginning",
+      "begining"
+    ],
+    "answer": "beginning",
+    "explanation": "Double the final consonant 'n' before adding '-ing': begin → beginning."
+  },
+  {
+    "question": "What is the correct '-ing' form of the verb 'gamble'?",
+    "options": [
+      "gamblling",
+      "gambleing",
+      "gambeling",
+      "gambling"
+    ],
+    "answer": "gambling",
+    "explanation": "Drop the final silent 'e' before adding '-ing': gamble → gambling."
+  },
+  {
+    "question": "What is the correct '-ing' form of the verb 'sap'?",
+    "options": [
+      "sapping",
+      "sappng",
+      "sapeing",
+      "saping"
+    ],
+    "answer": "sapping",
+    "explanation": "Double the final consonant 'p' in a short vowel-consonant verb: sap → sapping."
+  },
+  {
+    "question": "What is the correct '-ing' form of the verb 'promise'?",
+    "options": [
+      "promiseing",
+      "promising",
+      "promissing",
+      "promisyng"
+    ],
+    "answer": "promising",
+    "explanation": "Drop the final 'e' before adding '-ing': promise → promising."
+  },
+  {
+    "question": "What is the correct '-ing' form of the verb 'forget'?",
+    "options": [
+      "forgting",
+      "forgeting",
+      "forgetting",
+      "forgeteing"
+    ],
+    "answer": "forgetting",
+    "explanation": "Double the final consonant 't' before adding '-ing': forget → forgetting."
+  },
+  {
+    "question": "What is the correct '-ing' form of the verb 'study'?",
+    "options": [
+      "studiing",
+      "studing",
+      "studeying",
+      "studying"
+    ],
+    "answer": "studying",
+    "explanation": "Keep the 'y' and add '-ing': study → studying."
+  },
+  {
+    "question": "What is the correct '-ing' form of the verb 'provide'?",
+    "options": [
+      "providing",
+      "providng",
+      "provideing",
+      "providding"
+    ],
+    "answer": "providing",
+    "explanation": "Drop the final 'e' before adding '-ing': provide → providing."
+  },
+  {
+    "question": "What part of speech are the words 'although' and 'though'?",
+    "options": [
+      "Pronouns",
+      "Conjunctions",
+      "Adjectives",
+      "Prepositions"
+    ],
+    "answer": "Conjunctions",
+    "explanation": "Both 'although' and 'though' are used as conjunctions to join two contrasting statements."
+  },
+  {
+    "question": "Combine using 'although': 'My bicycle is very old. It will run well.'",
+    "options": [
+      "Although it will run well, my bicycle is very old.",
+      "My bicycle although is very old it will run well.",
+      "Although my bicycle is very old, it will run well.",
+      "My bicycle is very old although it will run well."
+    ],
+    "answer": "Although my bicycle is very old, it will run well.",
+    "explanation": "'Although' introduces the contrasting condition: 'Although my bicycle is very old, it will run well.'"
+  },
+  {
+    "question": "Combine using 'though': 'The man is poor. He is happy.'",
+    "options": [
+      "Though the man is happy, he is poor.",
+      "Though poor, the man is not happy.",
+      "The man is poor though happy.",
+      "Though the man is poor, he is happy."
+    ],
+    "answer": "Though the man is poor, he is happy.",
+    "explanation": "'Though the man is poor, he is happy.' correctly joins the two contrasting statements."
+  },
+  {
+    "question": "Combine using 'although': 'It was raining heavily. I went out without a raincoat.'",
+    "options": [
+      "Although it was raining heavily, I went out without a raincoat.",
+      "It was raining heavily although I stayed inside.",
+      "I went out without a raincoat although it was sunny.",
+      "Although I went out, it was raining heavily."
+    ],
+    "answer": "Although it was raining heavily, I went out without a raincoat.",
+    "explanation": "It accurately expresses the contrast between heavy rain and going out without a raincoat."
+  },
+  {
+    "question": "Combine using 'though': 'He went on running. He was tired.'",
+    "options": [
+      "Though he went on running, he was not tired.",
+      "He went on running though he was tired.",
+      "He was tired though he stopped running.",
+      "He ran though he was fresh."
+    ],
+    "answer": "He went on running though he was tired.",
+    "explanation": "'He went on running though he was tired.' properly joins the contrasting ideas."
+  },
+  {
+    "question": "Combine using 'although': 'The bus was overloaded. We were able to find seats.'",
+    "options": [
+      "Although we found seats, the bus was empty.",
+      "We were not able to find seats although the bus was overloaded.",
+      "Although the bus was overloaded, we were able to find seats.",
+      "The bus was overloaded although we stood."
+    ],
+    "answer": "Although the bus was overloaded, we were able to find seats.",
+    "explanation": "It shows the contrast between the bus being overloaded and finding seats."
+  },
+  {
+    "question": "Combine using 'though': 'My granny is eighty. She still likes singing devotional songs.'",
+    "options": [
+      "My granny is eighty though she dislikes singing.",
+      "My granny though is eighty and likes sleeping.",
+      "Though she likes singing, my granny is young.",
+      "Though my granny is eighty, she still likes singing devotional songs."
+    ],
+    "answer": "Though my granny is eighty, she still likes singing devotional songs.",
+    "explanation": "'Though' joins the granny's age with her love for singing devotional songs."
+  },
+  {
+    "question": "Combine using 'although': 'They are sisters. They never talk to each other.'",
+    "options": [
+      "Although they are sisters, they never talk to each other.",
+      "They are not sisters although they talk.",
+      "They are sisters although they always talk.",
+      "Although they never talk, they are friends."
+    ],
+    "answer": "Although they are sisters, they never talk to each other.",
+    "explanation": "It highlights the contrast between being sisters and never talking."
+  },
+  {
+    "question": "Combine using 'though': 'The boy looks weak. He is really very strong.'",
+    "options": [
+      "The boy is weak though he looks strong.",
+      "Though the boy looks weak, he is really very strong.",
+      "Though the boy is strong, he looks strong.",
+      "The boy looks weak though he is tired."
+    ],
+    "answer": "Though the boy looks weak, he is really very strong.",
+    "explanation": "It correctly contrasts appearance (weak) with reality (very strong)."
+  },
+  {
+    "question": "Which subject is usually NOT expressed in an imperative sentence?",
+    "options": [
+      "she",
+      "they",
+      "you",
+      "he"
+    ],
+    "answer": "you",
+    "explanation": "In imperative sentences, the subject 'you' is usually not mentioned."
+  },
+  {
+    "question": "What can an imperative sentence express?",
+    "options": [
+      "Only a past event",
+      "Only a question",
+      "Only a future prediction",
+      "An order, request, advice, command, warning, or suggestion"
+    ],
+    "answer": "An order, request, advice, command, warning, or suggestion",
+    "explanation": "Section J(b) explains that imperative sentences express an order, request, advice, command, warning, or suggestion."
+  },
+  {
+    "question": "Turn into an imperative: 'I want you to get up early in the morning.'",
+    "options": [
+      "Get up early in the morning.",
+      "Did you get up early?",
+      "You get up early.",
+      "Getting up early in the morning."
+    ],
+    "answer": "Get up early in the morning.",
+    "explanation": "Removing 'I want you to' leaves the base verb form: 'Get up early in the morning.'"
+  },
+  {
+    "question": "Turn into an imperative: 'The commander ordered the soldiers to march forward.'",
+    "options": [
+      "Marching forward.",
+      "March forward.",
+      "Soldiers march forward yesterday.",
+      "You should march."
+    ],
+    "answer": "March forward.",
+    "explanation": "The direct command in imperative form is 'March forward.'"
+  },
+  {
+    "question": "Turn into an imperative: 'The doctor advised him to take this medicine after food.'",
+    "options": [
+      "He takes this medicine after food.",
+      "Taking this medicine after food.",
+      "Take this medicine after food.",
+      "Will you take medicine?"
+    ],
+    "answer": "Take this medicine after food.",
+    "explanation": "The advice in imperative form is 'Take this medicine after food.'"
+  },
+  {
+    "question": "Turn into an imperative: 'The watchman warned you to beware of the dog.'",
+    "options": [
+      "Dog is dangerous.",
+      "Bewaring of the dog.",
+      "You beware of the dog.",
+      "Beware of the dog."
+    ],
+    "answer": "Beware of the dog.",
+    "explanation": "The warning in imperative form is 'Beware of the dog.'"
+  },
+  {
+    "question": "Which of the following is an example of an imperative sentence from the text?",
+    "options": [
+      "Avoid anything that will sap your health.",
+      "Success in life is not easily secured.",
+      "You are now about to leave school.",
+      "Smoking in your youth stunts the body."
+    ],
+    "answer": "Avoid anything that will sap your health.",
+    "explanation": "'Avoid anything that will sap your health.' begins with a base verb and omits the subject 'you'."
+  },
+  {
+    "question": "Which sentence in Section J(b) is given as an example of an imperative?",
+    "options": [
+      "My bicycle is very old.",
+      "Make provision for hard times.",
+      "The man is poor.",
+      "He is leaving school."
+    ],
+    "answer": "Make provision for hard times.",
+    "explanation": "'Make provision for hard times.' is explicitly listed as an imperative example."
+  },
+  {
+    "question": "Can an imperative sentence be made negative?",
+    "options": [
+      "Only with 'although'.",
+      "No, never.",
+      "Yes, it can be made negative.",
+      "Only in past tense."
+    ],
+    "answer": "Yes, it can be made negative.",
+    "explanation": "The grammar notes state: 'the sentence can be made negative.'"
+  },
+  {
+    "question": "Which four areas are listed for group note-making in Section K ('Let's write')?",
+    "options": [
+      "Banking, Trade, Farming, Fishing",
+      "Science, History, Geography, Maths",
+      "Sports, Music, Dance, Art",
+      "Choosing a profession, Good health, Sound character, Use of leisure hours"
+    ],
+    "answer": "Choosing a profession, Good health, Sound character, Use of leisure hours",
+    "explanation": "Section K assigns those exact four areas: Choosing a profession, Good health, Sound character, and Use of leisure hours."
+  },
+  {
+    "question": "What does the author mean by 'play the game, and to do it in every sense of the word'?",
+    "options": [
+      "Face life's challenges fairly, energetically, and honestly",
+      "Avoid working hard",
+      "Play video games all day",
+      "Only play cricket and football"
+    ],
+    "answer": "Face life's challenges fairly, energetically, and honestly",
+    "explanation": "It means keeping oneself strong and fit to face all duties and challenges of life fairly and wholeheartedly."
+  },
+  {
+    "question": "Why does Lord Eustace Percy call the essay 'School's Goodbye'?",
+    "options": [
+      "It is about summer vacation",
+      "It is a farewell message to students leaving school",
+      "It is about closing a school permanently",
+      "It is about a school picnic"
+    ],
+    "answer": "It is a farewell message to students leaving school",
+    "explanation": "The essay conveys a farewell message and advice to students who are about to leave school."
+  },
+  {
+    "question": "According to the text, what happens if you do not continue learning after school?",
+    "options": [
+      "You will never need a job",
+      "You will have better health",
+      "You will find it hard to succeed in your trade or profession",
+      "You will immediately become rich"
+    ],
+    "answer": "You will find it hard to succeed in your trade or profession",
+    "explanation": "The text states that if you are ambitious to succeed in any trade or profession, you must continue your education."
+  },
+  {
+    "question": "What is the tone of Lord Eustace Percy's essay 'School's Goodbye'?",
+    "options": [
+      "Angry and harsh",
+      "Sad and hopeless",
+      "Sarcastic and mocking",
+      "Advisory, encouraging, and warm"
+    ],
+    "answer": "Advisory, encouraging, and warm",
+    "explanation": "The author sends best wishes and offers constructive guidance for the students' future welfare."
+  },
+  {
+    "question": "Which habit is specifically mentioned as stunting the body in youth?",
+    "options": [
+      "Smoking",
+      "Reading",
+      "Studying",
+      "Walking"
+    ],
+    "answer": "Smoking",
+    "explanation": "The text warns: 'Smoking in your youth stunts the body, and clouds the brain.'"
+  },
+  {
+    "question": "Which of the following is NOT listed as a way to keep the body fit?",
+    "options": [
+      "Regular habits",
+      "Gambling",
+      "Fresh air",
+      "Cleanliness"
+    ],
+    "answer": "Gambling",
+    "explanation": "Cleanliness, fresh air, regular habits, and suitable recreations keep the body fit; gambling is condemned."
+  },
+  {
+    "question": "What is meant by 'hard times' in the advice 'Make provision for hard times'?",
+    "options": [
+      "Late nights",
+      "A math exam",
+      "Difficult periods like monetary crisis or illness",
+      "Heavy rainfall"
+    ],
+    "answer": "Difficult periods like monetary crisis or illness",
+    "explanation": "Section G(3) gives 'Monetary crisis' as an example of hard times, for which 'Savings' is the provision."
+  },
+  {
+    "question": "According to Section G(3), what provision is paired with 'Monetary crisis'?",
+    "options": [
+      "Smoking",
+      "Gambling",
+      "Idling",
+      "Savings"
+    ],
+    "answer": "Savings",
+    "explanation": "Section G(3) explicitly pairs 'Monetary crisis' with 'Savings'."
+  },
+  {
+    "question": "According to Section G(1), what is given as the first way to continue learning after school?",
+    "options": [
+      "Self-study",
+      "Sleeping",
+      "Idling",
+      "Gambling"
+    ],
+    "answer": "Self-study",
+    "explanation": "Section G(1) lists 'Self-study' as the suggested way to continue learning."
+  },
+  {
+    "question": "According to Section G(2), what is the example given for what teachers advise us to do?",
+    "options": [
+      "Avoid all books",
+      "Work hard at our studies",
+      "Ignore our health",
+      "Stop going to school"
+    ],
+    "answer": "Work hard at our studies",
+    "explanation": "Section G(2) states: 'Our teachers advise us to: a. work hard our studies.'"
+  },
+  {
+    "question": "According to Section G(4), what is the first duty of a good citizen stated in the book?",
+    "options": [
+      "Break traffic rules",
+      "Avoid paying taxes",
+      "Sacrifice for the nation",
+      "Ignore the poor"
+    ],
+    "answer": "Sacrifice for the nation",
+    "explanation": "Section G(4) lists '1. Sacrifice for the nation' as the example duty of a good citizen."
+  },
+  {
+    "question": "Which two topics are given for group discussion in Section H ('Let's listen and speak')?",
+    "options": [
+      "Movies and Music",
+      "Science and Technology",
+      "Smoking and Drinking",
+      "Rights of a good citizen and Duties of a good citizen"
+    ],
+    "answer": "Rights of a good citizen and Duties of a good citizen",
+    "explanation": "Section H divides students into two groups to discuss Rights of a good citizen and Duties of a good citizen."
+  },
+  {
+    "question": "Combine using 'although': 'Bubli has a scooty. She often goes to school on foot.'",
+    "options": [
+      "Although Bubli has a scooty, she often goes to school on foot.",
+      "Bubli has a scooty although she drives it.",
+      "Although she goes on foot, Bubli has no scooty.",
+      "Bubli goes on foot although she has a car."
+    ],
+    "answer": "Although Bubli has a scooty, she often goes to school on foot.",
+    "explanation": "This sentence correctly combines the two contrasting statements from Section J(a)(vii)."
+  },
+  {
+    "question": "Combine using 'though': 'Jyotishree invited me cordially. I did not attend her birthday.'",
+    "options": [
+      "Jyotishree invited me though I went there.",
+      "Though Jyotishree invited me cordially, I did not attend her birthday.",
+      "Jyotishree invited me cordially though I attended.",
+      "Though I did not attend, she did not invite me."
+    ],
+    "answer": "Though Jyotishree invited me cordially, I did not attend her birthday.",
+    "explanation": "This correctly combines the contrasting statements from Section J(a)(ix)."
+  },
+  {
+    "question": "Which sentence from the text is an example of 'Although' joining two contrasting statements?",
+    "options": [
+      "You are now about to leave school.",
+      "Success in life depends largely on good health.",
+      "Although you are parting from school, we hope you will not forget it.",
+      "Make provision for hard times."
+    ],
+    "answer": "Although you are parting from school, we hope you will not forget it.",
+    "explanation": "The text uses 'Although' to contrast leaving school with not forgetting it."
+  },
+  {
+    "question": "Which of the following words is the opposite of 'weak'?",
+    "options": [
+      "Old",
+      "Poor",
+      "Tired",
+      "Strong"
+    ],
+    "answer": "Strong",
+    "explanation": "In the chapter, 'strong' is the antonym of 'weak'."
+  },
+  {
+    "question": "Which of the following words is the opposite of 'truthful'?",
+    "options": [
+      "Dishonest",
+      "Noble",
+      "Pure",
+      "Fair"
+    ],
+    "answer": "Dishonest",
+    "explanation": "To be truthful means to be honest; its opposite is dishonest."
+  },
+  {
+    "question": "Which of the following words is the opposite of 'kind'?",
+    "options": [
+      "Courteous",
+      "Cruel",
+      "Considerate",
+      "Helpful"
+    ],
+    "answer": "Cruel",
+    "explanation": "The opposite of 'kind' is 'cruel'."
+  },
+  {
+    "question": "Which of the following words is the opposite of 'pure'?",
+    "options": [
+      "Noble",
+      "Good",
+      "Impure",
+      "Bright"
+    ],
+    "answer": "Impure",
+    "explanation": "Adding the prefix 'im-' to 'pure' forms its antonym 'impure'."
+  },
+  {
+    "question": "Which of the following words is the opposite of 'happy'?",
+    "options": [
+      "Cheerful",
+      "Interesting",
+      "Bright",
+      "Sorrowful"
+    ],
+    "answer": "Sorrowful",
+    "explanation": "Both 'unhappy' and 'sorrowful' are opposites of 'happy'; 'sorrowful' is used in the Lead-in."
+  },
+  {
+    "question": "Which of the following words is the opposite of 'success'?",
+    "options": [
+      "Failure",
+      "Efficiency",
+      "Welfare",
+      "Progress"
+    ],
+    "answer": "Failure",
+    "explanation": "The antonym of 'success' is 'failure'."
+  },
+  {
+    "question": "Which of the following words is the opposite of 'suitable'?",
+    "options": [
+      "Strong",
+      "Unsuitable",
+      "Fit",
+      "Regular"
+    ],
+    "answer": "Unsuitable",
+    "explanation": "The antonym of 'suitable' is 'unsuitable'."
+  },
+  {
+    "question": "Which of the following words is the opposite of 'cleanliness'?",
+    "options": [
+      "Health",
+      "Freshness",
+      "Dirtiness",
+      "Fitness"
+    ],
+    "answer": "Dirtiness",
+    "explanation": "The opposite of 'cleanliness' is 'dirtiness'."
+  },
+  {
+    "question": "Which of the following words is the opposite of 'loyalty'?",
+    "options": [
+      "Charity",
+      "Courtesy",
+      "Honesty",
+      "Disloyalty"
+    ],
+    "answer": "Disloyalty",
+    "explanation": "Adding the prefix 'dis-' to 'loyalty' forms 'disloyalty'."
+  },
+  {
+    "question": "Which of the following words is the opposite of 'courteous'?",
+    "options": [
+      "Rude",
+      "Gentle",
+      "Polite",
+      "Kind"
+    ],
+    "answer": "Rude",
+    "explanation": "'Courteous' means polite; its opposite is 'rude' or 'discourteous'."
+  },
+  {
+    "question": "Which of the following words is a synonym of 'aim'?",
+    "options": [
+      "Mistake",
+      "Goal",
+      "Loss",
+      "Habit"
+    ],
+    "answer": "Goal",
+    "explanation": "An 'aim' is a desired objective or 'goal'."
+  },
+  {
+    "question": "Which of the following words is a synonym of 'occupation'?",
+    "options": [
+      "Hobby",
+      "Game",
+      "Profession",
+      "Leisure"
+    ],
+    "answer": "Profession",
+    "explanation": "The essay uses 'trade', 'profession', and 'occupation' as closely related terms for a job."
+  },
+  {
+    "question": "Which of the following words is a synonym of 'advice'?",
+    "options": [
+      "Complaint",
+      "Order",
+      "Threat",
+      "Guidance"
+    ],
+    "answer": "Guidance",
+    "explanation": "'Advice' means helpful counsel or 'guidance'."
+  },
+  {
+    "question": "Which of the following words is a synonym of 'noble'?",
+    "options": [
+      "Virtuous",
+      "Cruel",
+      "Selfish",
+      "Mean"
+    ],
+    "answer": "Virtuous",
+    "explanation": "'Noble' refers to having high moral qualities, similar to 'virtuous'."
+  },
+  {
+    "question": "Which of the following words is a synonym of 'leisure'?",
+    "options": [
+      "Exam time",
+      "Free time",
+      "Hard time",
+      "Work time"
+    ],
+    "answer": "Free time",
+    "explanation": "'Leisure hours' refers to free time when one is not working."
+  },
+  {
+    "question": "Which of the following words is a synonym of 'companion'?",
+    "options": [
+      "Enemy",
+      "Stranger",
+      "Friend",
+      "Rival"
+    ],
+    "answer": "Friend",
+    "explanation": "A 'companion' is an associate or 'friend'."
+  },
+  {
+    "question": "Which of the following words is a synonym of 'courage'?",
+    "options": [
+      "Doubt",
+      "Fear",
+      "Weakness",
+      "Bravery"
+    ],
+    "answer": "Bravery",
+    "explanation": "'Courage' means mental or moral strength, i.e. 'bravery'."
+  },
+  {
+    "question": "Which of the following words is a synonym of 'doubt'?",
+    "options": [
+      "Uncertainty",
+      "Trust",
+      "Certainty",
+      "Confidence"
+    ],
+    "answer": "Uncertainty",
+    "explanation": "'In doubt' means feeling 'uncertainty'."
+  },
+  {
+    "question": "Which of the following words is a synonym of 'hesitate'?",
+    "options": [
+      "Decide quickly",
+      "Pause in uncertainty",
+      "Rush forward",
+      "Shout loudly"
+    ],
+    "answer": "Pause in uncertainty",
+    "explanation": "To 'hesitate' means to pause before saying or doing something."
+  },
+  {
+    "question": "Which of the following words is a synonym of 'influence'?",
+    "options": [
+      "Absence",
+      "Loss",
+      "Effect",
+      "Silence"
+    ],
+    "answer": "Effect",
+    "explanation": "An 'influence for good' means a positive 'effect' on someone."
+  },
+  {
+    "question": "What does the author mean by 'a job that can only last for a short time'?",
+    "options": [
+      "A family business",
+      "A permanent career",
+      "A government service",
+      "A temporary job"
+    ],
+    "answer": "A temporary job",
+    "explanation": "A job that lasts only for a short time is a temporary job."
+  },
+  {
+    "question": "Why does the author advise against gambling?",
+    "options": [
+      "It is a mean game trying to get something for nothing at somebody's cost",
+      "It is too difficult to learn",
+      "It improves health",
+      "It takes too much fresh air"
+    ],
+    "answer": "It is a mean game trying to get something for nothing at somebody's cost",
+    "explanation": "The text condemns gambling as a mean game seeking gain at another person's expense."
+  },
+  {
+    "question": "What is the verb form of the noun 'education'?",
+    "options": [
+      "Educated",
+      "Educate",
+      "Educational",
+      "Educative"
+    ],
+    "answer": "Educate",
+    "explanation": "The verb form of 'education' is 'educate'."
+  },
+  {
+    "question": "What is the verb form of the noun 'decision'?",
+    "options": [
+      "Deciding",
+      "Decisive",
+      "Decide",
+      "Decidedly"
+    ],
+    "answer": "Decide",
+    "explanation": "The verb form of 'decision' is 'decide'."
+  },
+  {
+    "question": "What is the verb form of the noun 'provision'?",
+    "options": [
+      "Provided",
+      "Provider",
+      "Provisional",
+      "Provide"
+    ],
+    "answer": "Provide",
+    "explanation": "The verb form of 'provision' is 'provide'."
+  },
+  {
+    "question": "What is the adjective form of the noun 'truth'?",
+    "options": [
+      "Truthful",
+      "Truly",
+      "Untruth",
+      "Truthfully"
+    ],
+    "answer": "Truthful",
+    "explanation": "The adjective form of 'truth' is 'truthful'."
+  },
+  {
+    "question": "What is the adjective form of the noun 'health'?",
+    "options": [
+      "Heal",
+      "Healthy",
+      "Healthiness",
+      "Healthily"
+    ],
+    "answer": "Healthy",
+    "explanation": "The adjective form of 'health' is 'healthy'."
+  },
+  {
+    "question": "What is the adjective form of the noun 'ambition'?",
+    "options": [
+      "Ambite",
+      "Ambitioned",
+      "Ambitious",
+      "Ambitiously"
+    ],
+    "answer": "Ambitious",
+    "explanation": "The adjective form of 'ambition' is 'ambitious'."
+  },
+  {
+    "question": "What is the adjective form of the noun 'courtesy'?",
+    "options": [
+      "Courtier",
+      "Court",
+      "Courteously",
+      "Courteous"
+    ],
+    "answer": "Courteous",
+    "explanation": "The adjective form of 'courtesy' is 'courteous'."
+  },
+  {
+    "question": "What is the adjective form of the noun 'efficiency'?",
+    "options": [
+      "Efficient",
+      "Effect",
+      "Effort",
+      "Efficiently"
+    ],
+    "answer": "Efficient",
+    "explanation": "The adjective form of 'efficiency' is 'efficient'."
+  },
+  {
+    "question": "What is the adjective form of the noun 'loyalty'?",
+    "options": [
+      "Loyally",
+      "Loyal",
+      "Royalty",
+      "Royal"
+    ],
+    "answer": "Loyal",
+    "explanation": "The adjective form of 'loyalty' is 'loyal'."
+  },
+  {
+    "question": "What is the noun form of the adjective 'happy'?",
+    "options": [
+      "Happily",
+      "Unhappy",
+      "Happiness",
+      "Happen"
+    ],
+    "answer": "Happiness",
+    "explanation": "The noun form of 'happy' is 'happiness'."
+  },
+  {
+    "question": "What is the noun form of the adjective 'kind'?",
+    "options": [
+      "Kinder",
+      "Kindly",
+      "Kindest",
+      "Kindness"
+    ],
+    "answer": "Kindness",
+    "explanation": "The noun form of 'kind' is 'kindness'."
+  },
+  {
+    "question": "What is the noun form of the adjective 'strong'?",
+    "options": [
+      "Strength",
+      "Strongly",
+      "Strengthen",
+      "Stronger"
+    ],
+    "answer": "Strength",
+    "explanation": "The noun form of 'strong' is 'strength'."
+  },
+  {
+    "question": "What is the noun form of the adjective 'clean'?",
+    "options": [
+      "Cleaner",
+      "Cleanliness",
+      "Cleanly",
+      "Cleaning"
+    ],
+    "answer": "Cleanliness",
+    "explanation": "The noun form of 'clean' used in the text is 'cleanliness'."
+  },
+  {
+    "question": "Fill in the blank: 'You are now _____ to leave school.'",
+    "options": [
+      "above",
+      "after",
+      "about",
+      "under"
+    ],
+    "answer": "about",
+    "explanation": "The opening line of the essay reads: 'You are now about to leave school...'."
+  },
+  {
+    "question": "Fill in the blank: 'Success in life is not easily _____.'",
+    "options": [
+      "ignored",
+      "lost",
+      "avoided",
+      "secured"
+    ],
+    "answer": "secured",
+    "explanation": "The text says: 'Success in life is not easily secured; it only comes to those who work hard and continue learning.'"
+  },
+  {
+    "question": "Fill in the blank: 'Do not hesitate to ask advice _____ one of your teachers.'",
+    "options": [
+      "from",
+      "with",
+      "at",
+      "on"
+    ],
+    "answer": "from",
+    "explanation": "The correct preposition is 'from': 'ask advice from one of your teachers.'"
+  },
+  {
+    "question": "Fill in the blank: 'Beware _____ drink.'",
+    "options": [
+      "from",
+      "of",
+      "with",
+      "at"
+    ],
+    "answer": "of",
+    "explanation": "The fixed phrase is 'beware of': 'beware of drink.'"
+  },
+  {
+    "question": "Fill in the blank: 'Be considerate _____ everybody.'",
+    "options": [
+      "at",
+      "on",
+      "to",
+      "of"
+    ],
+    "answer": "to",
+    "explanation": "The text states: 'considerate to everybody'."
+  },
+  {
+    "question": "Fill in the blank: 'Be fair _____ your rivals.'",
+    "options": [
+      "in",
+      "for",
+      "at",
+      "to"
+    ],
+    "answer": "to",
+    "explanation": "The text states: 'fair to your rivals'."
+  },
+  {
+    "question": "Fill in the blank: 'Be kind and helpful to all who are weak and _____.'",
+    "options": [
+      "suffering",
+      "laughing",
+      "playing",
+      "running"
+    ],
+    "answer": "suffering",
+    "explanation": "The text advises being 'kind and helpful to all who are weak and suffering'."
+  },
+  {
+    "question": "Fill in the blank: 'Avoid gambling _____ every form.'",
+    "options": [
+      "by",
+      "in",
+      "at",
+      "on"
+    ],
+    "answer": "in",
+    "explanation": "The text states: 'Avoid gambling in every form'."
+  },
+  {
+    "question": "Fill in the blank: 'Make provision _____ hard times.'",
+    "options": [
+      "to",
+      "in",
+      "for",
+      "at"
+    ],
+    "answer": "for",
+    "explanation": "The text states: 'Make provision for hard times.'"
+  },
+  {
+    "question": "Fill in the blank: 'With a sound mind _____ a sound body...'",
+    "options": [
+      "by",
+      "on",
+      "at",
+      "in"
+    ],
+    "answer": "in",
+    "explanation": "The concluding sentence uses the proverb 'a sound mind in a sound body'."
+  },
+  {
+    "question": "Fill in the blank: 'Loyalty to the duties of your nation and its high _____.'",
+    "options": [
+      "ideals",
+      "games",
+      "jobs",
+      "habits"
+    ],
+    "answer": "ideals",
+    "explanation": "The text states: 'loyalty to the duties of your nation and its high ideals'."
+  },
+  {
+    "question": "Fill in the blank: 'You will, by God's _____, be a credit to your family.'",
+    "options": [
+      "luck",
+      "grace",
+      "money",
+      "job"
+    ],
+    "answer": "grace",
+    "explanation": "The text says: 'you will, by God's grace, be a credit to your family'."
+  },
+  {
+    "question": "Which sentence type is 'Do not be afraid to have courage to stand up for what is good.'?",
+    "options": [
+      "Interrogative",
+      "Exclamatory",
+      "Negative imperative",
+      "Declarative"
+    ],
+    "answer": "Negative imperative",
+    "explanation": "It begins with 'Do not' and omits the subject 'you', making it a negative imperative sentence."
+  },
+  {
+    "question": "Which sentence type is 'This is your final year in school.'?",
+    "options": [
+      "Interrogative",
+      "Exclamatory",
+      "Imperative",
+      "Declarative (Statement)"
+    ],
+    "answer": "Declarative (Statement)",
+    "explanation": "It makes a simple statement of fact."
+  },
+  {
+    "question": "Which question tag is used in the Lead-in: 'You will say goodbye to your school soon after your test examination is over, _____?'",
+    "options": [
+      "won't you",
+      "don't you",
+      "will you",
+      "aren't you"
+    ],
+    "answer": "won't you",
+    "explanation": "The Lead-in explicitly uses the tag question 'won't you?'."
+  },
+  {
+    "question": "What does 'in your leisure hours' mean?",
+    "options": [
+      "During examinations",
+      "During your free time",
+      "During sleep",
+      "During working hours"
+    ],
+    "answer": "During your free time",
+    "explanation": "Leisure hours are free hours when one is not occupied with work or study."
+  },
+  {
+    "question": "Why should we associate with good companions?",
+    "options": [
+      "Because they do our homework",
+      "Because they gamble with us",
+      "Because they exercise an influence for good over us",
+      "Because they lend us money"
+    ],
+    "answer": "Because they exercise an influence for good over us",
+    "explanation": "The text advises choosing companionships 'calculated to exercise over you an influence for good.'"
+  },
+  {
+    "question": "What is the main risk of keeping bad company?",
+    "options": [
+      "You will save more money",
+      "You will become healthier",
+      "You will study too much",
+      "You will be known by the company you keep"
+    ],
+    "answer": "You will be known by the company you keep",
+    "explanation": "The author warns that 'To a large extent, you will be known by the company you keep.'"
+  },
+  {
+    "question": "What are 'suitable recreations' meant to do?",
+    "options": [
+      "Keep the body fit and strong",
+      "Waste time",
+      "Cloud the brain",
+      "Sap one's health"
+    ],
+    "answer": "Keep the body fit and strong",
+    "explanation": "Cleanliness, fresh air, regular habits, and suitable recreations help make you strong and fit."
+  },
+  {
+    "question": "Which of the following best describes 'regular habits'?",
+    "options": [
+      "Sleeping during the day",
+      "Consistent daily routines for health and work",
+      "Skipping meals",
+      "Doing whatever you want anytime"
+    ],
+    "answer": "Consistent daily routines for health and work",
+    "explanation": "Regular habits maintain discipline and physical well-being."
+  },
+  {
+    "question": "According to Lord Eustace Percy, is education limited only to school years?",
+    "options": [
+      "Yes, it ends at age 15",
+      "Yes, it ends after the test exam",
+      "No, it must continue throughout life",
+      "No, it only happens in sports"
+    ],
+    "answer": "No, it must continue throughout life",
+    "explanation": "The author stresses that you must continue your education even after leaving school."
+  },
+  {
+    "question": "What does 'trade' mean in 'In whatever trade or profession you desire to follow'?",
+    "options": [
+      "A school subject",
+      "A hobby",
+      "A game",
+      "A skilled job or business"
+    ],
+    "answer": "A skilled job or business",
+    "explanation": "In this context, 'trade' refers to a skilled occupation or business."
+  },
+  {
+    "question": "Why should students not hesitate to consult teachers?",
+    "options": [
+      "Teachers can guide them in choosing the right profession",
+      "Teachers give away money",
+      "Teachers do the job for them",
+      "Teachers never give advice"
+    ],
+    "answer": "Teachers can guide them in choosing the right profession",
+    "explanation": "Students are told to ask advice from one of their teachers if in doubt about choosing a profession."
+  },
+  {
+    "question": "What is the opposite of 'interesting'?",
+    "options": [
+      "Noble",
+      "Boring",
+      "Exciting",
+      "Happy"
+    ],
+    "answer": "Boring",
+    "explanation": "'Boring' is the antonym of 'interesting'."
+  },
+  {
+    "question": "What is the opposite of 'regular'?",
+    "options": [
+      "Steady",
+      "Normal",
+      "Irregular",
+      "Usual"
+    ],
+    "answer": "Irregular",
+    "explanation": "Adding 'ir-' forms the antonym 'irregular'."
+  },
+  {
+    "question": "What is the opposite of 'fair'?",
+    "options": [
+      "Just",
+      "Equal",
+      "Honest",
+      "Unfair"
+    ],
+    "answer": "Unfair",
+    "explanation": "Adding 'un-' forms the antonym 'unfair'."
+  },
+  {
+    "question": "What is the opposite of 'considerate'?",
+    "options": [
+      "Inconsiderate",
+      "Kind",
+      "Unselfish",
+      "Helpful"
+    ],
+    "answer": "Inconsiderate",
+    "explanation": "Adding 'in-' forms the antonym 'inconsiderate'."
+  },
+  {
+    "question": "What is the opposite of 'afraid'?",
+    "options": [
+      "Scared",
+      "Courageous",
+      "Fearful",
+      "Timid"
+    ],
+    "answer": "Courageous",
+    "explanation": "'Courageous' (or brave) is the opposite of 'afraid'."
+  },
+  {
+    "question": "What is the opposite of 'good' as in 'a good citizen'?",
+    "options": [
+      "Fine",
+      "Noble",
+      "Bad",
+      "Pure"
+    ],
+    "answer": "Bad",
+    "explanation": "The antonym of 'good' is 'bad'."
+  },
+  {
+    "question": "What is the opposite of 'hard' in 'hard times'?",
+    "options": [
+      "Difficult",
+      "Severe",
+      "Tough",
+      "Easy"
+    ],
+    "answer": "Easy",
+    "explanation": "The opposite of 'hard' (difficult) is 'easy'."
+  },
+  {
+    "question": "What is the opposite of 'fit' in 'keep your body fit'?",
+    "options": [
+      "Unfit",
+      "Active",
+      "Strong",
+      "Healthy"
+    ],
+    "answer": "Unfit",
+    "explanation": "Adding 'un-' gives 'unfit'."
+  },
+  {
+    "question": "What is the opposite of 'fresh' in 'fresh air'?",
+    "options": [
+      "Clean",
+      "Stale",
+      "Pure",
+      "Cool"
+    ],
+    "answer": "Stale",
+    "explanation": "The opposite of 'fresh' air is 'stale' air."
+  },
+  {
+    "question": "What is the opposite of 'high' in 'high ideals'?",
+    "options": [
+      "Noble",
+      "Tall",
+      "Low",
+      "Great"
+    ],
+    "answer": "Low",
+    "explanation": "The opposite of 'high' is 'low'."
+  },
+  {
+    "question": "Which word means 'gradually weaken' in the text?",
+    "options": [
+      "Secure",
+      "Stunt",
+      "Cloud",
+      "Sap"
+    ],
+    "answer": "Sap",
+    "explanation": "The glossary defines 'sap' as 'gradually weaken'."
+  },
+  {
+    "question": "Which word means 'something that causes death or great harm'?",
+    "options": [
+      "Deadly",
+      "Noble",
+      "Priceless",
+      "Courteous"
+    ],
+    "answer": "Deadly",
+    "explanation": "Drink is called 'the deadly enemy of health and efficiency'."
+  },
+  {
+    "question": "Which phrase means 'to defend or support openly'?",
+    "options": [
+      "Beware of",
+      "Stand up for",
+      "As far as",
+      "Part from"
+    ],
+    "answer": "Stand up for",
+    "explanation": "To 'stand up for what is good, pure and noble' means to defend and support it."
+  },
+  {
+    "question": "Which phrase means 'to prepare or save for future needs'?",
+    "options": [
+      "Part from",
+      "Ask advice from",
+      "Make provision for",
+      "Beware of"
+    ],
+    "answer": "Make provision for",
+    "explanation": "'Make provision for hard times' means to prepare and save ahead of difficulties."
+  },
+  {
+    "question": "Who said 'You will be known by the company you keep' in this textbook?",
+    "options": [
+      "William Shakespeare",
+      "Rabindranath Tagore",
+      "Mahatma Gandhi",
+      "Lord Eustace Percy"
+    ],
+    "answer": "Lord Eustace Percy",
+    "explanation": "It is stated in Lord Eustace Percy's essay 'School's Goodbye'."
+  },
+  {
+    "question": "What is the main theme of the second paragraph of 'School's Goodbye'?",
+    "options": [
+      "Continuing education after leaving school",
+      "Spending leisure hours",
+      "Good health habits",
+      "Avoiding gambling"
+    ],
+    "answer": "Continuing education after leaving school",
+    "explanation": "The second paragraph focuses on not forgetting school and continuing education."
+  },
+  {
+    "question": "What is the main theme of the fourth paragraph ('Very soon you will require...')?",
+    "options": [
+      "Character building",
+      "Choosing a trade or profession carefully",
+      "Smoking and drinking",
+      "Citizenship"
+    ],
+    "answer": "Choosing a trade or profession carefully",
+    "explanation": "That paragraph deals with choosing a profession carefully and seeking teachers' advice."
+  },
+  {
+    "question": "What is the main theme of the paragraph beginning 'Success in life depends largely on good health'?",
+    "options": [
+      "Reading good books",
+      "Choosing a temporary job",
+      "Maintaining good health and avoiding bad habits",
+      "Saving money"
+    ],
+    "answer": "Maintaining good health and avoiding bad habits",
+    "explanation": "It emphasizes fitness, cleanliness, fresh air, and avoiding smoking and drink."
+  },
+  {
+    "question": "What is the main theme of the paragraph beginning 'Above all remember that your character is a priceless possession'?",
+    "options": [
+      "Joining a new school",
+      "Learning a trade",
+      "Physical exercise",
+      "Building and safeguarding a sound character"
+    ],
+    "answer": "Building and safeguarding a sound character",
+    "explanation": "It focuses on truthfulness, kindness, fairness, courage, and avoiding gambling."
+  },
+  {
+    "question": "What is the main theme of the paragraph beginning 'In your leisure hours, avoid mere idling'?",
+    "options": [
+      "Wise use of leisure time and good company",
+      "Hard times",
+      "Choosing a career",
+      "Avoiding smoking"
+    ],
+    "answer": "Wise use of leisure time and good company",
+    "explanation": "It advises filling leisure hours with hobbies, good books, and positive companionship."
+  },
+  {
+    "question": "What is the final goal mentioned in the concluding paragraph of 'School's Goodbye'?",
+    "options": [
+      "To become famous overnight",
+      "To be a credit to your family, a good citizen, and a real success",
+      "To earn money by gambling",
+      "To live alone away from society"
+    ],
+    "answer": "To be a credit to your family, a good citizen, and a real success",
+    "explanation": "The concluding sentence lists these exact outcomes."
+  },
+  {
+    "question": "Which of these is a compound noun formed from 'school'?",
+    "options": [
+      "Schoolingful",
+      "Schoolish",
+      "School-leaving",
+      "Schooly"
+    ],
+    "answer": "School-leaving",
+    "explanation": "'School-leaving' is a standard compound modifier used for students leaving school."
+  },
+  {
+    "question": "What is the plural form of 'hobby'?",
+    "options": [
+      "hobbis",
+      "hobbys",
+      "hobbyes",
+      "hobbies"
+    ],
+    "answer": "hobbies",
+    "explanation": "Words ending in consonant + 'y' change 'y' to 'ies' in the plural: hobby → hobbies."
+  },
+  {
+    "question": "What is the plural form of 'company'?",
+    "options": [
+      "companies",
+      "companys",
+      "companes",
+      "companyes"
+    ],
+    "answer": "companies",
+    "explanation": "Change 'y' to 'ies': company → companies."
+  },
+  {
+    "question": "What is the plural form of 'duty'?",
+    "options": [
+      "dutys",
+      "duties",
+      "dutis",
+      "dutyes"
+    ],
+    "answer": "duties",
+    "explanation": "Change 'y' to 'ies': duty → duties."
+  },
+  {
+    "question": "What is the plural form of 'enemy'?",
+    "options": [
+      "enemys",
+      "enemyes",
+      "enemies",
+      "enemis"
+    ],
+    "answer": "enemies",
+    "explanation": "Change 'y' to 'ies': enemy → enemies."
+  },
+  {
+    "question": "What is the plural form of 'family'?",
+    "options": [
+      "familys",
+      "familyes",
+      "familis",
+      "families"
+    ],
+    "answer": "families",
+    "explanation": "Change 'y' to 'ies': family → families."
+  }
+]
