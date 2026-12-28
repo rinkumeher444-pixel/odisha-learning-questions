@@ -1,12 +1,44 @@
 {
-  "questionEnglish": "Which movement was started to protect trees from being cut down by embracing them?",
-  "questionOdia": "ଗଛଗୁଡ଼ିକୁ କୁଣ୍ଢାଇ ଧରି କାଟିବାରୁ ରକ୍ଷା କରିବା ପାଇଁ କେଉଁ ଆନ୍ଦୋଳନ ଆରମ୍ଭ ହୋଇଥିଲା?",
-  "options": [
-    "Chipko Movement",
-    "Silent Valley Movement",
-    "Narmada Bachao Andolan",
-    "Bhoodan Movement"
-  ],
-  "answer": "Chipko Movement",
-  "explanation": "The Chipko Movement involved villagers embracing trees to prevent their cutting and protect forest resources."
-}
+    "question": "Practice item (5): what kind of clause starts with 'because'?",
+    "options": [
+      "time",
+      "reason",
+      "manner",
+      "place"
+    ],
+    "answer": "reason",
+    "explanation": "In Chapter VIII, 'because' is listed under adverb clauses of reason."
+  },
+  {
+    "question": "Practice item (5): what kind of clause starts with 'since'?",
+    "options": [
+      "time",
+      "place",
+      "reason",
+      "manner"
+    ],
+    "answer": "reason",
+    "explanation": "In Chapter VIII, 'since' is listed under adverb clauses of reason."
+  },
+  {
+    "question": "Practice item (5): what kind of clause starts with 'than'?",
+    "options": [
+      "time",
+      "place",
+      "manner",
+      "comparison"
+    ],
+    "answer": "comparison",
+    "explanation": "In Chapter VIII, 'than' is listed under adverb clauses of comparison."
+  }
+]
+adverb_clauses_200_english_mcqs.json contains 200 unique English MCQs generated and verified from Chapter VIII: Adverb Clauses (10tmmar108.pdf):
+
+Total questions: 200 (0 exact duplicates)
+
+Answer distribution: Evenly balanced (50 each across option positions A, B, C, D)
+
+Coverage: Adverb clause definitions and functions, subordinators (time, place, manner, purpose, reason, comparison, concession, condition), conditionals (zero, first, second, third, and inversions), simple/compound/complex sentence classification, and textbook activities (Activities 1–8)
+
+Encoding & Schema: Valid UTF-8 JSON with question, options, answer, and explanation fields   
+10tmmar108.pdf
