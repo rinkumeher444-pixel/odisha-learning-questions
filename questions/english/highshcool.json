@@ -1,12 +1,2202 @@
-{
-  "questionEnglish": "Which movement was started to protect trees from being cut down by embracing them?",
-  "questionOdia": "ଗଛଗୁଡ଼ିକୁ କୁଣ୍ଢାଇ ଧରି କାଟିବାରୁ ରକ୍ଷା କରିବା ପାଇଁ କେଉଁ ଆନ୍ଦୋଳନ ଆରମ୍ଭ ହୋଇଥିଲା?",
-  "options": [
-    "Chipko Movement",
-    "Silent Valley Movement",
-    "Narmada Bachao Andolan",
-    "Bhoodan Movement"
-  ],
-  "answer": "Chipko Movement",
-  "explanation": "The Chipko Movement involved villagers embracing trees to prevent their cutting and protect forest resources."
-}
+[
+  {
+    "question": "In which year was Mahatma Gandhi born?",
+    "options": [
+      "1869",
+      "1948",
+      "1947",
+      "1887"
+    ],
+    "answer": "1869",
+    "explanation": "Mahatma Gandhi was born on 2 October 1869."
+  },
+  {
+    "question": "In which year did Mahatma Gandhi pass away?",
+    "options": [
+      "1887",
+      "1948",
+      "1947",
+      "1930"
+    ],
+    "answer": "1948",
+    "explanation": "According to 'About the Author', Gandhi lived from 2 October 1869 to 30 January 1948."
+  },
+  {
+    "question": "At which school in Rajkot did Gandhi receive his early education?",
+    "options": [
+      "Surat National School",
+      "Bombay Grammar School",
+      "Rajkot English School",
+      "Ahmedabad High School"
+    ],
+    "answer": "Rajkot English School",
+    "explanation": "The Lead-in states that Gandhi received his early education at Rajkot English School in Gujarat."
+  },
+  {
+    "question": "In which year did Gandhi matriculate from Rajkot High School, and at what age?",
+    "options": [
+      "1869 at the age of 16",
+      "1947 at the age of 21",
+      "1891 at the age of 20",
+      "1887 at the age of 18"
+    ],
+    "answer": "1887 at the age of 18",
+    "explanation": "The Lead-in notes that Gandhi matriculated from Rajkot High School in 1887 at the age of 18."
+  },
+  {
+    "question": "After independence in 1947, what was Rajkot High School renamed?",
+    "options": [
+      "Mohandas Gandhi High School",
+      "Sabarmati High School",
+      "Bapu Memorial School",
+      "Gujarat Vidyapith"
+    ],
+    "answer": "Mohandas Gandhi High School",
+    "explanation": "In 1947, the school was renamed the 'Mohandas Gandhi High School' in honour of the Father of the Nation."
+  },
+  {
+    "question": "From which autobiography is the extract 'At the High School' taken?",
+    "options": [
+      "Indian Home Rule",
+      "My Experiment with Truth",
+      "Wings of Fire",
+      "Hind Swaraj"
+    ],
+    "answer": "My Experiment with Truth",
+    "explanation": "The text is taken from Chapter 5 of Gandhi's autobiography, 'My Experiment with Truth'."
+  },
+  {
+    "question": "According to the Lead-in, in which subject was Gandhi noted to be weak?",
+    "options": [
+      "Conduct",
+      "English",
+      "Geography",
+      "Arithmetic"
+    ],
+    "answer": "Geography",
+    "explanation": "The Lead-in states Gandhi was good at English, fair in Arithmetic, weak in Geography, good in conduct, and bad in handwriting."
+  },
+  {
+    "question": "Which of the following is an autobiography rather than a biography?",
+    "options": [
+      "A collection of news reports",
+      "A fictional novel about a king",
+      "A life story written by another historian",
+      "A life story written by the person themselves"
+    ],
+    "answer": "A life story written by the person themselves",
+    "explanation": "An autobiography is a self-written account of one's own life, whereas a biography is written by someone else."
+  },
+  {
+    "question": "What sorts of certificates used to be sent to Gandhi's parents every year?",
+    "options": [
+      "Certificates of progress and character",
+      "Scholarship renewal letters",
+      "Attendance and fine receipts",
+      "Sports and music certificates"
+    ],
+    "answer": "Certificates of progress and character",
+    "explanation": "Paragraph 1 states: 'Certificates of progress and character used to be sent to the parents every year.'"
+  },
+  {
+    "question": "What scholarships did Gandhi obtain in the fifth and sixth standards?",
+    "options": [
+      "Rupees five and fifteen respectively",
+      "Rupees four and ten respectively",
+      "Rupees two and five respectively",
+      "Rupees ten and twenty respectively"
+    ],
+    "answer": "Rupees four and ten respectively",
+    "explanation": "In the fifth and sixth standards, Gandhi obtained scholarships of rupees four and ten respectively."
+  },
+  {
+    "question": "To what did Gandhi attribute his scholarships more than his merit?",
+    "options": [
+      "Strictness",
+      "Handwriting",
+      "Good luck",
+      "Geometry"
+    ],
+    "answer": "Good luck",
+    "explanation": "He wrote that he had to thank good luck more than his merit for obtaining those scholarships."
+  },
+  {
+    "question": "How did Gandhi react when he merited, or seemed to merit, a rebuke?",
+    "options": [
+      "He ignored the certificate",
+      "He argued with the teacher",
+      "He laughed it off",
+      "It was unbearable and drew tears from his eyes"
+    ],
+    "answer": "It was unbearable and drew tears from his eyes",
+    "explanation": "Paragraph 1 says that the least little blemish drew tears and a rebuke was unbearable for him."
+  },
+  {
+    "question": "In which standards did Gandhi recall receiving corporal punishment the first time?",
+    "options": [
+      "First or second standard",
+      "Fifth or sixth standard",
+      "Matriculation class",
+      "Seventh or eighth standard"
+    ],
+    "answer": "First or second standard",
+    "explanation": "Paragraph 2 notes that his first recollection of corporal punishment was when he was in the first or second standard."
+  },
+  {
+    "question": "Who was the headmaster when Gandhi was in the seventh standard?",
+    "options": [
+      "Krishnashankar Pandya",
+      "Dorabji Edulji Gimi",
+      "Dadabhai Naoroji",
+      "Gopal Krishna Gokhale"
+    ],
+    "answer": "Dorabji Edulji Gimi",
+    "explanation": "Dorabji Edulji Gimi was the headmaster when Gandhi was in the seventh standard."
+  },
+  {
+    "question": "Why was Dorabji Edulji Gimi popular among the boys?",
+    "options": [
+      "He gave no homework",
+      "He abolished all exams",
+      "He was a disciplinarian, a man of method, and a good teacher",
+      "He allowed late arrival"
+    ],
+    "answer": "He was a disciplinarian, a man of method, and a good teacher",
+    "explanation": "Paragraph 2 explains Gimi was popular because he was a disciplinarian, a man of method, and a good teacher."
+  },
+  {
+    "question": "Which two activities did Mr Gimi make compulsory for upper-standard boys?",
+    "options": [
+      "Swimming and tennis",
+      "Chess and badminton",
+      "Drawing and singing",
+      "Gymnastics and cricket"
+    ],
+    "answer": "Gymnastics and cricket",
+    "explanation": "Mr Gimi made gymnastics and cricket compulsory for the boys of the upper standards."
+  },
+  {
+    "question": "What false notion did Gandhi originally hold about gymnastics?",
+    "options": [
+      "That gymnastics had nothing to do with education",
+      "That gymnastics caused blindness",
+      "That only girls should do gymnastics",
+      "That gymnastics was too expensive"
+    ],
+    "answer": "That gymnastics had nothing to do with education",
+    "explanation": "Gandhi later realised his false notion that gymnastics had nothing to do with education."
+  },
+  {
+    "question": "What is Gandhi's mature view on physical training in the curriculum?",
+    "options": [
+      "Physical training is optional for boys",
+      "Physical training should have as much place as mental training",
+      "Only sports matter in school",
+      "Mental training is unnecessary"
+    ],
+    "answer": "Physical training should have as much place as mental training",
+    "explanation": "He writes that physical training should have as much place in the curriculum as mental training."
+  },
+  {
+    "question": "What was the personal reason Gandhi disliked compulsory gymnastics?",
+    "options": [
+      "Dislike of his classmates",
+      "Lack of shoes",
+      "His keen desire to serve as nurse to his father",
+      "Fear of losing cricket matches"
+    ],
+    "answer": "His keen desire to serve as nurse to his father",
+    "explanation": "Gandhi hurried home after school to nurse his father, and compulsory exercise came in the way."
+  },
+  {
+    "question": "On which day of the week did Gandhi have afternoon gymnastics at four o'clock?",
+    "options": [
+      "Friday",
+      "Wednesday",
+      "Monday",
+      "Saturday"
+    ],
+    "answer": "Saturday",
+    "explanation": "Paragraph 3 states it happened on a Saturday when they had morning school and 4 p.m. gymnastics."
+  },
+  {
+    "question": "Why was Gandhi late for gymnastics on that Saturday?",
+    "options": [
+      "He had no watch and the clouds deceived him",
+      "His bicycle punctured",
+      "He went to a cinema",
+      "He slept through the morning"
+    ],
+    "answer": "He had no watch and the clouds deceived him",
+    "explanation": "Having no watch, he misjudged the time because clouds deceived him."
+  },
+  {
+    "question": "What fine did Mr Gimi order Gandhi to pay for being marked absent?",
+    "options": [
+      "One gold coin",
+      "One or two annas",
+      "Ten rupees",
+      "Five paise"
+    ],
+    "answer": "One or two annas",
+    "explanation": "Mr Gimi refused to believe him and ordered a fine of one or two annas."
+  },
+  {
+    "question": "What deeply pained Gandhi about the fine?",
+    "options": [
+      "Losing his school bag",
+      "Walking in the rain",
+      "Being convicted of lying",
+      "Missing a cricket match"
+    ],
+    "answer": "Being convicted of lying",
+    "explanation": "Gandhi wrote: 'I was convicted of lying! That deeply pained me.'"
+  },
+  {
+    "question": "What moral lesson did Gandhi draw from the fine incident?",
+    "options": [
+      "Avoid helping parents",
+      "Always carry a heavy umbrella",
+      "Never speak to the headmaster",
+      "A man of truth must also be a man of care"
+    ],
+    "answer": "A man of truth must also be a man of care",
+    "explanation": "He realised that truthfulness requires attentiveness and care."
+  },
+  {
+    "question": "How was Gandhi's exemption from compulsory exercise finally obtained?",
+    "options": [
+      "His father wrote directly to the headmaster",
+      "He paid a double fine",
+      "The Sanskrit teacher intervened",
+      "He changed schools"
+    ],
+    "answer": "His father wrote directly to the headmaster",
+    "explanation": "Paragraph 4 states the exemption was obtained because his father wrote to the headmaster wanting him home."
+  },
+  {
+    "question": "Until when did Gandhi retain the wrong notion that good handwriting was not necessary?",
+    "options": [
+      "Until he entered the second standard",
+      "Until he went to England",
+      "Until he retired",
+      "Until 1947"
+    ],
+    "answer": "Until he went to England",
+    "explanation": "Paragraph 5 notes he retained that notion until he went to England."
+  },
+  {
+    "question": "Where did Gandhi feel especially ashamed of his bad handwriting?",
+    "options": [
+      "In Rajkot",
+      "In Madras",
+      "In South Africa",
+      "In Calcutta"
+    ],
+    "answer": "In South Africa",
+    "explanation": "Seeing the beautiful handwriting of lawyers and young men in South Africa made him repent."
+  },
+  {
+    "question": "How did Gandhi describe bad handwriting in his mature reflection?",
+    "options": [
+      "A harmless habit",
+      "A mark of genius",
+      "A sign of speed",
+      "A sign of an imperfect education"
+    ],
+    "answer": "A sign of an imperfect education",
+    "explanation": "He wrote that bad handwriting should be regarded as a sign of an imperfect education."
+  },
+  {
+    "question": "What did Gandhi recommend teaching children before teaching them to write letters?",
+    "options": [
+      "The art of drawing",
+      "Shorthand",
+      "Foreign languages",
+      "Arithmetic tables"
+    ],
+    "answer": "The art of drawing",
+    "explanation": "Gandhi advised that children should first be taught drawing before learning to write."
+  },
+  {
+    "question": "In which standard was Sanskrit commenced in Gandhi's school?",
+    "options": [
+      "Sixth standard",
+      "Fourth standard",
+      "Eighth standard",
+      "First standard"
+    ],
+    "answer": "Fourth standard",
+    "explanation": "Paragraph 6 notes that Sanskrit was commenced from the fourth standard."
+  },
+  {
+    "question": "Why did Gandhi initially find Sanskrit harder than geometry?",
+    "options": [
+      "Sanskrit had no alphabet",
+      "Geometry had no formulas",
+      "He thought everything in Sanskrit had to be learnt by heart",
+      "He hated books"
+    ],
+    "answer": "He thought everything in Sanskrit had to be learnt by heart",
+    "explanation": "In geometry there was nothing to memorise, whereas Gandhi thought Sanskrit required rote memorisation."
+  },
+  {
+    "question": "Why was Gandhi tempted to sit in the Persian class one day?",
+    "options": [
+      "His parents forced him",
+      "Sanskrit class was closed",
+      "Persian had no exams",
+      "Persian was reputed to be easy and the teacher lenient"
+    ],
+    "answer": "Persian was reputed to be easy and the teacher lenient",
+    "explanation": "The rivalry between teachers and talk of Persian's easiness tempted him to sit in the Persian class."
+  },
+  {
+    "question": "Who was Gandhi's Sanskrit teacher?",
+    "options": [
+      "Krishnashankar Pandya",
+      "Bal Gangadhar",
+      "Dorabji Edulji Gimi",
+      "Mohandas Karamchand"
+    ],
+    "answer": "Krishnashankar Pandya",
+    "explanation": "Paragraph 7 names Krishnashankar Pandya as Gandhi's Sanskrit teacher."
+  },
+  {
+    "question": "What reminder did the Sanskrit teacher give Gandhi about his heritage?",
+    "options": [
+      "That he should stop playing",
+      "That he was the son of a Vaishnava father and should learn his own religion's language",
+      "That he must become a lawyer",
+      "That he should leave Rajkot"
+    ],
+    "answer": "That he was the son of a Vaishnava father and should learn his own religion's language",
+    "explanation": "The teacher asked how he could forget he was the son of a Vaishnava father."
+  },
+  {
+    "question": "How did learning a little Sanskrit later help Gandhi?",
+    "options": [
+      "It replaced English",
+      "It cured his fever",
+      "It helped him take interest in sacred books",
+      "It made him a pilot"
+    ],
+    "answer": "It helped him take interest in sacred books",
+    "explanation": "Gandhi expressed gratitude because the little Sanskrit he learnt helped him take interest in sacred texts."
+  },
+  {
+    "question": "What does 'recollection' mean in the glossary?",
+    "options": [
+      "A written exam",
+      "A punishment",
+      "A school building",
+      "What is remembered"
+    ],
+    "answer": "What is remembered",
+    "explanation": "The glossary defines 'recollection' as 'what is remembered'."
+  },
+  {
+    "question": "What does 'blemish' mean in the glossary?",
+    "options": [
+      "Moral defect",
+      "High reward",
+      "Good health",
+      "Cleverness"
+    ],
+    "answer": "Moral defect",
+    "explanation": "The glossary defines 'blemish' as 'moral defect'."
+  },
+  {
+    "question": "What is 'corporal punishment'?",
+    "options": [
+      "A written warning",
+      "Punishment by beating",
+      "Extra homework",
+      "Loss of scholarship"
+    ],
+    "answer": "Punishment by beating",
+    "explanation": "The glossary defines 'corporal punishment' as 'punishment by beating'."
+  },
+  {
+    "question": "What does 'disciplinarian' mean?",
+    "options": [
+      "A lazy student",
+      "A sports referee",
+      "A person who makes others obey his orders",
+      "A school clerk"
+    ],
+    "answer": "A person who makes others obey his orders",
+    "explanation": "The glossary defines 'disciplinarian' as a person who makes others obey orders."
+  },
+  {
+    "question": "What does 'exempt from' mean?",
+    "options": [
+      "To force someone to pay double",
+      "To expel from school",
+      "To praise publicly",
+      "To make someone free from duty, service, or payment"
+    ],
+    "answer": "To make someone free from duty, service, or payment",
+    "explanation": "The glossary defines 'exempt from' as freeing someone from a duty or payment."
+  },
+  {
+    "question": "What does 'convict' mean in the glossary?",
+    "options": [
+      "To find somebody guilty",
+      "To forgive completely",
+      "To teach a lesson",
+      "To award a prize"
+    ],
+    "answer": "To find somebody guilty",
+    "explanation": "The glossary defines 'convict' as 'to find somebody guilty'."
+  },
+  {
+    "question": "What does 'anguish' mean?",
+    "options": [
+      "Good fortune",
+      "Severe mental suffering",
+      "Physical exercise",
+      "Mild amusement"
+    ],
+    "answer": "Severe mental suffering",
+    "explanation": "The glossary defines 'anguish' as 'severe mental suffering'."
+  },
+  {
+    "question": "What does the idiom 'be none the worse' mean?",
+    "options": [
+      "To feel angry",
+      "To become very ill",
+      "Not to be harmed or affected by something",
+      "To lose all marks"
+    ],
+    "answer": "Not to be harmed or affected by something",
+    "explanation": "The glossary defines 'be none the worse' as not being harmed or affected."
+  },
+  {
+    "question": "What does 'retain' mean in the glossary?",
+    "options": [
+      "Throw away",
+      "Borrow",
+      "Forget forever",
+      "Continue to have or possess"
+    ],
+    "answer": "Continue to have or possess",
+    "explanation": "The glossary defines 'retain' as 'continue to have or possess'."
+  },
+  {
+    "question": "What does 'commence' mean?",
+    "options": [
+      "To begin or start",
+      "To finish or end",
+      "To postpone",
+      "To cancel"
+    ],
+    "answer": "To begin or start",
+    "explanation": "The glossary defines 'commence' as 'to begin or start'."
+  },
+  {
+    "question": "What does 'lenient' mean?",
+    "options": [
+      "Very harsh",
+      "Not strict",
+      "Cruel",
+      "Dishonest"
+    ],
+    "answer": "Not strict",
+    "explanation": "The glossary defines 'lenient' as 'not strict'."
+  },
+  {
+    "question": "What does 'absorbing' mean in the glossary?",
+    "options": [
+      "Loud, harsh",
+      "Boring, dull",
+      "Deep, keen",
+      "Brief, hasty"
+    ],
+    "answer": "Deep, keen",
+    "explanation": "The glossary defines 'absorbing' as 'deep, keen'."
+  },
+  {
+    "question": "Which prefix forms the opposite of 'bearable' in the text?",
+    "options": [
+      "dis-",
+      "il-",
+      "im-",
+      "un-"
+    ],
+    "answer": "un-",
+    "explanation": "Section H notes that 'un-' is added to 'bearable' to form 'unbearable'."
+  },
+  {
+    "question": "Break 'disobedient' into prefix and root as in Section H(a).",
+    "options": [
+      "dis + obedient",
+      "de + obedient",
+      "in + obedient",
+      "un + obedient"
+    ],
+    "answer": "dis + obedient",
+    "explanation": "Section H(a) gives 'disobedient = dis + obedient'."
+  },
+  {
+    "question": "Which single negative word replaces 'not believable' in Section H(b)?",
+    "options": [
+      "nonbelievable",
+      "unbelievable",
+      "disbelievable",
+      "imbelievable"
+    ],
+    "answer": "unbelievable",
+    "explanation": "Section H(b) gives 'Swarupa's achievement is unbelievable' as the example."
+  },
+  {
+    "question": "Which single negative word replaces 'not mortal' in Section H(b)(x)?",
+    "options": [
+      "unmortal",
+      "inmortal",
+      "immortal",
+      "dismortal"
+    ],
+    "answer": "immortal",
+    "explanation": "The opposite of 'mortal' is 'immortal'."
+  },
+  {
+    "question": "In Section I(1), which tense pair is used in 'Before I reached the school, the boys had all left'?",
+    "options": [
+      "Future Simple and Present Perfect",
+      "Present Continuous and Future Perfect",
+      "Simple Present and Past Continuous",
+      "Simple Past and Past Perfect"
+    ],
+    "answer": "Simple Past and Past Perfect",
+    "explanation": "The earlier action uses Past Perfect ('had all left') and the later past action uses Simple Past ('reached')."
+  },
+  {
+    "question": "In Section I(2), what type of condition is 'If I had not acquired the little Sanskrit..., I should have found it difficult...'?",
+    "options": [
+      "Unreal past condition (third conditional)",
+      "Zero condition",
+      "Universal truth",
+      "Future probable condition"
+    ],
+    "answer": "Unreal past condition (third conditional)",
+    "explanation": "Section I(2) explains it describes impossible, unreal, or imaginary events in the past."
+  },
+  {
+    "question": "Complete with the right preposition: 'She was deeply ashamed _____ her behaviour at the party.'",
+    "options": [
+      "for",
+      "of",
+      "at",
+      "with"
+    ],
+    "answer": "of",
+    "explanation": "Section I(3)(i) uses 'ashamed of'."
+  },
+  {
+    "question": "Complete with the right preposition: 'Charities are exempted _____ paying tax.'",
+    "options": [
+      "of",
+      "with",
+      "from",
+      "to"
+    ],
+    "answer": "from",
+    "explanation": "Section I(3)(v) uses 'exempted from'."
+  },
+  {
+    "question": "Which nickname(s) did Gandhi have during his childhood according to Section G(a)?",
+    "options": [
+      "Karam or Gopal",
+      "Mohan or Raj",
+      "Bapu or Chacha",
+      "Moniya or Manu"
+    ],
+    "answer": "Moniya or Manu",
+    "explanation": "The note in Section G(a) states that 'Moniya' or 'Manu' were Gandhi's nicknames during childhood."
+  },
+  {
+    "question": "What was Gandhi's attitude toward his teachers at the high school?",
+    "options": [
+      "He always enjoyed their affection",
+      "He feared and avoided them",
+      "He disliked all of them",
+      "He argued with them daily"
+    ],
+    "answer": "He always enjoyed their affection",
+    "explanation": "Paragraph 1 says: 'I always enjoyed the affection of my teachers.'"
+  },
+  {
+    "question": "Did Gandhi ever receive a bad certificate at high school?",
+    "options": [
+      "Yes, in the seventh standard",
+      "No, he never had a bad certificate",
+      "Only once in his life",
+      "Yes, every year"
+    ],
+    "answer": "No, he never had a bad certificate",
+    "explanation": "Paragraph 1 states: 'I never had a bad certificate.'"
+  },
+  {
+    "question": "When did Gandhi win prizes at school?",
+    "options": [
+      "Before joining school",
+      "Only in college",
+      "After he passed out of the second standard",
+      "Never"
+    ],
+    "answer": "After he passed out of the second standard",
+    "explanation": "Paragraph 1 says he won prizes after passing out of the second standard."
+  },
+  {
+    "question": "What did Gandhi think of the 'easiness' of Persian?",
+    "options": [
+      "He ignored it",
+      "It bored him completely",
+      "It made him angry",
+      "It tempted him to sit in the Persian class"
+    ],
+    "answer": "It tempted him to sit in the Persian class",
+    "explanation": "Paragraph 6 explains that the talk of Persian's easiness tempted him."
+  },
+  {
+    "question": "Why was the Sanskrit teacher grieved when Gandhi sat in the Persian class?",
+    "options": [
+      "He felt Gandhi was forgetting his own religious heritage",
+      "The classroom was empty",
+      "The headmaster scolded him",
+      "He lost his salary"
+    ],
+    "answer": "He felt Gandhi was forgetting his own religious heritage",
+    "explanation": "The teacher reminded him that he was the son of a Vaishnava father."
+  },
+  {
+    "question": "What did Gandhi regret about his study of Sanskrit later in life?",
+    "options": [
+      "Reading geometry",
+      "Not acquiring a more thorough knowledge of the language",
+      "Speaking to Krishnashankar Pandya",
+      "Ever opening a Sanskrit book"
+    ],
+    "answer": "Not acquiring a more thorough knowledge of the language",
+    "explanation": "Paragraph 7 says he deeply regretted not acquiring a more thorough knowledge of Sanskrit."
+  },
+  {
+    "question": "How did Gandhi suggest children should learn letters before handwriting?",
+    "options": [
+      "By typing on computers",
+      "By copying dictionaries",
+      "By observation of objects like flowers and birds after drawing",
+      "By memorizing alphabets backwards"
+    ],
+    "answer": "By observation of objects like flowers and birds after drawing",
+    "explanation": "Paragraph 5 recommends teaching drawing first and observing objects like flowers and birds."
+  },
+  {
+    "question": "What does 'hard taskmaster' mean in the glossary?",
+    "options": [
+      "A school peon",
+      "A helpful classmate",
+      "A sports coach",
+      "Any person who imposes a harsh workload on someone"
+    ],
+    "answer": "Any person who imposes a harsh workload on someone",
+    "explanation": "The glossary defines 'hard taskmaster' as imposing a harsh workload."
+  },
+  {
+    "question": "What does 'rivalry' mean in the glossary?",
+    "options": [
+      "Competition for the same thing",
+      "Silence",
+      "Agreement",
+      "Friendship"
+    ],
+    "answer": "Competition for the same thing",
+    "explanation": "The glossary defines 'rivalry' as competition for the same thing."
+  },
+  {
+    "question": "What does 'considerate' mean in the glossary?",
+    "options": [
+      "Rich merchant",
+      "Kind-hearted person who considers others' difficulties",
+      "Strict judge",
+      "Careless driver"
+    ],
+    "answer": "Kind-hearted person who considers others' difficulties",
+    "explanation": "The glossary defines 'considerate' as kind-hearted and mindful of others' difficulties."
+  },
+  {
+    "question": "What does 'sacred' mean in the glossary?",
+    "options": [
+      "Modern",
+      "Cheap",
+      "Holy",
+      "Temporary"
+    ],
+    "answer": "Holy",
+    "explanation": "The glossary defines 'sacred' as 'holy'."
+  },
+  {
+    "question": "What does 'repair the neglect' mean?",
+    "options": [
+      "To build a house",
+      "To write a letter",
+      "To pay a tax",
+      "To make up the loss"
+    ],
+    "answer": "To make up the loss",
+    "explanation": "The glossary defines 'repair the neglect' as making up the loss."
+  },
+  {
+    "question": "What does 'notion' mean in the glossary?",
+    "options": [
+      "An impression, an idea",
+      "A musical note",
+      "A textbook",
+      "A legal fine"
+    ],
+    "answer": "An impression, an idea",
+    "explanation": "The glossary defines 'notion' as an impression or idea."
+  },
+  {
+    "question": "What does 'obtain' mean in the glossary?",
+    "options": [
+      "To lose",
+      "To get",
+      "To refuse",
+      "To hide"
+    ],
+    "answer": "To get",
+    "explanation": "The glossary defines 'obtain' as 'to get'."
+  },
+  {
+    "question": "What does 'refuse' mean in the glossary?",
+    "options": [
+      "To ask politely",
+      "To agree immediately",
+      "To state strong unwillingness to accept; to say no",
+      "To forgive"
+    ],
+    "answer": "To state strong unwillingness to accept; to say no",
+    "explanation": "The glossary defines 'refuse' as stating strong unwillingness or saying no."
+  },
+  {
+    "question": "Which prefix forms 'abnormal' in Section H(a)?",
+    "options": [
+      "dis-",
+      "un-",
+      "mis-",
+      "ab-"
+    ],
+    "answer": "ab-",
+    "explanation": "abnormal = ab + normal."
+  },
+  {
+    "question": "Which prefix forms 'disappear' in Section H(a)?",
+    "options": [
+      "dis-",
+      "il-",
+      "un-",
+      "im-"
+    ],
+    "answer": "dis-",
+    "explanation": "disappear = dis + appear."
+  },
+  {
+    "question": "Which prefix forms 'impossible' in Section H(a)?",
+    "options": [
+      "in-",
+      "im-",
+      "un-",
+      "dis-"
+    ],
+    "answer": "im-",
+    "explanation": "impossible = im + possible."
+  },
+  {
+    "question": "Which prefix forms 'misunderstand' in Section H(a)?",
+    "options": [
+      "de-",
+      "un-",
+      "mis-",
+      "dis-"
+    ],
+    "answer": "mis-",
+    "explanation": "misunderstand = mis + understand."
+  },
+  {
+    "question": "Which prefix forms 'demerit' in Section H(a)?",
+    "options": [
+      "im-",
+      "un-",
+      "in-",
+      "de-"
+    ],
+    "answer": "de-",
+    "explanation": "demerit = de + merit."
+  },
+  {
+    "question": "Which prefix forms 'illegible' in Section H(a)?",
+    "options": [
+      "il-",
+      "un-",
+      "im-",
+      "in-"
+    ],
+    "answer": "il-",
+    "explanation": "illegible = il + legible."
+  },
+  {
+    "question": "Which prefix forms 'intransitive' in Section H(a)?",
+    "options": [
+      "im-",
+      "in-",
+      "un-",
+      "dis-"
+    ],
+    "answer": "in-",
+    "explanation": "intransitive = in + transitive."
+  },
+  {
+    "question": "Which prefix forms 'unlucky' in Section H(a)?",
+    "options": [
+      "mis-",
+      "dis-",
+      "un-",
+      "im-"
+    ],
+    "answer": "un-",
+    "explanation": "unlucky = un + lucky."
+  },
+  {
+    "question": "In Section I(1)(ii), complete: 'We _____ for lunch after mother _____ the eggs.'",
+    "options": [
+      "had sat, fried",
+      "sit, fries",
+      "were sitting, fry",
+      "sat, had fried"
+    ],
+    "answer": "sat, had fried",
+    "explanation": "The earlier action ('had fried') uses Past Perfect and 'sat' uses Simple Past."
+  },
+  {
+    "question": "In Section I(1)(iv), complete: 'The train _____ before they _____ the station.'",
+    "options": [
+      "had left, reached",
+      "was leaving, reach",
+      "left, had reached",
+      "leaves, reach"
+    ],
+    "answer": "had left, reached",
+    "explanation": "The train had left earlier (Past Perfect) before they reached (Simple Past)."
+  },
+  {
+    "question": "In Section I(1)(vi), complete: 'The patient _____ before the doctor _____.'",
+    "options": [
+      "has died, comes",
+      "had died, came",
+      "dies, comes",
+      "died, had come"
+    ],
+    "answer": "had died, came",
+    "explanation": "The patient had died earlier (Past Perfect) before the doctor came (Simple Past)."
+  },
+  {
+    "question": "In Section I(2)(a)(i), what is the conditional sentence for 'They did not start early. They missed their train.'?",
+    "options": [
+      "If they had not started early, they would miss.",
+      "If they start early, they will not miss.",
+      "If they had started early, they would not have missed their train.",
+      "If they started early, they miss their train."
+    ],
+    "answer": "If they had started early, they would not have missed their train.",
+    "explanation": "Section I(2)(a)(i) gives this exact unreal past conditional sentence."
+  },
+  {
+    "question": "In Section I(2)(b)(i), complete: 'If our boys had played well, our team _____ the match easily.'",
+    "options": [
+      "will win",
+      "is winning",
+      "wins",
+      "would have won"
+    ],
+    "answer": "would have won",
+    "explanation": "Third conditional main clause uses would/should/could/might + have + V-en."
+  },
+  {
+    "question": "In Section I(2)(b)(iv), complete: 'Crops would have been better if it _____ well.'",
+    "options": [
+      "had rained",
+      "will rain",
+      "is raining",
+      "rains"
+    ],
+    "answer": "had rained",
+    "explanation": "Third conditional if-clause uses had + past participle ('had rained')."
+  },
+  {
+    "question": "In Section I(3)(ii), complete: 'People are _____ the opinion that price controls are losing ground.'",
+    "options": [
+      "in",
+      "of",
+      "at",
+      "with"
+    ],
+    "answer": "of",
+    "explanation": "The idiomatic phrase is 'of the opinion'."
+  },
+  {
+    "question": "In Section I(3)(iii), complete: 'The festival kicked off _____ traditional music and folk dances.'",
+    "options": [
+      "of",
+      "from",
+      "with",
+      "to"
+    ],
+    "answer": "with",
+    "explanation": "The phrase is 'kicked off with'."
+  },
+  {
+    "question": "In Section I(3)(iv), complete: 'Sweets were distributed _____ children.'",
+    "options": [
+      "between",
+      "of",
+      "from",
+      "among"
+    ],
+    "answer": "among",
+    "explanation": "When distributing among a group of children, 'among' is used."
+  },
+  {
+    "question": "In Section I(3)(vi), complete: 'Children hardly refuse _____ obey.'",
+    "options": [
+      "to",
+      "in",
+      "with",
+      "of"
+    ],
+    "answer": "to",
+    "explanation": "'Refuse' is followed by the to-infinitive ('to obey')."
+  },
+  {
+    "question": "In Section I(3)(vii), complete: 'India succeeded _____ winning the World Cup Cricket that year.'",
+    "options": [
+      "to",
+      "in",
+      "at",
+      "of"
+    ],
+    "answer": "in",
+    "explanation": "The fixed collocation is 'succeeded in'."
+  },
+  {
+    "question": "In Section I(3)(viii), complete: 'The officer was convicted _____ bank fraud.'",
+    "options": [
+      "with",
+      "to",
+      "of",
+      "from"
+    ],
+    "answer": "of",
+    "explanation": "One is 'convicted of' an offence."
+  },
+  {
+    "question": "Which book by Gandhi is also known as 'Indian Home Rule'?",
+    "options": [
+      "Gitanjali",
+      "Autobiography",
+      "Discovery of India",
+      "Hind Swaraj"
+    ],
+    "answer": "Hind Swaraj",
+    "explanation": "'About the Author' notes: ''The Story of My Experiments with Truth', 'Hind Swaraj' or 'Indian Home Rule' are some of the leading books by Mahatma Gandhi.'"
+  },
+  {
+    "question": "What method did Gandhi employ to lead India's independence campaign?",
+    "options": [
+      "Non-violence",
+      "Economic isolation",
+      "Armed rebellion",
+      "Naval blockade"
+    ],
+    "answer": "Non-violence",
+    "explanation": "'About the Author' states he employed non-violence to lead India's independence campaign."
+  },
+  {
+    "question": "Why did Gandhi feel shy about participating in sports before they were made compulsory?",
+    "options": [
+      "Strict parental bans on all games",
+      "Shyness and the false belief that sports had nothing to do with education",
+      "Lack of playgrounds in Rajkot",
+      "Injury during a match"
+    ],
+    "answer": "Shyness and the false belief that sports had nothing to do with education",
+    "explanation": "Paragraph 2 mentions his shyness and false notion about gymnastics."
+  },
+  {
+    "question": "What happened when Gandhi tried to improve his handwriting later in life?",
+    "options": [
+      "He became a calligrapher",
+      "He succeeded immediately",
+      "It was too late to repair the neglect of his youth",
+      "He stopped writing"
+    ],
+    "answer": "It was too late to repair the neglect of his youth",
+    "explanation": "Paragraph 5 says: 'I tried later to improve mine, but it was too late.'"
+  },
+  {
+    "question": "Which subject did Gandhi find had 'nothing to memorise' compared to Sanskrit?",
+    "options": [
+      "Civics",
+      "Botany",
+      "History",
+      "Geometry"
+    ],
+    "answer": "Geometry",
+    "explanation": "Paragraph 6 notes: 'In geometry there was nothing to memorise, whereas in Sanskrit, I thought, everything had to be learnt by heart.'"
+  },
+  {
+    "question": "How did Gandhi describe the Persian teacher in Paragraph 6?",
+    "options": [
+      "Lenient and considerate to students",
+      "Absent from school",
+      "Harsh and impatient",
+      "Strict and unapproachable"
+    ],
+    "answer": "Lenient and considerate to students",
+    "explanation": "Paragraph 6 notes the Persian teacher was lenient and considerate."
+  },
+  {
+    "question": "Which section of the chapter contains 'My Experiment with Truth' context?",
+    "options": [
+      "Grammar exercises only",
+      "Lead-in and About the Author",
+      "Quiz rules only",
+      "Glossary only"
+    ],
+    "answer": "Lead-in and About the Author",
+    "explanation": "Both the Lead-in and 'About the Author' explain the autobiographical source of the extract."
+  },
+  {
+    "question": "What does 'jealously guarded my character' mean in Paragraph 1?",
+    "options": [
+      "Distrusted every teacher",
+      "Felt envious of classmates",
+      "Carefully and protectively maintained moral integrity",
+      "Hid his books from friends"
+    ],
+    "answer": "Carefully and protectively maintained moral integrity",
+    "explanation": "In this context, 'jealously' means vigilantly protecting something precious."
+  },
+  {
+    "question": "Which phrase in Paragraph 2 refers to beating as a school punishment?",
+    "options": [
+      "Good conduct",
+      "Moral defect",
+      "High regard",
+      "Corporal punishment"
+    ],
+    "answer": "Corporal punishment",
+    "explanation": "The glossary defines 'corporal punishment' as punishment by beating."
+  },
+  {
+    "question": "Which phrase in Paragraph 4 refers to cancelling or forgiving a fine?",
+    "options": [
+      "Getting the fine remitted",
+      "Paying double",
+      "Leaving school",
+      "Convicted of lying"
+    ],
+    "answer": "Getting the fine remitted",
+    "explanation": "Gandhi had a faint recollection that he succeeded in getting the fine remitted."
+  },
+  {
+    "question": "Which two qualities does Gandhi say a truthful person must combine?",
+    "options": [
+      "Pride and anger",
+      "Truth and care",
+      "Speed and wealth",
+      "Silence and isolation"
+    ],
+    "answer": "Truth and care",
+    "explanation": "Paragraph 4 states: 'I saw that a man of truth must also be a man of care.'"
+  },
+  {
+    "question": "Which topic is NOT listed under Section J(2) paragraph writing?",
+    "options": [
+      "Gandhi's Headmaster",
+      "Gandhi's attitude towards sports and handwriting",
+      "Gandhi's travel to Japan",
+      "Gandhi as student"
+    ],
+    "answer": "Gandhi's travel to Japan",
+    "explanation": "Section J(2) lists (a) Gandhi as student, (b) Gandhi's Headmaster, (c) Sanskrit and Persian teachers, and (d) attitude towards sports and handwriting."
+  },
+  {
+    "question": "In Section J(3), who is the letter addressed to?",
+    "options": [
+      "The headmaster",
+      "A newspaper editor",
+      "The Sanskrit teacher",
+      "A penpal"
+    ],
+    "answer": "A penpal",
+    "explanation": "Section J(3) asks students to write a letter to their penpal about Gandhi as a person."
+  },
+  {
+    "question": "What is the antonym of 'polite' in Section H(b)(iii)?",
+    "options": [
+      "Impolite",
+      "Unpolite",
+      "Mispolite",
+      "Dispolite"
+    ],
+    "answer": "Impolite",
+    "explanation": "Adding 'im-' forms 'impolite'."
+  },
+  {
+    "question": "What is the antonym of 'happy' in Section H(b)(iv)?",
+    "options": [
+      "Nonhappy",
+      "Unhappy",
+      "Imhappy",
+      "Dishappy"
+    ],
+    "answer": "Unhappy",
+    "explanation": "Adding 'un-' forms 'unhappy'."
+  },
+  {
+    "question": "What is the antonym of 'active' in Section H(b)(v)?",
+    "options": [
+      "Misactive",
+      "Unactive",
+      "Inactive",
+      "Disactive"
+    ],
+    "answer": "Inactive",
+    "explanation": "Adding 'in-' forms 'inactive'."
+  },
+  {
+    "question": "What is the antonym of 'limited' in Section H(b)(vi)?",
+    "options": [
+      "Nonlimited",
+      "Dislimited",
+      "Imlimited",
+      "Unlimited"
+    ],
+    "answer": "Unlimited",
+    "explanation": "Adding 'un-' forms 'unlimited'."
+  },
+  {
+    "question": "What is the antonym of 'motivating' in Section H(b)(viii)?",
+    "options": [
+      "Demotivating",
+      "Immotivating",
+      "Nonmotivating",
+      "Ilmotivating"
+    ],
+    "answer": "Demotivating",
+    "explanation": "Adding 'de-' forms 'demotivating'."
+  },
+  {
+    "question": "What is the antonym of 'reachable' in Section H(b)(i)?",
+    "options": [
+      "Irreachable",
+      "Unreachable",
+      "Imreachable",
+      "Disreachable"
+    ],
+    "answer": "Unreachable",
+    "explanation": "Adding 'un-' forms 'unreachable'."
+  },
+  {
+    "question": "What is the antonym of 'interested' in Section H(b)(ii)?",
+    "options": [
+      "Disinterested-no",
+      "Ilinterested",
+      "Uninterested",
+      "Iminterested"
+    ],
+    "answer": "Uninterested",
+    "explanation": "Adding 'un-' forms 'uninterested'."
+  },
+  {
+    "question": "In Section I(1)(iii), complete: 'When Mahatma Gandhi _____, India _____ her freedom.'",
+    "options": [
+      "was passing, achieves",
+      "passes, achieved",
+      "has passed, achieves",
+      "passed away, had achieved"
+    ],
+    "answer": "passed away, had achieved",
+    "explanation": "This exercise tests sequence of past actions using Past Perfect for the earlier achievement."
+  },
+  {
+    "question": "In Section I(1)(v), complete: 'Namrata _____ the letter after she _____ it.'",
+    "options": [
+      "posted, had written",
+      "had posted, wrote",
+      "posts, writes",
+      "was posting, writes"
+    ],
+    "answer": "posted, had written",
+    "explanation": "Writing happened before posting, so 'had written' is Past Perfect."
+  },
+  {
+    "question": "In Section I(1)(vii), complete: 'The farmer _____ the field before he _____ seeds.'",
+    "options": [
+      "was ploughing, sows",
+      "had ploughed, sowed",
+      "ploughed, had sowed",
+      "ploughs, sows"
+    ],
+    "answer": "had ploughed, sowed",
+    "explanation": "Ploughing occurred before sowing, so 'had ploughed' is Past Perfect."
+  },
+  {
+    "question": "In Section I(2)(b)(ii), complete: 'If Manisha _____ the scholarship, she might have missed studying abroad.'",
+    "options": [
+      "did not get",
+      "has not got",
+      "had not got",
+      "does not get"
+    ],
+    "answer": "had not got",
+    "explanation": "Third conditional negative if-clause uses 'had not got'."
+  },
+  {
+    "question": "In Section I(2)(b)(iii), complete: 'India would not have achieved freedom if Indians _____ for it.'",
+    "options": [
+      "do not fight",
+      "have not fought",
+      "did not fight",
+      "had not fought"
+    ],
+    "answer": "had not fought",
+    "explanation": "Third conditional if-clause uses 'had not fought'."
+  },
+  {
+    "question": "In Section I(2)(b)(v), complete: 'The government _____ unpopular if they had not raised taxes.'",
+    "options": [
+      "would not have been",
+      "is not",
+      "was not",
+      "will not be"
+    ],
+    "answer": "would not have been",
+    "explanation": "Third conditional main clause uses 'would not have been'."
+  },
+  {
+    "question": "In Section I(2)(b)(vi), complete: 'If you _____ my advice, you would not have got into trouble.'",
+    "options": [
+      "have taken",
+      "had taken",
+      "took",
+      "take"
+    ],
+    "answer": "had taken",
+    "explanation": "Third conditional if-clause uses 'had taken'."
+  },
+  {
+    "question": "In Section I(2)(b)(vii), complete: 'The glass _____ if she had not dropped it.'",
+    "options": [
+      "will not break",
+      "does not break",
+      "would not have broken",
+      "has not broken"
+    ],
+    "answer": "would not have broken",
+    "explanation": "Third conditional main clause uses 'would not have broken'."
+  },
+  {
+    "question": "In passive voice without a 'by-phrase', 'Poachers kill wild animals' becomes:",
+    "options": [
+      "Wild animals were killing.",
+      "Wild animals killed poachers.",
+      "Poachers are killed.",
+      "Wild animals are killed every year."
+    ],
+    "answer": "Wild animals are killed every year.",
+    "explanation": "Dropping the obvious agent ('by poachers') yields a clean passive sentence."
+  },
+  {
+    "question": "In passive voice without a 'by-phrase', 'People make paper from pulp' becomes:",
+    "options": [
+      "Paper is made from pulp.",
+      "Paper has making.",
+      "Paper made people.",
+      "Pulp makes paper."
+    ],
+    "answer": "Paper is made from pulp.",
+    "explanation": "Section H(6) and H(4) both use 'Paper is made from pulp'."
+  },
+  {
+    "question": "In passive voice without a 'by-phrase', 'Someone broke the window' becomes:",
+    "options": [
+      "The window has breaking.",
+      "The window was broken.",
+      "Someone is broken.",
+      "The window broke someone."
+    ],
+    "answer": "The window was broken.",
+    "explanation": "The unknown agent 'someone' is omitted in the passive form."
+  },
+  {
+    "question": "In passive voice without a 'by-phrase', 'Somebody stole her purse' becomes:",
+    "options": [
+      "Somebody was stolen.",
+      "Her purse stole somebody.",
+      "Her purse was stolen.",
+      "Her purse is stealing."
+    ],
+    "answer": "Her purse was stolen.",
+    "explanation": "The indefinite agent 'somebody' is dropped in the passive voice."
+  },
+  {
+    "question": "In passive voice without a 'by-phrase', 'The police have arrested the miscreant' becomes:",
+    "options": [
+      "The miscreant is arresting.",
+      "The police were arrested.",
+      "The miscreant arrested police.",
+      "The miscreant has been arrested."
+    ],
+    "answer": "The miscreant has been arrested.",
+    "explanation": "Present perfect passive drops 'by the police'."
+  },
+  {
+    "question": "Which word in the glossary means 'not to be harmed or affected'?",
+    "options": [
+      "Be none the worse",
+      "Exempt",
+      "Convict",
+      "Commence"
+    ],
+    "answer": "Be none the worse",
+    "explanation": "The glossary defines this idiom as not being harmed or affected."
+  },
+  {
+    "question": "Which word in the glossary means 'moral defect'?",
+    "options": [
+      "Recollection",
+      "Blemish",
+      "Notion",
+      "Curriculum"
+    ],
+    "answer": "Blemish",
+    "explanation": "The glossary defines 'blemish' as 'moral defect'."
+  },
+  {
+    "question": "Which word in the glossary means 'course of study in a school or college'?",
+    "options": [
+      "Gymnastics",
+      "Rivalry",
+      "Curriculum",
+      "Anguish"
+    ],
+    "answer": "Curriculum",
+    "explanation": "The glossary defines 'curriculum' as course of study."
+  },
+  {
+    "question": "Which word in the glossary means 'deep, keen'?",
+    "options": [
+      "Sacred",
+      "Lenient",
+      "Convict",
+      "Absorbing"
+    ],
+    "answer": "Absorbing",
+    "explanation": "The glossary defines 'absorbing' as 'deep, keen'."
+  },
+  {
+    "question": "Which word in the glossary means 'continue to have or possess'?",
+    "options": [
+      "Retain",
+      "Commence",
+      "Refuse",
+      "Exempt"
+    ],
+    "answer": "Retain",
+    "explanation": "The glossary defines 'retain' as 'continue to have or possess'."
+  },
+  {
+    "question": "Which word in the glossary means 'severe mental suffering'?",
+    "options": [
+      "Obtain",
+      "Anguish",
+      "Notion",
+      "Blemish"
+    ],
+    "answer": "Anguish",
+    "explanation": "The glossary defines 'anguish' as 'severe mental suffering'."
+  },
+  {
+    "question": "Which word in the glossary means 'to make up the loss'?",
+    "options": [
+      "Corporal punishment",
+      "Hard taskmaster",
+      "Repair the neglect",
+      "Be none the worse"
+    ],
+    "answer": "Repair the neglect",
+    "explanation": "The glossary defines 'repair the neglect' as 'to make up the loss'."
+  },
+  {
+    "question": "Which word in the glossary means 'to begin or start'?",
+    "options": [
+      "Refuse",
+      "Retain",
+      "Exempt",
+      "Commence"
+    ],
+    "answer": "Commence",
+    "explanation": "The glossary defines 'commence' as 'to begin or start'."
+  },
+  {
+    "question": "Which word in the glossary means 'not strict'?",
+    "options": [
+      "Lenient",
+      "Disciplinarian",
+      "Absorbing",
+      "Sacred"
+    ],
+    "answer": "Lenient",
+    "explanation": "The glossary defines 'lenient' as 'not strict'."
+  },
+  {
+    "question": "Which word in the glossary means 'to state strong unwillingness; to say no'?",
+    "options": [
+      "Retain",
+      "Refuse",
+      "Obtain",
+      "Commence"
+    ],
+    "answer": "Refuse",
+    "explanation": "The glossary defines 'refuse' as saying no or stating strong unwillingness."
+  },
+  {
+    "question": "Which word in the glossary means 'competition for the same thing'?",
+    "options": [
+      "Curriculum",
+      "Anguish",
+      "Rivalry",
+      "Blemish"
+    ],
+    "answer": "Rivalry",
+    "explanation": "The glossary defines 'rivalry' as competition for the same thing."
+  },
+  {
+    "question": "Which word in the glossary means 'to find somebody guilty'?",
+    "options": [
+      "Obtain",
+      "Exempt",
+      "Retain",
+      "Convict"
+    ],
+    "answer": "Convict",
+    "explanation": "The glossary defines 'convict' as 'to find somebody guilty'."
+  },
+  {
+    "question": "Which word in the glossary means 'to get'?",
+    "options": [
+      "Obtain",
+      "Refuse",
+      "Commence",
+      "Convict"
+    ],
+    "answer": "Obtain",
+    "explanation": "The glossary defines 'obtain' as 'to get'."
+  },
+  {
+    "question": "Which word in the glossary means 'an impression, an idea'?",
+    "options": [
+      "Curriculum",
+      "Notion",
+      "Anguish",
+      "Blemish"
+    ],
+    "answer": "Notion",
+    "explanation": "The glossary defines 'notion' as 'an impression, an idea'."
+  },
+  {
+    "question": "Which word in the glossary means 'a person who makes others obey orders'?",
+    "options": [
+      "Guardian",
+      "Taskmaster",
+      "Disciplinarian",
+      "Scholar"
+    ],
+    "answer": "Disciplinarian",
+    "explanation": "The glossary defines 'disciplinarian' as a person who makes others obey orders."
+  },
+  {
+    "question": "Which word in the glossary means 'a sport developing physical strength and flexibility'?",
+    "options": [
+      "Rivalry",
+      "Recollection",
+      "Curriculum",
+      "Gymnastics"
+    ],
+    "answer": "Gymnastics",
+    "explanation": "The glossary defines 'gymnastics' as a sport developing physical strength."
+  },
+  {
+    "question": "Which word in the glossary means 'holy'?",
+    "options": [
+      "Sacred",
+      "Lenient",
+      "Convict",
+      "Absorbing"
+    ],
+    "answer": "Sacred",
+    "explanation": "The glossary defines 'sacred' as 'holy'."
+  },
+  {
+    "question": "Which word in the glossary means 'what is remembered'?",
+    "options": [
+      "Notion",
+      "Recollection",
+      "Curriculum",
+      "Blemish"
+    ],
+    "answer": "Recollection",
+    "explanation": "The glossary defines 'recollection' as 'what is remembered'."
+  },
+  {
+    "question": "Which word in the glossary means 'punishment by beating'?",
+    "options": [
+      "Repair the neglect",
+      "Be none the worse",
+      "Corporal punishment",
+      "Exempt from"
+    ],
+    "answer": "Corporal punishment",
+    "explanation": "The glossary defines 'corporal punishment' as punishment by beating."
+  },
+  {
+    "question": "Which word in the glossary means 'to make someone free from duty or payment'?",
+    "options": [
+      "Commence",
+      "Obtain",
+      "Convict",
+      "Exempt from"
+    ],
+    "answer": "Exempt from",
+    "explanation": "The glossary defines 'exempt from' as freeing from duty or payment."
+  },
+  {
+    "question": "Which word in the glossary means 'imposing a harsh workload on someone'?",
+    "options": [
+      "Hard taskmaster",
+      "Good conduct",
+      "School prize",
+      "Lenient teacher"
+    ],
+    "answer": "Hard taskmaster",
+    "explanation": "The glossary defines 'hard taskmaster' as imposing a harsh workload."
+  },
+  {
+    "question": "Which word in the glossary means 'kind-hearted person considering others' difficulties'?",
+    "options": [
+      "Disciplinarian",
+      "Considerate",
+      "Absorbing",
+      "Sacred"
+    ],
+    "answer": "Considerate",
+    "explanation": "The glossary defines 'considerate' as kind-hearted and thoughtful of others."
+  },
+  {
+    "question": "Which word in the glossary means 'as well as one can'?",
+    "options": [
+      "Be none the worse",
+      "Exempt from",
+      "The best of one's ability",
+      "Repair the neglect"
+    ],
+    "answer": "The best of one's ability",
+    "explanation": "The glossary defines this phrase as 'as well as one can'."
+  },
+  {
+    "question": "Which word in the glossary means 'being afraid of losing what you have'?",
+    "options": [
+      "Piteously",
+      "Leniently",
+      "Absorbingly",
+      "Jealously"
+    ],
+    "answer": "Jealously",
+    "explanation": "The glossary defines 'jealously' as being afraid of losing what you have."
+  },
+  {
+    "question": "In the autobiography extract, why did Gandhi's father's service matter so much to him?",
+    "options": [
+      "He wanted to hurry home after school to nurse his father",
+      "His father taught Sanskrit",
+      "His father gave him prizes",
+      "His father owned the school"
+    ],
+    "answer": "He wanted to hurry home after school to nurse his father",
+    "explanation": "Paragraph 3 states compulsory exercise came directly in the way of nursing his father."
+  },
+  {
+    "question": "What was the main reason Gandhi gave for his earlier aloofness in sports?",
+    "options": [
+      "Living far from India",
+      "Shyness and his false notion about gymnastics",
+      "Lack of interest in books",
+      "Being too old for school"
+    ],
+    "answer": "Shyness and his false notion about gymnastics",
+    "explanation": "Paragraph 2 explains both shyness and his false notion about education."
+  },
+  {
+    "question": "Which statement reflects Gandhi's final reflection on education in the extract?",
+    "options": [
+      "Only exams and scholarships matter",
+      "Sanskrit and sports can be ignored",
+      "Both physical training and good handwriting are vital parts of education",
+      "Handwriting cannot be taught to children"
+    ],
+    "answer": "Both physical training and good handwriting are vital parts of education",
+    "explanation": "Gandhi emphasizes physical training, character, and good handwriting as essential parts of education."
+  },
+  {
+    "question": "What is the English equivalent of 'Mohandas Karamchand Gandhi's' role in India?",
+    "options": [
+      "Commander-in-Chief",
+      "Governor-General",
+      "Chief Justice",
+      "Father of the Nation"
+    ],
+    "answer": "Father of the Nation",
+    "explanation": "The Lead-in notes that Gandhi is popularly called the Father of the Nation."
+  },
+  {
+    "question": "Which country's civil rights and freedom movements were inspired by Gandhi?",
+    "options": [
+      "Movements across the world",
+      "Only European parliaments",
+      "Only ancient empires",
+      "None"
+    ],
+    "answer": "Movements across the world",
+    "explanation": "'About the Author' states his non-violent campaign inspired movements for civil rights and freedom across the world."
+  },
+  {
+    "question": "Why did Gandhi thank Krishnashankar Pandya with gratitude?",
+    "options": [
+      "Because the teacher excused all his fines",
+      "Because the teacher's affection brought him back to Sanskrit, aiding his study of sacred books",
+      "Because the teacher taught him English",
+      "Because the teacher wrote his biography"
+    ],
+    "answer": "Because the teacher's affection brought him back to Sanskrit, aiding his study of sacred books",
+    "explanation": "Paragraph 7 expresses gratitude for the little Sanskrit he learned from Pandya."
+  },
+  {
+    "question": "In the dialogue in Section G(a), why did Gandhi say Sanskrit was difficult?",
+    "options": [
+      "Because the teacher was absent",
+      "Because it was too short",
+      "Because he thought everything had to be learnt by heart",
+      "Because there were no books"
+    ],
+    "answer": "Because he thought everything had to be learnt by heart",
+    "explanation": "In the conversation, Gandhi tells his teacher that everything had to be learnt by heart."
+  },
+  {
+    "question": "What is the tense of 'had all left' in 'Before I reached the school, the boys had all left'?",
+    "options": [
+      "Past Continuous",
+      "Simple Past",
+      "Present Perfect",
+      "Past Perfect"
+    ],
+    "answer": "Past Perfect",
+    "explanation": "The verb phrase 'had all left' is in the Past Perfect tense."
+  },
+  {
+    "question": "What is the tense of 'reached' in 'Before I reached the school, the boys had all left'?",
+    "options": [
+      "Simple Past",
+      "Past Perfect",
+      "Future Simple",
+      "Present Simple"
+    ],
+    "answer": "Simple Past",
+    "explanation": "'Reached' is in the Simple Past tense."
+  },
+  {
+    "question": "Which modal is explicitly mentioned in Section I(2)(a) for the main clause of an 'If-sentence'?",
+    "options": [
+      "used to, ought to, had better",
+      "would, should, could, or might",
+      "can, may, will, or dare",
+      "must, ought, shall, or need"
+    ],
+    "answer": "would, should, could, or might",
+    "explanation": "Section I(2)(a) notes you can use would, should, could, or might in the main clause."
+  },
+  {
+    "question": "What is the correct noun form of 'wise'?",
+    "options": [
+      "Wisely",
+      "Wiser",
+      "Wisdom",
+      "Wisest"
+    ],
+    "answer": "Wisdom",
+    "explanation": "The noun form of 'wise' is 'wisdom'."
+  },
+  {
+    "question": "What is the correct noun form of 'honest'?",
+    "options": [
+      "Honour",
+      "Honestly",
+      "Dishonest",
+      "Honesty"
+    ],
+    "answer": "Honesty",
+    "explanation": "The noun form of 'honest' is 'honesty'."
+  },
+  {
+    "question": "What is the correct noun form of 'proud'?",
+    "options": [
+      "Pride",
+      "Proudly",
+      "Proudest",
+      "Prouder"
+    ],
+    "answer": "Pride",
+    "explanation": "The noun form of 'proud' is 'pride'."
+  },
+  {
+    "question": "What is the correct noun form of 'brave'?",
+    "options": [
+      "Bravest",
+      "Bravery",
+      "Bravely",
+      "Braver"
+    ],
+    "answer": "Bravery",
+    "explanation": "The noun form of 'brave' is 'bravery'."
+  },
+  {
+    "question": "What is the correct noun form of 'kind'?",
+    "options": [
+      "Kindly",
+      "Kinder",
+      "Kindness",
+      "Kindest"
+    ],
+    "answer": "Kindness",
+    "explanation": "The noun form of 'kind' is 'kindness'."
+  },
+  {
+    "question": "What is the correct noun form of 'true'?",
+    "options": [
+      "Truthful",
+      "Untrue",
+      "Truly",
+      "Truth"
+    ],
+    "answer": "Truth",
+    "explanation": "The noun form of 'true' is 'truth'."
+  },
+  {
+    "question": "What is the correct noun form of 'free'?",
+    "options": [
+      "Freedom",
+      "Freeing",
+      "Freely",
+      "Freezer"
+    ],
+    "answer": "Freedom",
+    "explanation": "The noun form of 'free' is 'freedom'."
+  },
+  {
+    "question": "What is the correct noun form of 'educate'?",
+    "options": [
+      "Educating",
+      "Education",
+      "Educative",
+      "Educated"
+    ],
+    "answer": "Education",
+    "explanation": "The noun form of 'educate' is 'education'."
+  },
+  {
+    "question": "What is the correct noun form of 'strong'?",
+    "options": [
+      "Strengthen",
+      "Stronger",
+      "Strength",
+      "Strongly"
+    ],
+    "answer": "Strength",
+    "explanation": "The noun form of 'strong' is 'strength'."
+  },
+  {
+    "question": "What is the correct noun form of 'able'?",
+    "options": [
+      "Able-bodied",
+      "Enable",
+      "Ably",
+      "Ability"
+    ],
+    "answer": "Ability",
+    "explanation": "The noun form of 'able' is 'ability'."
+  },
+  {
+    "question": "What is the correct adjective form of 'truth'?",
+    "options": [
+      "Truthful",
+      "Truly",
+      "Truths",
+      "Untruth"
+    ],
+    "answer": "Truthful",
+    "explanation": "The adjective form of 'truth' is 'truthful'."
+  },
+  {
+    "question": "What is the correct adjective form of 'care'?",
+    "options": [
+      "Cares",
+      "Careful",
+      "Caringly",
+      "Carefully"
+    ],
+    "answer": "Careful",
+    "explanation": "The adjective form of 'care' is 'careful'."
+  },
+  {
+    "question": "What is the correct adjective form of 'pain'?",
+    "options": [
+      "Pains",
+      "Painfully",
+      "Painful",
+      "Paining"
+    ],
+    "answer": "Painful",
+    "explanation": "The adjective form of 'pain' is 'painful'."
+  },
+  {
+    "question": "What is the correct adjective form of 'success'?",
+    "options": [
+      "Successfully",
+      "Successes",
+      "Succeed",
+      "Successful"
+    ],
+    "answer": "Successful",
+    "explanation": "The adjective form of 'success' is 'successful'."
+  },
+  {
+    "question": "What is the correct adjective form of 'grace'?",
+    "options": [
+      "Graceful",
+      "Gracefully",
+      "Gracing",
+      "Graces"
+    ],
+    "answer": "Graceful",
+    "explanation": "The adjective form of 'grace' is 'graceful'."
+  },
+  {
+    "question": "What is the correct adjective form of 'hope'?",
+    "options": [
+      "Hoping",
+      "Hopeful",
+      "Hopes",
+      "Hopefully"
+    ],
+    "answer": "Hopeful",
+    "explanation": "The adjective form of 'hope' is 'hopeful'."
+  },
+  {
+    "question": "What is the correct adjective form of 'harm'?",
+    "options": [
+      "Harms",
+      "Harmfully",
+      "Harmful",
+      "Harming"
+    ],
+    "answer": "Harmful",
+    "explanation": "The adjective form of 'harm' is 'harmful'."
+  },
+  {
+    "question": "What is the correct adjective form of 'use'?",
+    "options": [
+      "Uses",
+      "Using",
+      "Usefully",
+      "Useful"
+    ],
+    "answer": "Useful",
+    "explanation": "The adjective form of 'use' is 'useful'."
+  },
+  {
+    "question": "What is the correct adjective form of 'faith'?",
+    "options": [
+      "Faithful",
+      "Faiths",
+      "Faithfully",
+      "Faithing"
+    ],
+    "answer": "Faithful",
+    "explanation": "The adjective form of 'faith' is 'faithful'."
+  },
+  {
+    "question": "What is the correct adjective form of 'power'?",
+    "options": [
+      "Powerfully",
+      "Powerful",
+      "Powers",
+      "Powering"
+    ],
+    "answer": "Powerful",
+    "explanation": "The adjective form of 'power' is 'powerful'."
+  },
+  {
+    "question": "What is the correct adjective form of 'duty'?",
+    "options": [
+      "Duting",
+      "Dutifully",
+      "Dutiful",
+      "Duties"
+    ],
+    "answer": "Dutiful",
+    "explanation": "The adjective form of 'duty' is 'dutiful'."
+  },
+  {
+    "question": "What is the correct adjective form of 'respect'?",
+    "options": [
+      "Respects",
+      "Respecting",
+      "Respectfully",
+      "Respectful"
+    ],
+    "answer": "Respectful",
+    "explanation": "The adjective form of 'respect' is 'respectful'."
+  },
+  {
+    "question": "What is the correct adjective form of 'peace'?",
+    "options": [
+      "Peaceful",
+      "Peacing",
+      "Peaces",
+      "Peacefully"
+    ],
+    "answer": "Peaceful",
+    "explanation": "The adjective form of 'peace' is 'peaceful'."
+  },
+  {
+    "question": "What is the correct adjective form of 'joy'?",
+    "options": [
+      "Joyfully",
+      "Joyful",
+      "Joys",
+      "Joying"
+    ],
+    "answer": "Joyful",
+    "explanation": "The adjective form of 'joy' is 'joyful'."
+  },
+  {
+    "question": "What is the correct adjective form of 'mercy'?",
+    "options": [
+      "Mercifully",
+      "Mercying",
+      "Merciful",
+      "Mercies"
+    ],
+    "answer": "Merciful",
+    "explanation": "The adjective form of 'mercy' is 'merciful'."
+  },
+  {
+    "question": "What is the correct adjective form of 'skill'?",
+    "options": [
+      "Skilling",
+      "Skillfully",
+      "Skills",
+      "Skillful"
+    ],
+    "answer": "Skillful",
+    "explanation": "The adjective form of 'skill' is 'skillful'."
+  },
+  {
+    "question": "What is the correct adjective form of 'doubt'?",
+    "options": [
+      "Doubtful",
+      "Doubts",
+      "Doubtfully",
+      "Doubting"
+    ],
+    "answer": "Doubtful",
+    "explanation": "The adjective form of 'doubt' is 'doubtful'."
+  },
+  {
+    "question": "What is the correct adjective form of 'shame'?",
+    "options": [
+      "Shames",
+      "Shameful",
+      "Shaming",
+      "Shamefully"
+    ],
+    "answer": "Shameful",
+    "explanation": "The adjective form of 'shame' is 'shameful'."
+  },
+  {
+    "question": "What is the correct adjective form of 'thought'?",
+    "options": [
+      "Thoughtfully",
+      "Thoughts",
+      "Thoughtful",
+      "Thinking"
+    ],
+    "answer": "Thoughtful",
+    "explanation": "The adjective form of 'thought' is 'thoughtful'."
+  },
+  {
+    "question": "What is the correct adjective form of 'fear'?",
+    "options": [
+      "Fearfully",
+      "Fearing",
+      "Fears",
+      "Fearful"
+    ],
+    "answer": "Fearful",
+    "explanation": "The adjective form of 'fear' is 'fearful'."
+  },
+  {
+    "question": "What is the correct adjective form of 'help'?",
+    "options": [
+      "Helpful",
+      "Helps",
+      "Helping",
+      "Helpfully"
+    ],
+    "answer": "Helpful",
+    "explanation": "The adjective form of 'help' is 'helpful'."
+  },
+  {
+    "question": "What is the correct adjective form of 'thank'?",
+    "options": [
+      "Thanks",
+      "Thankful",
+      "Thankfully",
+      "Thanking"
+    ],
+    "answer": "Thankful",
+    "explanation": "The adjective form of 'thank' is 'thankful'."
+  },
+  {
+    "question": "What is the correct adjective form of 'mind'?",
+    "options": [
+      "Minding",
+      "Mindfully",
+      "Mindful",
+      "Minds"
+    ],
+    "answer": "Mindful",
+    "explanation": "The adjective form of 'mind' is 'mindful'."
+  },
+  {
+    "question": "What is the correct adjective form of 'fruit'?",
+    "options": [
+      "Fruits",
+      "Fruiting",
+      "Fruitfully",
+      "Fruitful"
+    ],
+    "answer": "Fruitful",
+    "explanation": "The adjective form of 'fruit' is 'fruitful'."
+  },
+  {
+    "question": "What is the correct adjective form of 'sense'?",
+    "options": [
+      "Sensible",
+      "Sensibly",
+      "Senses",
+      "Sensing"
+    ],
+    "answer": "Sensible",
+    "explanation": "The adjective form of 'sense' is 'sensible'."
+  },
+  {
+    "question": "What is the correct adjective form of 'flex'?",
+    "options": [
+      "Flexibly",
+      "Flexible",
+      "Flexes",
+      "Flexing"
+    ],
+    "answer": "Flexible",
+    "explanation": "The adjective form of 'flex' is 'flexible'."
+  },
+  {
+    "question": "What is the correct adjective form of 'horror'?",
+    "options": [
+      "Horroring",
+      "Horrors",
+      "Horrible",
+      "Horribly"
+    ],
+    "answer": "Horrible",
+    "explanation": "The adjective form of 'horror' is 'horrible'."
+  },
+  {
+    "question": "What is the correct adjective form of 'terror'?",
+    "options": [
+      "Terroring",
+      "Terribly",
+      "Terrors",
+      "Terrible"
+    ],
+    "answer": "Terrible",
+    "explanation": "The adjective form of 'terror' is 'terrible'."
+  },
+  {
+    "question": "What is the correct adjective form of 'resp' root for 'responsible'?",
+    "options": [
+      "Responsible",
+      "Responsibly",
+      "Respond",
+      "Response"
+    ],
+    "answer": "Responsible",
+    "explanation": "The adjective form is 'responsible'."
+  },
+  {
+    "question": "What is the correct adjective form of 'visible' antonym?",
+    "options": [
+      "Unvisible",
+      "Invisible",
+      "Imvisible",
+      "Disvisible"
+    ],
+    "answer": "Invisible",
+    "explanation": "Adding 'in-' forms 'invisible'."
+  },
+  {
+    "question": "What is the correct adjective form of 'audible' antonym?",
+    "options": [
+      "Unaudited",
+      "Disaudible",
+      "Inaudible",
+      "Imaqible"
+    ],
+    "answer": "Inaudible",
+    "explanation": "Adding 'in-' forms 'inaudible'."
+  },
+  {
+    "question": "What is the correct adjective form of 'credible' antonym?",
+    "options": [
+      "Uncredible",
+      "Discredible",
+      "Imcredible",
+      "Incredible"
+    ],
+    "answer": "Incredible",
+    "explanation": "Adding 'in-' forms 'incredible'."
+  }
+]
