@@ -1,12 +1,2202 @@
-{
-  "questionEnglish": "Which movement was started to protect trees from being cut down by embracing them?",
-  "questionOdia": "ଗଛଗୁଡ଼ିକୁ କୁଣ୍ଢାଇ ଧରି କାଟିବାରୁ ରକ୍ଷା କରିବା ପାଇଁ କେଉଁ ଆନ୍ଦୋଳନ ଆରମ୍ଭ ହୋଇଥିଲା?",
-  "options": [
-    "Chipko Movement",
-    "Silent Valley Movement",
-    "Narmada Bachao Andolan",
-    "Bhoodan Movement"
-  ],
-  "answer": "Chipko Movement",
-  "explanation": "The Chipko Movement involved villagers embracing trees to prevent their cutting and protect forest resources."
-}
+[
+  {
+    "question": "Who is the poet of 'From the Formalin Jar'?",
+    "options": [
+      "Dr. Reeta S. Mani",
+      "William Wordsworth",
+      "Sarojini Naidu",
+      "Lord Eustace Percy"
+    ],
+    "answer": "Dr. Reeta S. Mani",
+    "explanation": "The poem 'From the Formalin Jar' was written by Dr. Reeta S. Mani."
+  },
+  {
+    "question": "What is Dr. Reeta S. Mani's profession?",
+    "options": [
+      "Civil Engineer",
+      "Neurovirologist",
+      "Cardiologist",
+      "Teacher"
+    ],
+    "answer": "Neurovirologist",
+    "explanation": "Dr. Reeta S. Mani is a doctor by profession and works as a Neurovirologist at NIMHANS, Bengaluru."
+  },
+  {
+    "question": "At which institute does Dr. Reeta S. Mani work?",
+    "options": [
+      "CMC, Vellore",
+      "SCB Medical, Cuttack",
+      "NIMHANS, Bengaluru",
+      "AIIMS, New Delhi"
+    ],
+    "answer": "NIMHANS, Bengaluru",
+    "explanation": "She works at the National Institute of Mental Health and Neurosciences (NIMHANS), Bengaluru."
+  },
+  {
+    "question": "When was the poem 'From the Formalin Jar' written?",
+    "options": [
+      "August 2018",
+      "January 2015",
+      "December 2010",
+      "September 2013"
+    ],
+    "answer": "September 2013",
+    "explanation": "The 'About the Poem' section states that it was written in September 2013."
+  },
+  {
+    "question": "On which online forum was the poem originally published?",
+    "options": [
+      "youthspring.net",
+      "roadsafety.gov.in",
+      "nimhans.ac.in",
+      "who.int"
+    ],
+    "answer": "youthspring.net",
+    "explanation": "The poem was published online at youthspring.net, a forum for nurturing youth well-being."
+  },
+  {
+    "question": "How many people died in India in 2018 due to road accidents, according to the Lead-in?",
+    "options": [
+      "50,000",
+      "152,000",
+      "250,000",
+      "5315"
+    ],
+    "answer": "152,000",
+    "explanation": "The Lead-in states that 152,000 people died in India in 2018 as a result of road accidents."
+  },
+  {
+    "question": "How many people died in Odisha in 2018 as a result of road accidents?",
+    "options": [
+      "3515",
+      "152,000",
+      "5315",
+      "7315"
+    ],
+    "answer": "5315",
+    "explanation": "According to the Lead-in, 5315 people died in Odisha in 2018 due to road accidents."
+  },
+  {
+    "question": "How does the number of people injured or disabled compare to the number of road deaths?",
+    "options": [
+      "Nearly ten times higher",
+      "Almost equal",
+      "Nearly half",
+      "Nearly three to four times higher"
+    ],
+    "answer": "Nearly three to four times higher",
+    "explanation": "The Lead-in notes that the number of injured or disabled is nearly three to four times higher than the number of deaths."
+  },
+  {
+    "question": "What does WHO stand for in the Lead-in?",
+    "options": [
+      "World Health Organisation",
+      "World Health Office",
+      "World Help Organisation",
+      "World Highway Office"
+    ],
+    "answer": "World Health Organisation",
+    "explanation": "WHO stands for World Health Organisation."
+  },
+  {
+    "question": "Which five major risk factors of road injuries has the WHO identified?",
+    "options": [
+      "Rain, fog, dust, mud and darkness",
+      "Speed, alcohol, seat belt, helmet and visibility",
+      "Age, gender, height, weight and eyesight",
+      "Weather, fuel, tyres, brakes and horns"
+    ],
+    "answer": "Speed, alcohol, seat belt, helmet and visibility",
+    "explanation": "The WHO has identified speed, alcohol, seat belt, helmet and visibility as the five major risk factors."
+  },
+  {
+    "question": "What is NIMHANS famous for preserving in see-through jars?",
+    "options": [
+      "Ancient coins",
+      "Rare plants",
+      "Human brain specimens",
+      "Animal skeletons"
+    ],
+    "answer": "Human brain specimens",
+    "explanation": "NIMHANS has a unique Human Brain Museum where brain specimens are preserved in formalin and displayed in see-through jars."
+  },
+  {
+    "question": "What kind of character is 'Vicky' in the poem?",
+    "options": [
+      "A traffic policeman",
+      "A real scientist",
+      "The poet's brother",
+      "A fictional character created by the poet"
+    ],
+    "answer": "A fictional character created by the poet",
+    "explanation": "'Vicky' is a fictional character created by the poet as she reflects on a real accident victim's brain specimen."
+  },
+  {
+    "question": "What is the main purpose of writing 'From the Formalin Jar'?",
+    "options": [
+      "To create awareness about safe driving and road safety rules",
+      "To teach organic chemistry",
+      "To describe Bengaluru museums",
+      "To praise college romance"
+    ],
+    "answer": "To create awareness about safe driving and road safety rules",
+    "explanation": "The poem was written to create awareness about 'Safe Driving' and other road safety rules in the community."
+  },
+  {
+    "question": "What lesson does the poem teach about age, fame, beauty, strength or wisdom?",
+    "options": [
+      "They guarantee a long life",
+      "They become meaningless unless a person is careful about safety",
+      "They are more important than traffic rules",
+      "They protect a rider without a helmet"
+    ],
+    "answer": "They become meaningless unless a person is careful about safety",
+    "explanation": "The poem teaches that age, fame, beauty, strength or wisdom become meaningless unless one is careful about safety."
+  },
+  {
+    "question": "What is the full form of RTI mentioned in the comprehension section?",
+    "options": [
+      "Road Transport Institute",
+      "Right To Information",
+      "Road Traffic Injuries",
+      "Road Traffic Inspection"
+    ],
+    "answer": "Road Traffic Injuries",
+    "explanation": "Question F(26) refers to RTI as 'Road Traffic Injuries (RTI)'."
+  },
+  {
+    "question": "Who is the speaker ('I') in the poem 'From the Formalin Jar'?",
+    "options": [
+      "Vicky's friend Akash",
+      "Vicky's grandmother",
+      "Lorraine",
+      "Vicky's brilliant brain"
+    ],
+    "answer": "Vicky's brilliant brain",
+    "explanation": "The poem opens with: 'Hi! I am Vicky's brilliant brain.'"
+  },
+  {
+    "question": "Where is Vicky's brilliant brain sitting?",
+    "options": [
+      "In a formalin jar",
+      "In a hospital bed",
+      "In a wooden coffin",
+      "In a glass box of ice"
+    ],
+    "answer": "In a formalin jar",
+    "explanation": "The brain is preserved and sitting in a formalin jar."
+  },
+  {
+    "question": "With what feeling is the brain sitting in the formalin jar?",
+    "options": [
+      "With pride",
+      "With disdain",
+      "With excitement",
+      "With joy"
+    ],
+    "answer": "With disdain",
+    "explanation": "Line 2 says: 'Sitting in a formalin jar with disdain'."
+  },
+  {
+    "question": "Why is Vicky's brain put on display?",
+    "options": [
+      "To frighten children",
+      "To win an award",
+      "To promote knowledge gain",
+      "To earn money"
+    ],
+    "answer": "To promote knowledge gain",
+    "explanation": "Line 3 states: 'On display to promote knowledge gain'."
+  },
+  {
+    "question": "What does the brain watch people do again and again?",
+    "options": [
+      "Pray for it",
+      "Ignore it",
+      "Laugh at it",
+      "Stare at it"
+    ],
+    "answer": "Stare at it",
+    "explanation": "Line 4 reads: 'Watching people stare at me again and again.'"
+  },
+  {
+    "question": "What word does the brain find insulting to be called?",
+    "options": [
+      "A specimen",
+      "A genius",
+      "A hero",
+      "A student"
+    ],
+    "answer": "A specimen",
+    "explanation": "Line 5 states: 'How insulting to be called a 'specimen''."
+  },
+  {
+    "question": "How long ago was the brain part of a living human?",
+    "options": [
+      "Ten years ago",
+      "Two years ago",
+      "Five years ago",
+      "One year ago"
+    ],
+    "answer": "Two years ago",
+    "explanation": "Line 6 reads: 'Two years ago I was part of a living human'."
+  },
+  {
+    "question": "Which three medical conditions did the brain NOT have?",
+    "options": [
+      "Fever, cold or cough",
+      "Fracture, burn or cut",
+      "Stroke, tumour or bugs",
+      "Malaria, dengue or typhoid"
+    ],
+    "answer": "Stroke, tumour or bugs",
+    "explanation": "Line 7 says: 'I got no stroke, tumour or bugs within'."
+  },
+  {
+    "question": "With what feeling did the brain end up in the jar?",
+    "options": [
+      "Hope",
+      "Pride",
+      "Delight",
+      "Chagrin"
+    ],
+    "answer": "Chagrin",
+    "explanation": "Line 8 states: 'Yet ended up in this jar, to my chagrin.'"
+  },
+  {
+    "question": "How is Vicky described in the third stanza?",
+    "options": [
+      "A young boy, smart and sane",
+      "An old man, weak and frail",
+      "A careless thief",
+      "A quiet child"
+    ],
+    "answer": "A young boy, smart and sane",
+    "explanation": "Line 9 describes him as: 'Vicky was a young boy, smart and sane'."
+  },
+  {
+    "question": "What does the phrase 'sun, wind or rain' suggest about Vicky?",
+    "options": [
+      "He only went out in good weather",
+      "He was full of life and vigour in all conditions",
+      "He stayed indoors always",
+      "He feared the monsoon"
+    ],
+    "answer": "He was full of life and vigour in all conditions",
+    "explanation": "Line 10 reads: 'Full of life and vigour, sun, wind or rain'."
+  },
+  {
+    "question": "Which two subjects were Vicky's domain?",
+    "options": [
+      "History and geography",
+      "Art and music",
+      "Computers and maths",
+      "Physics and chemistry"
+    ],
+    "answer": "Computers and maths",
+    "explanation": "Line 11 says: 'Computers and maths were his domain'."
+  },
+  {
+    "question": "What was Vicky's motto in life?",
+    "options": [
+      "Health is wealth",
+      "Live and let live",
+      "Time is money",
+      "No pain, No gain"
+    ],
+    "answer": "No pain, No gain",
+    "explanation": "Line 12 states: 'His motto in life was 'No pain, No gain'.'"
+  },
+  {
+    "question": "How is Vicky's love for his parents described?",
+    "options": [
+      "Truly insane",
+      "Ordinary",
+      "Very mild",
+      "Hidden"
+    ],
+    "answer": "Truly insane",
+    "explanation": "Line 13 says: 'Vicky's love for his parents was truly insane' (meaning excessive/immense)."
+  },
+  {
+    "question": "Whom did Vicky adore along with her 'wrinkles and cane'?",
+    "options": [
+      "His teacher",
+      "His grandmother",
+      "His neighbour",
+      "His aunt"
+    ],
+    "answer": "His grandmother",
+    "explanation": "Line 14 reads: 'And he adored his gran'ma, wrinkles and cane'."
+  },
+  {
+    "question": "At whom did Vicky steal a glance in college?",
+    "options": [
+      "Priya",
+      "Reeta",
+      "Lorraine",
+      "Smita"
+    ],
+    "answer": "Lorraine",
+    "explanation": "Line 15 says: 'In college, when he stole a glance at Lorraine'."
+  },
+  {
+    "question": "What sound did Vicky's heart make when he glanced at Lorraine?",
+    "options": [
+      "Tick-tock",
+      "Tap-tap",
+      "Hum-hum",
+      "Thud-thud"
+    ],
+    "answer": "Thud-thud",
+    "explanation": "Line 16 reads: 'Why his heart went thud-thud, only I could explain!'"
+  },
+  {
+    "question": "Why does the poet say 'only I could explain'?",
+    "options": [
+      "Because the brain controls emotions and remembers Vicky's feelings",
+      "Because the jar had a speaker",
+      "Because the brain was a doctor",
+      "Because Lorraine told the brain"
+    ],
+    "answer": "Because the brain controls emotions and remembers Vicky's feelings",
+    "explanation": "As Vicky's brain, only it knew the inner reason behind his racing heartbeat."
+  },
+  {
+    "question": "On what kind of day did Vicky ride his bike to his friend?",
+    "options": [
+      "A windy spring morning",
+      "A wet monsoon day",
+      "A hot summer day",
+      "A cold winter night"
+    ],
+    "answer": "A wet monsoon day",
+    "explanation": "Line 17 states: 'On a wet monsoon day, for a task mundane'."
+  },
+  {
+    "question": "What kind of task did Vicky go out for on that fateful day?",
+    "options": [
+      "A sports competition",
+      "A college exam",
+      "A task mundane (ordinary)",
+      "An urgent medical task"
+    ],
+    "answer": "A task mundane (ordinary)",
+    "explanation": "He went out for a 'task mundane', meaning an ordinary or unimportant task."
+  },
+  {
+    "question": "Where did Vicky's friend live?",
+    "options": [
+      "In another city",
+      "Far outside town",
+      "Near the airport",
+      "In the next lane"
+    ],
+    "answer": "In the next lane",
+    "explanation": "Line 18 reads: 'Vicky rode his bike to his friend in the next lane'."
+  },
+  {
+    "question": "What safety precaution did Vicky refrain from 'for once'?",
+    "options": [
+      "Wearing his helmet",
+      "Checking his tyres",
+      "Turning on the headlight",
+      "Locking the bike"
+    ],
+    "answer": "Wearing his helmet",
+    "explanation": "Line 19 states: 'For once, from wearing his helmet he did refrain'."
+  },
+  {
+    "question": "What does 'For once, from wearing his helmet he did refrain' show about Vicky?",
+    "options": [
+      "He never wore a helmet",
+      "He usually wore a helmet, but skipped it that one time",
+      "He did not own a helmet",
+      "He hated helmets"
+    ],
+    "answer": "He usually wore a helmet, but skipped it that one time",
+    "explanation": "The phrase 'For once' indicates that wearing a helmet was his regular habit, which he skipped that day."
+  },
+  {
+    "question": "Which two adjectives describe the accident in stanza 5?",
+    "options": [
+      "Small and painless",
+      "Sudden and funny",
+      "Gory and inhumane",
+      "Quick and safe"
+    ],
+    "answer": "Gory and inhumane",
+    "explanation": "Line 20 reads: 'God! He met with an accident gory and inhumane.'"
+  },
+  {
+    "question": "What was all it took to cause the tragedy, according to stanza 6?",
+    "options": [
+      "A broken engine",
+      "A flat tyre",
+      "Heavy traffic",
+      "A stray moment inane"
+    ],
+    "answer": "A stray moment inane",
+    "explanation": "Line 21 states: 'All it took was a stray moment inane'."
+  },
+  {
+    "question": "How did the accident affect Vicky's family?",
+    "options": [
+      "They were crushed with pain",
+      "They moved abroad",
+      "They forgot quickly",
+      "They bought a new bike"
+    ],
+    "answer": "They were crushed with pain",
+    "explanation": "Line 22 reads: 'A young life lost, a family crushed with pain'."
+  },
+  {
+    "question": "What does the poet say risky driving can be?",
+    "options": [
+      "A reward",
+      "A bane",
+      "A game",
+      "A boon"
+    ],
+    "answer": "A bane",
+    "explanation": "Line 23 warns: 'Dear friends, take care; risky driving can be bane'."
+  },
+  {
+    "question": "Which two words are written in CAPITAL LETTERS in the last line of the poem?",
+    "options": [
+      "NO PAIN",
+      "WEAR HELMET",
+      "DRIVE SAFE",
+      "STOP NOW"
+    ],
+    "answer": "DRIVE SAFE",
+    "explanation": "The final line is: 'DRIVE SAFE- let your precious life not be in vain!'"
+  },
+  {
+    "question": "Why does the poet use capital letters for 'DRIVE SAFE'?",
+    "options": [
+      "Because it is a person's name",
+      "Because it starts a new stanza",
+      "By mistake",
+      "To emphasize the urgent safety message"
+    ],
+    "answer": "To emphasize the urgent safety message",
+    "explanation": "Capital letters give strong visual emphasis to the core message of driving safely."
+  },
+  {
+    "question": "Which literary device is used in 'From the Formalin Jar' to narrate Vicky's past life?",
+    "options": [
+      "Flashback",
+      "Simile",
+      "Oxymoron",
+      "Onomatopoeia"
+    ],
+    "answer": "Flashback",
+    "explanation": "As noted in Section G(9), the poet uses flashback to recount Vicky's past events."
+  },
+  {
+    "question": "What three elements make up the simple chemical compound 'formalin'?",
+    "options": [
+      "Nitrogen, oxygen and sulphur",
+      "Hydrogen, oxygen and carbon",
+      "Sodium, chlorine and iron",
+      "Copper, zinc and tin"
+    ],
+    "answer": "Hydrogen, oxygen and carbon",
+    "explanation": "The glossary defines formalin as a simple chemical compound made of hydrogen, oxygen and carbon."
+  },
+  {
+    "question": "What is the meaning of 'disdain'?",
+    "options": [
+      "Extreme hunger",
+      "Deep love and affection",
+      "The feeling that someone or something is unworthy of respect",
+      "Sudden fear"
+    ],
+    "answer": "The feeling that someone or something is unworthy of respect",
+    "explanation": "According to the glossary, 'disdain' is the feeling that someone or something is unworthy of respect."
+  },
+  {
+    "question": "What does 'stare' mean in the glossary?",
+    "options": [
+      "To close one's eyes",
+      "To whisper softly",
+      "To run away quickly",
+      "To look at somebody or something for a long time"
+    ],
+    "answer": "To look at somebody or something for a long time",
+    "explanation": "The glossary defines 'stare' as looking at somebody or something for a long time."
+  },
+  {
+    "question": "What is a 'specimen' according to the glossary?",
+    "options": [
+      "Sample",
+      "Bottle",
+      "Painting",
+      "Machine"
+    ],
+    "answer": "Sample",
+    "explanation": "The glossary defines 'specimen' as 'sample'."
+  },
+  {
+    "question": "What is a 'stroke' sometimes called in the glossary?",
+    "options": [
+      "A bruise",
+      "A brain attack",
+      "A cold",
+      "A sprain"
+    ],
+    "answer": "A brain attack",
+    "explanation": "A stroke is sometimes called a 'brain attack'; it occurs when blood supply to an area in the brain is cut off."
+  },
+  {
+    "question": "What is a 'tumour' according to the glossary?",
+    "options": [
+      "A broken bone",
+      "A type of helmet",
+      "A mass of cells growing in or on a part of the body",
+      "A skin wrinkle"
+    ],
+    "answer": "A mass of cells growing in or on a part of the body",
+    "explanation": "The glossary defines 'tumour' as a mass of cells growing in or on a part of the body usually causing medical problems."
+  },
+  {
+    "question": "What does 'bug' mean in the context of the poem?",
+    "options": [
+      "A computer screen",
+      "A toy robot",
+      "A motorcycle part",
+      "An infectious illness that is usually fairly mild"
+    ],
+    "answer": "An infectious illness that is usually fairly mild",
+    "explanation": "In the glossary, 'bug' means an infectious illness that is usually fairly mild."
+  },
+  {
+    "question": "What does 'chagrin' mean?",
+    "options": [
+      "A feeling of unhappiness, disappointment or annoyance",
+      "A feeling of triumph",
+      "A feeling of relief",
+      "A feeling of sleepiness"
+    ],
+    "answer": "A feeling of unhappiness, disappointment or annoyance",
+    "explanation": "The glossary defines 'chagrin' as unhappiness, disappointment or annoyance."
+  },
+  {
+    "question": "What does 'sane' mean in the glossary?",
+    "options": [
+      "Being very rich",
+      "Having a normal healthy mind; not mentally ill",
+      "Feeling angry",
+      "Being very tall"
+    ],
+    "answer": "Having a normal healthy mind; not mentally ill",
+    "explanation": "According to the glossary, 'sane' means having a normal healthy mind."
+  },
+  {
+    "question": "What does 'vigour' mean?",
+    "options": [
+      "Laziness",
+      "Weakness",
+      "Energy, force, enthusiasm",
+      "Sadness"
+    ],
+    "answer": "Energy, force, enthusiasm",
+    "explanation": "The glossary defines 'vigour' as energy/force/enthusiasm."
+  },
+  {
+    "question": "What does 'domain' mean in the poem?",
+    "options": [
+      "A vehicle",
+      "A kitchen",
+      "A playground",
+      "An area of knowledge or activity"
+    ],
+    "answer": "An area of knowledge or activity",
+    "explanation": "Computers and maths were Vicky's 'domain'—his area of knowledge or activity."
+  },
+  {
+    "question": "What does 'motto' mean according to the glossary?",
+    "options": [
+      "Aims and beliefs of a person",
+      "A secret password",
+      "A road sign",
+      "A phone number"
+    ],
+    "answer": "Aims and beliefs of a person",
+    "explanation": "The glossary defines 'motto' as the aims and beliefs of a person."
+  },
+  {
+    "question": "What does the proverb 'No pain, No gain' mean?",
+    "options": [
+      "Success comes easily",
+      "It is necessary to work hard or suffer to gain success in life",
+      "Pain is useless",
+      "Avoid all hard work"
+    ],
+    "answer": "It is necessary to work hard or suffer to gain success in life",
+    "explanation": "The glossary explains it as working hard or suffering in order to gain success."
+  },
+  {
+    "question": "What does 'insane' mean in the line 'Vicky's love for his parents was truly insane'?",
+    "options": [
+      "Weak",
+      "Careless",
+      "Excessive",
+      "Cruel"
+    ],
+    "answer": "Excessive",
+    "explanation": "The glossary clarifies that 'insane' is used here to mean 'excessive'."
+  },
+  {
+    "question": "What does 'adored' mean?",
+    "options": [
+      "Feared",
+      "Ignored",
+      "Disliked",
+      "Loved very much"
+    ],
+    "answer": "Loved very much",
+    "explanation": "The glossary defines 'adored' as 'loved very much'."
+  },
+  {
+    "question": "What are 'wrinkles'?",
+    "options": [
+      "Lines on the skin due to old age",
+      "Marks on a road",
+      "Lines in a notebook",
+      "Scars from a bike"
+    ],
+    "answer": "Lines on the skin due to old age",
+    "explanation": "Wrinkles are lines on the skin caused by old age."
+  },
+  {
+    "question": "What is a 'cane' in the poem?",
+    "options": [
+      "A jar",
+      "A walking stick",
+      "A helmet",
+      "A bicycle"
+    ],
+    "answer": "A walking stick",
+    "explanation": "The glossary defines 'cane' as a walking stick."
+  },
+  {
+    "question": "What does 'mundane' mean?",
+    "options": [
+      "Unique and rare",
+      "Dangerous and deadly",
+      "Ordinary, not exciting or important",
+      "Exciting and thrilling"
+    ],
+    "answer": "Ordinary, not exciting or important",
+    "explanation": "The glossary defines 'mundane' as ordinary, not intensive, exciting, or important."
+  },
+  {
+    "question": "What does 'refrain' mean?",
+    "options": [
+      "To shout loudly",
+      "To hurry up",
+      "To buy something",
+      "To stop yourself from doing something"
+    ],
+    "answer": "To stop yourself from doing something",
+    "explanation": "To 'refrain' means to stop yourself from doing something."
+  },
+  {
+    "question": "What does 'gory' mean?",
+    "options": [
+      "Involving a lot of blood or bloodshed",
+      "Happy and bright",
+      "Quiet and peaceful",
+      "Clean and neat"
+    ],
+    "answer": "Involving a lot of blood or bloodshed",
+    "explanation": "The glossary defines 'gory' as involving a lot of blood/bloodshed."
+  },
+  {
+    "question": "What does 'inhumane' mean?",
+    "options": [
+      "Smart and clever",
+      "Cruel, unkind",
+      "Gentle and loving",
+      "Safe and secure"
+    ],
+    "answer": "Cruel, unkind",
+    "explanation": "The glossary defines 'inhumane' as cruel, unkind."
+  },
+  {
+    "question": "What does 'stray' mean in the glossary?",
+    "options": [
+      "Joined together",
+      "Well-planned",
+      "Separated from others",
+      "Very loud"
+    ],
+    "answer": "Separated from others",
+    "explanation": "The glossary defines 'stray' as 'separated from others'."
+  },
+  {
+    "question": "What does 'inane' mean?",
+    "options": [
+      "Wise and smart",
+      "Brave and noble",
+      "Kind and gentle",
+      "Stupid or silly"
+    ],
+    "answer": "Stupid or silly",
+    "explanation": "According to the glossary, 'inane' means stupid or silly."
+  },
+  {
+    "question": "What does 'crushed' mean in 'a family crushed with pain'?",
+    "options": [
+      "Suffered",
+      "Recovered",
+      "Smiled",
+      "Celebrated"
+    ],
+    "answer": "Suffered",
+    "explanation": "The glossary defines 'crushed' here as 'suffered'."
+  },
+  {
+    "question": "What is the meaning of 'bane'?",
+    "options": [
+      "A great blessing",
+      "Cause of misery; curse (opposite of boon)",
+      "A safe road",
+      "A helpful friend"
+    ],
+    "answer": "Cause of misery; curse (opposite of boon)",
+    "explanation": "The glossary defines 'bane' as cause of misery, opposite of boon, curse."
+  },
+  {
+    "question": "What does 'in vain' mean?",
+    "options": [
+      "Full of pride",
+      "Very successful",
+      "Useless or unsuccessful",
+      "Well protected"
+    ],
+    "answer": "Useless or unsuccessful",
+    "explanation": "The glossary defines 'in vain' as useless or unsuccessful."
+  },
+  {
+    "question": "What is the antonym of 'bane'?",
+    "options": [
+      "Pain",
+      "Curse",
+      "Loss",
+      "Boon"
+    ],
+    "answer": "Boon",
+    "explanation": "As explicitly stated in the glossary, 'bane' is the opposite of 'boon'."
+  },
+  {
+    "question": "What is the antonym of 'sane'?",
+    "options": [
+      "Insane",
+      "Calm",
+      "Smart",
+      "Wise"
+    ],
+    "answer": "Insane",
+    "explanation": "'Insane' is the opposite of 'sane'."
+  },
+  {
+    "question": "What is the antonym of 'humane'?",
+    "options": [
+      "Kind",
+      "Inhumane",
+      "Gentle",
+      "Good"
+    ],
+    "answer": "Inhumane",
+    "explanation": "Adding 'in-' to 'humane' gives 'inhumane'."
+  },
+  {
+    "question": "What is the rhyming scheme followed throughout each stanza of the poem?",
+    "options": [
+      "ABCB",
+      "AABB",
+      "AAAA",
+      "ABAB"
+    ],
+    "answer": "AAAA",
+    "explanation": "Every stanza ends in the same '-ain' sound (brain/disdain/gain/again, etc.), forming an AAAA rhyme scheme."
+  },
+  {
+    "question": "Which of the following words does NOT rhyme with 'brain' in the poem?",
+    "options": [
+      "Gain",
+      "Disdain",
+      "Explain",
+      "Jar"
+    ],
+    "answer": "Jar",
+    "explanation": "'Brain', 'disdain', 'gain', and 'explain' all share the '-ain' rhyme sound; 'jar' does not."
+  },
+  {
+    "question": "Who is the fictional friend who visits the Medical College in the dialogue in Section H(c)?",
+    "options": [
+      "Akash",
+      "Ravi",
+      "Lorraine",
+      "Vicky"
+    ],
+    "answer": "Akash",
+    "explanation": "Section H(c) presents a dialogue between Vicky's brain and his friend Akash."
+  },
+  {
+    "question": "In the dialogue (Section H-c), who parted Vicky's brain from his body and put it in the jar?",
+    "options": [
+      "His friend",
+      "The doctor",
+      "His grandmother",
+      "A teacher"
+    ],
+    "answer": "The doctor",
+    "explanation": "In the dialogue, the brain says: 'The doctor parted me from his body and put here for his students to gain knowledge.'"
+  },
+  {
+    "question": "What newspaper is mentioned in the report-writing prompt in Section I(c)?",
+    "options": [
+      "The Telegraph",
+      "The Hindu",
+      "The Times of India",
+      "The Indian Express"
+    ],
+    "answer": "The Times of India",
+    "explanation": "Section I(c) asks students to imagine being a reporter of 'The Times of India' in Bhubaneswar."
+  },
+  {
+    "question": "Which city is mentioned in the newspaper reporter prompt in Section I(c)?",
+    "options": [
+      "Delhi",
+      "Bengaluru",
+      "Kolkata",
+      "Bhubaneswar"
+    ],
+    "answer": "Bhubaneswar",
+    "explanation": "The prompt says: 'Imagine that you are a reporter of 'The Times of India' in Bhubaneswar.'"
+  },
+  {
+    "question": "Which stanza describes Vicky's brain sitting in the formalin jar in the present?",
+    "options": [
+      "Stanza 1 and Stanza 2",
+      "Stanza 6 only",
+      "Stanza 3 and Stanza 4",
+      "Stanza 5 only"
+    ],
+    "answer": "Stanza 1 and Stanza 2",
+    "explanation": "Stanzas 1 and 2 describe the present situation inside the jar; stanzas 3–5 recount past events."
+  },
+  {
+    "question": "Which stanzas recount Vicky's past life and the accident?",
+    "options": [
+      "Stanza 6 only",
+      "Stanzas 3, 4 and 5",
+      "Stanza 2 only",
+      "Stanza 1 only"
+    ],
+    "answer": "Stanzas 3, 4 and 5",
+    "explanation": "Stanzas 3 and 4 describe Vicky's life, and stanza 5 describes the accident."
+  },
+  {
+    "question": "What is the rhyming pair in stanza 4 of the poem?",
+    "options": [
+      "human, within, chagrin, specimen",
+      "mundane, lane, refrain, inhumane",
+      "insane, cane, Lorraine, explain",
+      "brain, gain, pain, bane"
+    ],
+    "answer": "insane, cane, Lorraine, explain",
+    "explanation": "Stanza 4 ends with the four words: insane, cane, Lorraine, and explain."
+  },
+  {
+    "question": "What is the rhyming group in stanza 5 of the poem?",
+    "options": [
+      "brain, disdain, gain, again",
+      "inane, pain, bane, vain",
+      "sane, rain, domain, gain",
+      "mundane, lane, refrain, inhumane"
+    ],
+    "answer": "mundane, lane, refrain, inhumane",
+    "explanation": "Stanza 5 ends with: mundane, lane, refrain, and inhumane."
+  },
+  {
+    "question": "What is the rhyming group in stanza 6 of the poem?",
+    "options": [
+      "inane, pain, bane, vain",
+      "sane, rain, domain, gain",
+      "insane, cane, Lorraine, explain",
+      "brain, disdain, gain, again"
+    ],
+    "answer": "inane, pain, bane, vain",
+    "explanation": "Stanza 6 ends with: inane, pain, bane, and in vain."
+  },
+  {
+    "question": "According to the road offence penalties table in the textbook, what is the minimum penalty for 'General' road offences?",
+    "options": [
+      "Rs 1000",
+      "Rs 500",
+      "Rs 2000",
+      "Rs 5000"
+    ],
+    "answer": "Rs 500",
+    "explanation": "The penalty chart in Section I(a) lists Rs 500 as the minimum penalty for General offences."
+  },
+  {
+    "question": "What is the minimum penalty for 'Rules of road regulation violation'?",
+    "options": [
+      "Rs 1000",
+      "Rs 5000",
+      "Rs 500",
+      "Rs 2000"
+    ],
+    "answer": "Rs 500",
+    "explanation": "The chart lists Rs 500 for violating rules of road regulation."
+  },
+  {
+    "question": "What is the minimum penalty for 'Travelling without ticket'?",
+    "options": [
+      "Rs 1000",
+      "Rs 5000",
+      "Rs 2000",
+      "Rs 500"
+    ],
+    "answer": "Rs 500",
+    "explanation": "The penalty table specifies Rs 500 for travelling without a ticket."
+  },
+  {
+    "question": "What is the minimum penalty for 'Unauthorised use without licence'?",
+    "options": [
+      "Rs 5000",
+      "Rs 10,000",
+      "Rs 2000",
+      "Rs 1000"
+    ],
+    "answer": "Rs 5000",
+    "explanation": "According to Section I(a), unauthorised use without a licence carries a minimum penalty of Rs 5000."
+  },
+  {
+    "question": "What is the minimum penalty for 'Driving without licence' in the table?",
+    "options": [
+      "Rs 2000",
+      "Rs 5000",
+      "Rs 500",
+      "Rs 1000"
+    ],
+    "answer": "Rs 5000",
+    "explanation": "The penalty chart lists Rs 5000 for driving without a licence."
+  },
+  {
+    "question": "What is the minimum penalty for 'Disobedience of orders of authorities'?",
+    "options": [
+      "Rs 1000",
+      "Rs 5000",
+      "Rs 2000",
+      "Rs 500"
+    ],
+    "answer": "Rs 2000",
+    "explanation": "Section I(a) lists Rs 2000 as the minimum penalty for disobedience of orders of authorities."
+  },
+  {
+    "question": "What is the minimum penalty for 'Drink and Drive' according to the table?",
+    "options": [
+      "Rs 5000",
+      "Rs 25,000",
+      "Rs 2000",
+      "Rs 10,000"
+    ],
+    "answer": "Rs 10,000",
+    "explanation": "Drink and Drive carries a minimum penalty of Rs 10,000 in the textbook chart."
+  },
+  {
+    "question": "What is the minimum penalty for 'Speeding or Racing'?",
+    "options": [
+      "Rs 5000",
+      "Rs 10,000",
+      "Rs 1000",
+      "Rs 2000"
+    ],
+    "answer": "Rs 5000",
+    "explanation": "The chart lists Rs 5000 for speeding or racing."
+  },
+  {
+    "question": "What is the minimum penalty for 'Vehicle without permit'?",
+    "options": [
+      "Rs 2000",
+      "Rs 10,000",
+      "Rs 5000",
+      "Rs 1000"
+    ],
+    "answer": "Rs 10,000",
+    "explanation": "Vehicle without permit carries a minimum penalty of Rs 10,000."
+  },
+  {
+    "question": "What is the minimum penalty for 'Driving without qualification'?",
+    "options": [
+      "Rs 5000",
+      "Rs 2000",
+      "Rs 10,000",
+      "Rs 25,000"
+    ],
+    "answer": "Rs 10,000",
+    "explanation": "The table lists Rs 10,000 for driving without qualification."
+  },
+  {
+    "question": "What is the minimum penalty for driving 'Without Seat belt'?",
+    "options": [
+      "Rs 2000",
+      "Rs 5000",
+      "Rs 500",
+      "Rs 1000"
+    ],
+    "answer": "Rs 1000",
+    "explanation": "The minimum penalty for driving without a seat belt is Rs 1000."
+  },
+  {
+    "question": "What is the minimum penalty for riding 'Without helmet'?",
+    "options": [
+      "Rs 1000",
+      "Rs 2000",
+      "Rs 500",
+      "Rs 5000"
+    ],
+    "answer": "Rs 1000",
+    "explanation": "Section I(a) lists Rs 1000 as the minimum penalty for riding without a helmet."
+  },
+  {
+    "question": "What is the minimum penalty for 'Oversized vehicles'?",
+    "options": [
+      "Rs 2000",
+      "Rs 5000",
+      "Rs 10,000",
+      "Rs 1000"
+    ],
+    "answer": "Rs 5000",
+    "explanation": "Oversized vehicles carry a minimum penalty of Rs 5000."
+  },
+  {
+    "question": "What is the minimum penalty for 'Not providing way for emergency vehicle'?",
+    "options": [
+      "Rs 1000",
+      "Rs 5000",
+      "Rs 10,000",
+      "Rs 2000"
+    ],
+    "answer": "Rs 10,000",
+    "explanation": "Not giving way to an emergency vehicle carries a minimum penalty of Rs 10,000."
+  },
+  {
+    "question": "What is the minimum penalty listed for 'Over speeding'?",
+    "options": [
+      "Rs 10,000",
+      "Rs 500",
+      "Rs 5000",
+      "Rs 1000/2000"
+    ],
+    "answer": "Rs 1000/2000",
+    "explanation": "The table lists Rs 1000/2000 for over speeding."
+  },
+  {
+    "question": "What is the minimum penalty for 'Driving without insurance'?",
+    "options": [
+      "Rs 2000",
+      "Rs 1000",
+      "Rs 5000",
+      "Rs 500"
+    ],
+    "answer": "Rs 2000",
+    "explanation": "Driving without insurance carries a minimum penalty of Rs 2000."
+  },
+  {
+    "question": "What is the minimum penalty for 'Dangerous driving penalty'?",
+    "options": [
+      "Rs 2000",
+      "Rs 5000",
+      "Rs 1000",
+      "Rs 10,000"
+    ],
+    "answer": "Rs 5000",
+    "explanation": "Dangerous driving carries a minimum penalty of Rs 5000."
+  },
+  {
+    "question": "Which offence carries the highest minimum penalty of Rs 25,000 in the table?",
+    "options": [
+      "Without helmet",
+      "Over speeding",
+      "Offences by juveniles",
+      "Drink and Drive"
+    ],
+    "answer": "Offences by juveniles",
+    "explanation": "The table lists Rs 25,000 as the minimum penalty for offences by juveniles."
+  },
+  {
+    "question": "What is the minimum penalty for 'Overloading of passengers'?",
+    "options": [
+      "Rs 500 per passenger",
+      "Rs 5000 total",
+      "Rs 2000 per passenger",
+      "Rs 1000 per passenger"
+    ],
+    "answer": "Rs 1000 per passenger",
+    "explanation": "The chart specifies '1000/1passenger' for overloading of passengers."
+  },
+  {
+    "question": "What is the minimum penalty for 'Overloading of two wheelers'?",
+    "options": [
+      "Rs 2000",
+      "Rs 500",
+      "Rs 5000",
+      "Rs 1000"
+    ],
+    "answer": "Rs 2000",
+    "explanation": "Overloading of two wheelers carries a minimum penalty of Rs 2000."
+  },
+  {
+    "question": "What does the first traffic symbol in Section I(b) indicate?",
+    "options": [
+      "Stop",
+      "Right Hand Curve",
+      "No Entry",
+      "Left Hand Curve"
+    ],
+    "answer": "Right Hand Curve",
+    "explanation": "The example explicitly states: 'The first symbol indicates that there is a right hand curve ahead.'"
+  },
+  {
+    "question": "Which warning symbol shows a road curving sharply back to the right?",
+    "options": [
+      "Narrow Road Ahead",
+      "Right Reverse Bend",
+      "Right Hair Pin Bend",
+      "Steep Ascent"
+    ],
+    "answer": "Right Hair Pin Bend",
+    "explanation": "A sharp U-shaped bend to the right is indicated by 'Right Hair Pin Bend'."
+  },
+  {
+    "question": "Which symbol warns drivers that the road goes steeply upward ahead?",
+    "options": [
+      "Loose Gravel",
+      "Steep Descent",
+      "Slippery Road",
+      "Steep Ascent"
+    ],
+    "answer": "Steep Ascent",
+    "explanation": "'Steep Ascent' indicates an upward slope ahead."
+  },
+  {
+    "question": "Which symbol warns drivers that the road goes steeply downward ahead?",
+    "options": [
+      "Steep Descent",
+      "Steep Ascent",
+      "Road Wideness Ahead",
+      "Narrow Road Ahead"
+    ],
+    "answer": "Steep Descent",
+    "explanation": "'Steep Descent' warns of a downward slope ahead."
+  },
+  {
+    "question": "Which symbol warns that the road surface may be slick or wet?",
+    "options": [
+      "Loose Gravel",
+      "Slippery Road",
+      "Pedestrian Crossing",
+      "Cycle Crossing"
+    ],
+    "answer": "Slippery Road",
+    "explanation": "The 'Slippery Road' sign alerts drivers to a slippery surface."
+  },
+  {
+    "question": "Which symbol warns that cyclists may cross the road ahead?",
+    "options": [
+      "Pedestrian Crossing",
+      "Stop",
+      "Cycle Crossing",
+      "Give Way"
+    ],
+    "answer": "Cycle Crossing",
+    "explanation": "The 'Cycle Crossing' sign depicts a bicycle to warn drivers of crossing cyclists."
+  },
+  {
+    "question": "Which symbol warns that people on foot may cross the road ahead?",
+    "options": [
+      "No Entry",
+      "One Way",
+      "Cycle Crossing",
+      "Pedestrian Crossing"
+    ],
+    "answer": "Pedestrian Crossing",
+    "explanation": "The 'Pedestrian Crossing' sign indicates a crossing area for pedestrians."
+  },
+  {
+    "question": "What shape is the 'STOP' traffic sign in Section I(b)?",
+    "options": [
+      "Octagon (eight-sided)",
+      "Circle",
+      "Triangle",
+      "Square"
+    ],
+    "answer": "Octagon (eight-sided)",
+    "explanation": "The red STOP sign shown in Section I(b) is octagonal."
+  },
+  {
+    "question": "What shape is the 'Give Way' traffic sign?",
+    "options": [
+      "Rectangle",
+      "Inverted triangle",
+      "Circle",
+      "Octagon"
+    ],
+    "answer": "Inverted triangle",
+    "explanation": "The 'Give Way' sign is an inverted red-bordered triangle."
+  },
+  {
+    "question": "Which mandatory sign indicates vehicles are not allowed to enter?",
+    "options": [
+      "One Way",
+      "Give Way",
+      "No Entry",
+      "Compulsory Ahead Only"
+    ],
+    "answer": "No Entry",
+    "explanation": "'No Entry' forbids vehicles from entering that road."
+  },
+  {
+    "question": "Which sign prohibits making a U-turn?",
+    "options": [
+      "Left Turn Prohibited",
+      "Overtaking Prohibited",
+      "Right Turn Prohibited",
+      "U-Turn Prohibited"
+    ],
+    "answer": "U-Turn Prohibited",
+    "explanation": "The crossed-out U-arrow sign stands for 'U-Turn Prohibited'."
+  },
+  {
+    "question": "Which sign prohibits passing another vehicle ahead?",
+    "options": [
+      "Over Taking Prohibited",
+      "Speed Limit",
+      "One Way",
+      "Horns Prohibited"
+    ],
+    "answer": "Over Taking Prohibited",
+    "explanation": "'Over Taking Prohibited' tells drivers not to overtake other vehicles."
+  },
+  {
+    "question": "Which sign tells drivers not to blow their horns?",
+    "options": [
+      "Stop",
+      "Horns Prohibited",
+      "No Entry",
+      "Compulsory Sound Horn"
+    ],
+    "answer": "Horns Prohibited",
+    "explanation": "A horn symbol with a red slash means 'Horns Prohibited'."
+  },
+  {
+    "question": "What speed limit is shown on the circular red-bordered Speed Limit sign in Section I(b)?",
+    "options": [
+      "40 km/h",
+      "50 km/h",
+      "65 km/h",
+      "80 km/h"
+    ],
+    "answer": "65 km/h",
+    "explanation": "The Speed Limit sign in the diagram clearly reads '65 Km/h'."
+  },
+  {
+    "question": "Which blue circular sign instructs drivers to blow their horn?",
+    "options": [
+      "Compulsory Turn Left",
+      "Horns Prohibited",
+      "Compulsory Keep Left",
+      "Compulsory Sound Horn"
+    ],
+    "answer": "Compulsory Sound Horn",
+    "explanation": "The blue circular sign with a horn is 'Compulsory Sound Horn'."
+  },
+  {
+    "question": "Which blue circular sign directs drivers to stay to the left side of the road?",
+    "options": [
+      "Compulsory Keep Left",
+      "One Way",
+      "Left Hand Curve",
+      "Compulsory Turn Left"
+    ],
+    "answer": "Compulsory Keep Left",
+    "explanation": "A downward-left arrow inside a blue circle means 'Compulsory Keep Left'."
+  },
+  {
+    "question": "Is this statement true or false: 'Vicky's brain was sitting in the formalin jar with pleasure and respect'?",
+    "options": [
+      "Not mentioned in the poem",
+      "False (it sat with disdain)",
+      "Partly true",
+      "True"
+    ],
+    "answer": "False (it sat with disdain)",
+    "explanation": "The poem says it was sitting 'with disdain' and felt insulted to be called a specimen."
+  },
+  {
+    "question": "Is this statement true or false: 'The brain liked people staring at it'?",
+    "options": [
+      "It invited people to stare",
+      "True",
+      "False (it disliked it)",
+      "Not mentioned"
+    ],
+    "answer": "False (it disliked it)",
+    "explanation": "The brain disliked being stared at again and again as a specimen."
+  },
+  {
+    "question": "Is this statement true or false: 'Vicky was good at maths and computers'?",
+    "options": [
+      "Only computers",
+      "Only maths",
+      "False",
+      "True"
+    ],
+    "answer": "True",
+    "explanation": "Line 11 states: 'Computers and maths were his domain.'"
+  },
+  {
+    "question": "Is this statement true or false: 'Vicky liked neither his grandmother nor her wrinkles and stick'?",
+    "options": [
+      "False (he adored them)",
+      "He feared her",
+      "True",
+      "Not mentioned"
+    ],
+    "answer": "False (he adored them)",
+    "explanation": "Line 14 states: 'And he adored his gran'ma, wrinkles and cane.'"
+  },
+  {
+    "question": "Is this statement true or false: 'Vicky's friend's house was very far from his place'?",
+    "options": [
+      "True",
+      "False (it was in the next lane)",
+      "It was in another state",
+      "It was near the sea"
+    ],
+    "answer": "False (it was in the next lane)",
+    "explanation": "Line 18 says his friend lived 'in the next lane'."
+  },
+  {
+    "question": "Is this statement true or false: 'Vicky died of a brain tumour'?",
+    "options": [
+      "True",
+      "He died of a stroke",
+      "False (he died in a road accident)",
+      "He died of a bug"
+    ],
+    "answer": "False (he died in a road accident)",
+    "explanation": "The brain says: 'I got no stroke, tumour or bugs within.' He died in a road accident."
+  },
+  {
+    "question": "Is this statement true or false: 'Vicky believed in working hard to succeed'?",
+    "options": [
+      "He was lazy",
+      "False",
+      "Not mentioned",
+      "True"
+    ],
+    "answer": "True",
+    "explanation": "His motto in life was 'No pain, No gain', showing he believed in hard work."
+  },
+  {
+    "question": "What does 'from the formalin jar' in the title emphasize?",
+    "options": [
+      "The tragic setting from which the brain speaks its warning",
+      "A birthday gift",
+      "A chemistry lesson",
+      "A happy laboratory experiment"
+    ],
+    "answer": "The tragic setting from which the brain speaks its warning",
+    "explanation": "The title highlights that the warning comes from a preserved accident victim's brain inside a formalin jar."
+  },
+  {
+    "question": "Which of the following is a distracted driving factor mentioned in the Lead-in?",
+    "options": [
+      "Following traffic signals",
+      "Using cell phones or listening to music while driving",
+      "Checking the mirrors",
+      "Wearing a seat belt"
+    ],
+    "answer": "Using cell phones or listening to music while driving",
+    "explanation": "The Lead-in lists using cell phones and listening to music while driving as distracted driving."
+  },
+  {
+    "question": "Besides distracted driving, what other factors are added in the Lead-in as major reasons for road deaths?",
+    "options": [
+      "Traffic police and signals",
+      "Good visibility",
+      "Tiredness and unsafe roads",
+      "Helmets and seat belts"
+    ],
+    "answer": "Tiredness and unsafe roads",
+    "explanation": "The Lead-in adds 'besides tiredness and unsafe roads as the major reasons for death.'"
+  },
+  {
+    "question": "What is the noun form of the word 'brilliant'?",
+    "options": [
+      "Brillianted",
+      "Brilliantly",
+      "Brilliantness",
+      "Brilliance"
+    ],
+    "answer": "Brilliance",
+    "explanation": "The noun form of 'brilliant' is 'brilliance'."
+  },
+  {
+    "question": "What is the noun form of 'insulting'?",
+    "options": [
+      "Insult",
+      "Insulter",
+      "Insultingly",
+      "Insulted"
+    ],
+    "answer": "Insult",
+    "explanation": "The noun (and base verb) form is 'insult'."
+  },
+  {
+    "question": "What is the noun form of 'safe'?",
+    "options": [
+      "Save",
+      "Safety",
+      "Safely",
+      "Saving"
+    ],
+    "answer": "Safety",
+    "explanation": "The noun form of 'safe' is 'safety'."
+  },
+  {
+    "question": "What is the noun form of 'risky'?",
+    "options": [
+      "Riskily",
+      "Risking",
+      "Risk",
+      "Risked"
+    ],
+    "answer": "Risk",
+    "explanation": "The noun form of 'risky' is 'risk'."
+  },
+  {
+    "question": "What is the adjective form of 'pain'?",
+    "options": [
+      "Paining",
+      "Painfully",
+      "Pained",
+      "Painful"
+    ],
+    "answer": "Painful",
+    "explanation": "The adjective form of 'pain' is 'painful'."
+  },
+  {
+    "question": "What is the adjective form of 'care' meaning 'not careful'?",
+    "options": [
+      "Careless",
+      "Careful",
+      "Cared",
+      "Caring"
+    ],
+    "answer": "Careless",
+    "explanation": "Adding the suffix '-less' gives 'careless'."
+  },
+  {
+    "question": "What is the adjective form of 'precious' used as a synonym?",
+    "options": [
+      "Cheap",
+      "Valuable",
+      "Ordinary",
+      "Useless"
+    ],
+    "answer": "Valuable",
+    "explanation": "'Precious' means of great value, i.e., 'valuable'."
+  },
+  {
+    "question": "Fill in the blank: 'Sitting in a formalin jar _____ disdain.'",
+    "options": [
+      "by",
+      "at",
+      "with",
+      "on"
+    ],
+    "answer": "with",
+    "explanation": "Line 2 reads: 'Sitting in a formalin jar with disdain'."
+  },
+  {
+    "question": "Fill in the blank: 'Watching people stare _____ me again and again.'",
+    "options": [
+      "to",
+      "in",
+      "on",
+      "at"
+    ],
+    "answer": "at",
+    "explanation": "Line 4 reads: 'Watching people stare at me again and again.'"
+  },
+  {
+    "question": "Fill in the blank: 'Yet ended _____ in this jar, to my chagrin.'",
+    "options": [
+      "up",
+      "in",
+      "at",
+      "on"
+    ],
+    "answer": "up",
+    "explanation": "Line 8 reads: 'Yet ended up in this jar, to my chagrin.'"
+  },
+  {
+    "question": "Fill in the blank: 'For once, _____ wearing his helmet he did refrain.'",
+    "options": [
+      "at",
+      "from",
+      "of",
+      "with"
+    ],
+    "answer": "from",
+    "explanation": "Line 19 reads: 'For once, from wearing his helmet he did refrain'."
+  },
+  {
+    "question": "Fill in the blank: 'He met _____ an accident gory and inhumane.'",
+    "options": [
+      "at",
+      "in",
+      "with",
+      "to"
+    ],
+    "answer": "with",
+    "explanation": "Line 20 reads: 'He met with an accident gory and inhumane.'"
+  },
+  {
+    "question": "Fill in the blank: 'A family crushed _____ pain.'",
+    "options": [
+      "to",
+      "on",
+      "at",
+      "with"
+    ],
+    "answer": "with",
+    "explanation": "Line 22 reads: 'A young life lost, a family crushed with pain'."
+  },
+  {
+    "question": "Fill in the blank: 'Let your precious life not be _____ vain!'",
+    "options": [
+      "in",
+      "at",
+      "by",
+      "on"
+    ],
+    "answer": "in",
+    "explanation": "The final line reads: 'DRIVE SAFE- let your precious life not be in vain!'"
+  },
+  {
+    "question": "Which word in the poem is the opposite of 'living'?",
+    "options": [
+      "Young",
+      "Dead",
+      "Brilliant",
+      "Sane"
+    ],
+    "answer": "Dead",
+    "explanation": "The opposite of 'living' is 'dead'."
+  },
+  {
+    "question": "Which word in the poem is the opposite of 'mundane'?",
+    "options": [
+      "Ordinary",
+      "Dull",
+      "Extraordinary",
+      "Simple"
+    ],
+    "answer": "Extraordinary",
+    "explanation": "'Mundane' means ordinary; its opposite is 'extraordinary' or important."
+  },
+  {
+    "question": "Which word in the poem is the opposite of 'disdain'?",
+    "options": [
+      "Insult",
+      "Hatred",
+      "Chagrin",
+      "Respect"
+    ],
+    "answer": "Respect",
+    "explanation": "'Disdain' means lack of respect; its opposite is 'respect'."
+  },
+  {
+    "question": "Which word in the poem is the opposite of 'brilliant'?",
+    "options": [
+      "Dull",
+      "Smart",
+      "Bright",
+      "Clever"
+    ],
+    "answer": "Dull",
+    "explanation": "The opposite of 'brilliant' is 'dull' or unintelligent."
+  },
+  {
+    "question": "Which word in the poem is the opposite of 'wet' in 'a wet monsoon day'?",
+    "options": [
+      "Cold",
+      "Dry",
+      "Rainy",
+      "Damp"
+    ],
+    "answer": "Dry",
+    "explanation": "The opposite of 'wet' is 'dry'."
+  },
+  {
+    "question": "Which word in the poem is the opposite of 'precious'?",
+    "options": [
+      "Valuable",
+      "Dear",
+      "Worthless",
+      "Rare"
+    ],
+    "answer": "Worthless",
+    "explanation": "The opposite of 'precious' is 'worthless'."
+  },
+  {
+    "question": "Which word in the poem is the opposite of 'risky'?",
+    "options": [
+      "Gory",
+      "Dangerous",
+      "Harmful",
+      "Safe"
+    ],
+    "answer": "Safe",
+    "explanation": "The opposite of 'risky' is 'safe'."
+  },
+  {
+    "question": "Which word in the poem is the opposite of 'inane'?",
+    "options": [
+      "Sensible",
+      "Silly",
+      "Stupid",
+      "Foolish"
+    ],
+    "answer": "Sensible",
+    "explanation": "'Inane' means silly or stupid; its opposite is 'sensible'."
+  },
+  {
+    "question": "Which word in the poem is a synonym of 'promote'?",
+    "options": [
+      "Stop",
+      "Encourage",
+      "Hide",
+      "Destroy"
+    ],
+    "answer": "Encourage",
+    "explanation": "'Promote' means to support or encourage."
+  },
+  {
+    "question": "Which word in the poem is a synonym of 'glance'?",
+    "options": [
+      "Long sleep",
+      "Deep sigh",
+      "Quick look",
+      "Loud shout"
+    ],
+    "answer": "Quick look",
+    "explanation": "To 'steal a glance' means to take a quick, secret look."
+  },
+  {
+    "question": "Which word in the poem is a synonym of 'task'?",
+    "options": [
+      "Journey",
+      "Game",
+      "Song",
+      "Job or work"
+    ],
+    "answer": "Job or work",
+    "explanation": "A 'task' is a piece of work or job."
+  },
+  {
+    "question": "Which word in the poem is a synonym of 'vigour'?",
+    "options": [
+      "Energy",
+      "Sleep",
+      "Fear",
+      "Weakness"
+    ],
+    "answer": "Energy",
+    "explanation": "The glossary defines 'vigour' as energy/force/enthusiasm."
+  },
+  {
+    "question": "Which word in the poem is a synonym of 'adored'?",
+    "options": [
+      "Forgot",
+      "Loved",
+      "Left",
+      "Hated"
+    ],
+    "answer": "Loved",
+    "explanation": "The glossary defines 'adored' as 'loved very much'."
+  },
+  {
+    "question": "What does the phrase 'on display' mean?",
+    "options": [
+      "Hidden away in a box",
+      "Thrown in the trash",
+      "Put in a public place so people can see it",
+      "Locked in a bank"
+    ],
+    "answer": "Put in a public place so people can see it",
+    "explanation": "The brain is kept on display in a museum jar for students and visitors to see."
+  },
+  {
+    "question": "What does 'stole a glance' tell us about Vicky's nature?",
+    "options": [
+      "He hated college",
+      "He was a thief",
+      "He was rude",
+      "He was a normal, shy young college boy"
+    ],
+    "answer": "He was a normal, shy young college boy",
+    "explanation": "Stealing a glance at Lorraine shows his innocent, lively college days."
+  },
+  {
+    "question": "How is the poem structured in terms of stanzas and lines?",
+    "options": [
+      "6 stanzas of 4 lines each (24 lines total)",
+      "4 stanzas of 6 lines each",
+      "8 stanzas of 2 lines each",
+      "5 stanzas of 4 lines each"
+    ],
+    "answer": "6 stanzas of 4 lines each (24 lines total)",
+    "explanation": "'From the Formalin Jar' has 6 quatrains (4-line stanzas), totalling 24 lines."
+  },
+  {
+    "question": "What is the poetic form of each 4-line stanza?",
+    "options": [
+      "Haiku",
+      "Quatrain",
+      "Couplet",
+      "Sonnet"
+    ],
+    "answer": "Quatrain",
+    "explanation": "A four-line stanza in poetry is called a quatrain."
+  },
+  {
+    "question": "In the poem, what does the jar contain besides Vicky's brain?",
+    "options": [
+      "Water",
+      "Milk",
+      "Formalin",
+      "Oil"
+    ],
+    "answer": "Formalin",
+    "explanation": "The brain specimen is preserved inside a jar filled with formalin."
+  },
+  {
+    "question": "What is the purpose of formalin in a medical museum?",
+    "options": [
+      "To colour glass",
+      "To cook food",
+      "To boil water",
+      "To preserve biological specimens from decaying"
+    ],
+    "answer": "To preserve biological specimens from decaying",
+    "explanation": "As described in 'About the Poem', brain specimens are preserved in formalin."
+  },
+  {
+    "question": "Which group of people is most affected by road traffic injuries according to 'About the Poem'?",
+    "options": [
+      "Children and young adults",
+      "Only infants",
+      "Only elderly people",
+      "Only athletes"
+    ],
+    "answer": "Children and young adults",
+    "explanation": "'About the Poem' notes: 'Road traffic injuries are the leading causes of death and disabilities, especially among children and young adults.'"
+  },
+  {
+    "question": "What is the singular of 'injuries'?",
+    "options": [
+      "Injured",
+      "Injury",
+      "Injurie",
+      "Injure"
+    ],
+    "answer": "Injury",
+    "explanation": "The singular form of 'injuries' is 'injury'."
+  },
+  {
+    "question": "What is the plural of 'life'?",
+    "options": [
+      "Live",
+      "Lived",
+      "Lives",
+      "Lifes"
+    ],
+    "answer": "Lives",
+    "explanation": "The plural of 'life' is 'lives'."
+  },
+  {
+    "question": "What is the past tense of 'ride'?",
+    "options": [
+      "Ridden",
+      "Riding",
+      "Rided",
+      "Rode"
+    ],
+    "answer": "Rode",
+    "explanation": "The poem uses the past tense 'rode': 'Vicky rode his bike to his friend'."
+  },
+  {
+    "question": "What is the past tense of 'meet'?",
+    "options": [
+      "Met",
+      "Meeted",
+      "Meeting",
+      "Mets"
+    ],
+    "answer": "Met",
+    "explanation": "The poem uses 'met': 'He met with an accident'."
+  },
+  {
+    "question": "What is the past tense of 'steal'?",
+    "options": [
+      "Stealing",
+      "Stole",
+      "Stolen",
+      "Stealed"
+    ],
+    "answer": "Stole",
+    "explanation": "The poem uses 'stole': 'when he stole a glance at Lorraine'."
+  },
+  {
+    "question": "What is the past tense of 'get'?",
+    "options": [
+      "Getting",
+      "Getted",
+      "Got",
+      "Gotten"
+    ],
+    "answer": "Got",
+    "explanation": "The poem uses 'got': 'I got no stroke, tumour or bugs within'."
+  },
+  {
+    "question": "Which sentence type is 'DRIVE SAFE- let your precious life not be in vain!'?",
+    "options": [
+      "Interrogative",
+      "Passive voice",
+      "Past tense statement",
+      "Imperative / Exclamatory warning"
+    ],
+    "answer": "Imperative / Exclamatory warning",
+    "explanation": "It gives an urgent direct command/advice ending with an exclamation mark."
+  },
+  {
+    "question": "Which sentence type is 'How insulting to be called a specimen!'?",
+    "options": [
+      "Exclamatory",
+      "Interrogative",
+      "Negative statement",
+      "Imperative"
+    ],
+    "answer": "Exclamatory",
+    "explanation": "Starting with 'How insulting...' expresses strong emotion."
+  },
+  {
+    "question": "What does 'a stray moment inane' refer to in Vicky's story?",
+    "options": [
+      "His meeting with Lorraine",
+      "The one foolish moment he decided not to wear his helmet",
+      "His exam day",
+      "His birth"
+    ],
+    "answer": "The one foolish moment he decided not to wear his helmet",
+    "explanation": "That single careless decision on a wet monsoon day cost him his life."
+  },
+  {
+    "question": "How does the poet create sympathy for Vicky?",
+    "options": [
+      "By making jokes about him",
+      "By scolding him harshly",
+      "By describing his intelligence, warmth, love for family, and tragic death",
+      "By ignoring his family"
+    ],
+    "answer": "By describing his intelligence, warmth, love for family, and tragic death",
+    "explanation": "Showing Vicky as smart, lively, loving, and caring makes his sudden loss heartbreaking."
+  },
+  {
+    "question": "Which of the following is NOT mentioned as a road safety risk factor by WHO in the Lead-in?",
+    "options": [
+      "Alcohol",
+      "Seat belt",
+      "Speed",
+      "Listening to classical music at home"
+    ],
+    "answer": "Listening to classical music at home",
+    "explanation": "WHO's five factors are speed, alcohol, seat belt, helmet and visibility."
+  },
+  {
+    "question": "Which two-wheeler safety gear is central to the poem's lesson?",
+    "options": [
+      "Helmet",
+      "Knee pads",
+      "Gloves",
+      "Sunglasses"
+    ],
+    "answer": "Helmet",
+    "explanation": "Vicky refrained from wearing his helmet, leading to fatal head injuries."
+  },
+  {
+    "question": "What happens to a head injury victim who does not wear a helmet?",
+    "options": [
+      "They are completely safe",
+      "They face much higher risk of death or severe disability",
+      "They ride faster",
+      "They never fall"
+    ],
+    "answer": "They face much higher risk of death or severe disability",
+    "explanation": "As noted in 'About the Poem', the accident victim succumbed to head injuries and might have survived with a helmet."
+  },
+  {
+    "question": "Which activity in Section I(d) asks students to work in groups of four?",
+    "options": [
+      "Memorise the periodic table",
+      "Write a chemistry essay",
+      "Prepare placards/posters on ROAD SAFETY",
+      "Paint a portrait of Vicky"
+    ],
+    "answer": "Prepare placards/posters on ROAD SAFETY",
+    "explanation": "Section I(d) instructs groups of four to prepare placards/posters on ROAD SAFETY for the school notice board."
+  },
+  {
+    "question": "Where should the road safety posters be displayed according to Section I(d)?",
+    "options": [
+      "At the airport",
+      "In a bank",
+      "Inside a formalin jar",
+      "Near the school notice board"
+    ],
+    "answer": "Near the school notice board",
+    "explanation": "Section I(d) says: 'Display them near school notice board.'"
+  },
+  {
+    "question": "What is the tone of the last two lines of the poem?",
+    "options": [
+      "Warning and caring",
+      "Cold and indifferent",
+      "Funny and light",
+      "Angry and violent"
+    ],
+    "answer": "Warning and caring",
+    "explanation": "The poet addresses 'Dear friends' with a caring yet urgent warning to drive safe."
+  },
+  {
+    "question": "Which phrase in the poem shows that Vicky's accident happened during the rainy season?",
+    "options": [
+      "Sun, wind or rain",
+      "On a wet monsoon day",
+      "In the next lane",
+      "Two years ago"
+    ],
+    "answer": "On a wet monsoon day",
+    "explanation": "Line 17 specifies the setting as 'On a wet monsoon day'."
+  },
+  {
+    "question": "Why is the poem considered ironic?",
+    "options": [
+      "He loved his grandmother",
+      "He lived in Bengaluru",
+      "A brilliant, careful boy died because of a single careless moment",
+      "He liked computers"
+    ],
+    "answer": "A brilliant, careful boy died because of a single careless moment",
+    "explanation": "It is tragic irony that a smart, sane boy who usually wore a helmet died the one time he skipped it."
+  },
+  {
+    "question": "What is the final call to action given by Vicky's brain to all readers?",
+    "options": [
+      "Stop studying computers",
+      "Buy a faster motorcycle",
+      "Never visit a museum",
+      "DRIVE SAFE- let your precious life not be in vain!"
+    ],
+    "answer": "DRIVE SAFE- let your precious life not be in vain!",
+    "explanation": "The poem concludes directly with this urgent call to drive safely."
+  },
+  {
+    "question": "Which word describes a 'brain attack'?",
+    "options": [
+      "Stroke",
+      "Bug",
+      "Tumour",
+      "Wrinkle"
+    ],
+    "answer": "Stroke",
+    "explanation": "The glossary defines 'stroke' as sometimes called a 'brain attack'."
+  },
+  {
+    "question": "Who is the author's intended target for weaving health information into stories?",
+    "options": [
+      "Pilots",
+      "Children",
+      "Surgeons only",
+      "Politicians"
+    ],
+    "answer": "Children",
+    "explanation": "Dr. Reeta loves to weave health information into her stories to educate and foster inquisitiveness in children."
+  },
+  {
+    "question": "What does 'foster inquisitiveness' mean in 'About the Poet'?",
+    "options": [
+      "Stop asking questions",
+      "Memorise blindly",
+      "Encourage curiosity and eagerness to learn",
+      "Avoid reading"
+    ],
+    "answer": "Encourage curiosity and eagerness to learn",
+    "explanation": "Dr. Reeta writes to educate and encourage curiosity in children."
+  },
+  {
+    "question": "Which of the following is NOT a genre Dr. Reeta S. Mani has published?",
+    "options": [
+      "Short stories",
+      "Essays and travelogues",
+      "Poems",
+      "Textbooks on rocket science"
+    ],
+    "answer": "Textbooks on rocket science",
+    "explanation": "'About the Poet' lists short stories, poems, essays, and travelogues."
+  },
+  {
+    "question": "What kind of jar holds the brain specimens at NIMHANS?",
+    "options": [
+      "See-through jars",
+      "Metal cans",
+      "Clay pots",
+      "Wooden boxes"
+    ],
+    "answer": "See-through jars",
+    "explanation": "'About the Poem' states the specimens are 'displayed in see-through jars'."
+  },
+  {
+    "question": "Which of these words does NOT belong to the '-ain' rhyme family used throughout the poem?",
+    "options": [
+      "Cane",
+      "Specimen",
+      "Sane",
+      "Bane"
+    ],
+    "answer": "Specimen",
+    "explanation": "'Sane', 'cane', and 'bane' rhyme with '-ain'; 'specimen' belongs to stanza 2's '-in' rhyme group."
+  },
+  {
+    "question": "What is the rhyme group of stanza 2?",
+    "options": [
+      "inane, pain, bane, vain",
+      "brain, disdain, gain, again",
+      "specimen, human, within, chagrin",
+      "sane, rain, domain, gain"
+    ],
+    "answer": "specimen, human, within, chagrin",
+    "explanation": "Stanza 2 ends with: specimen, human, within, chagrin."
+  },
+  {
+    "question": "What does 'succumbed to head-injuries' mean in 'About the Poem'?",
+    "options": [
+      "Avoided injury",
+      "Went home safely",
+      "Recovered quickly",
+      "Died because of head injuries"
+    ],
+    "answer": "Died because of head injuries",
+    "explanation": "To 'succumb to' an injury means to die from it."
+  },
+  {
+    "question": "Which word in the glossary means 'the opposite of boon'?",
+    "options": [
+      "Bane",
+      "Gain",
+      "Grace",
+      "Pain"
+    ],
+    "answer": "Bane",
+    "explanation": "The glossary defines 'bane' as 'cause of misery, opposite of boon, curse'."
+  },
+  {
+    "question": "What is the correct verb form of 'awareness'?",
+    "options": [
+      "Awaren",
+      "Be aware (aware)",
+      "Awarify",
+      "Awarening"
+    ],
+    "answer": "Be aware (aware)",
+    "explanation": "'Awareness' is the noun form derived from the adjective 'aware'."
+  },
+  {
+    "question": "Which word means 'separation from a group' in the glossary?",
+    "options": [
+      "Smart",
+      "Sane",
+      "Stray",
+      "Stare"
+    ],
+    "answer": "Stray",
+    "explanation": "The glossary defines 'stray' as 'separated from others'."
+  },
+  {
+    "question": "In the poem, what does 'I' watch with disdain?",
+    "options": [
+      "The monsoon rain",
+      "Vicky studying maths",
+      "Lorraine smiling",
+      "People staring at it again and again"
+    ],
+    "answer": "People staring at it again and again",
+    "explanation": "Stanza 1 describes the brain sitting with disdain while watching people stare at it."
+  },
+  {
+    "question": "Why should a rider always wear a helmet even for a short trip to the next lane?",
+    "options": [
+      "Because accidents can happen in a single careless moment anywhere",
+      "Because helmets are only for highways",
+      "Because it looks stylish",
+      "Because the fine is small"
+    ],
+    "answer": "Because accidents can happen in a single careless moment anywhere",
+    "explanation": "Vicky's tragedy happened on a short trip to the next lane, proving that safety rules matter on every ride."
+  },
+  {
+    "question": "Which phrase from the poem means 'no effort, no reward'?",
+    "options": [
+      "In vain",
+      "No pain, No gain",
+      "Thud-thud",
+      "Sun, wind or rain"
+    ],
+    "answer": "No pain, No gain",
+    "explanation": "Vicky's motto 'No pain, No gain' means hard work is required for success."
+  },
+  {
+    "question": "Which expression in the poem imitates the sound of a beating heart?",
+    "options": [
+      "Chagrin",
+      "Disdain",
+      "Thud-thud",
+      "Inane"
+    ],
+    "answer": "Thud-thud",
+    "explanation": "'Thud-thud' is an onomatopoeic expression imitating Vicky's heartbeat."
+  },
+  {
+    "question": "Which disease is NOT mentioned in 'About the Poem' as a condition preserved at NIMHANS?",
+    "options": [
+      "Infection",
+      "Tumor",
+      "Stroke",
+      "Toothache"
+    ],
+    "answer": "Toothache",
+    "explanation": "'About the Poem' lists infection, tumor, stroke, injury, and neurological disorders."
+  }
+]
