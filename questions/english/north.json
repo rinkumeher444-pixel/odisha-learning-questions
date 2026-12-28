@@ -1,12 +1,2202 @@
-{
-  "questionEnglish": "Which movement was started to protect trees from being cut down by embracing them?",
-  "questionOdia": "ଗଛଗୁଡ଼ିକୁ କୁଣ୍ଢାଇ ଧରି କାଟିବାରୁ ରକ୍ଷା କରିବା ପାଇଁ କେଉଁ ଆନ୍ଦୋଳନ ଆରମ୍ଭ ହୋଇଥିଲା?",
-  "options": [
-    "Chipko Movement",
-    "Silent Valley Movement",
-    "Narmada Bachao Andolan",
-    "Bhoodan Movement"
-  ],
-  "answer": "Chipko Movement",
-  "explanation": "The Chipko Movement involved villagers embracing trees to prevent their cutting and protect forest resources."
-}
+[
+  {
+    "question": "What is the collective name for the eastern-most parts of India representing both a geographic and administrative division?",
+    "options": [
+      "North-East India",
+      "Deccan Plateau",
+      "Western Ghats",
+      "Central India"
+    ],
+    "answer": "North-East India",
+    "explanation": "Paragraph 1 defines North-East India as the collective name for the eastern-most parts of India."
+  },
+  {
+    "question": "How many states comprise North-East India according to the chapter?",
+    "options": [
+      "Six states",
+      "Eight states",
+      "Seven states",
+      "Nine states"
+    ],
+    "answer": "Eight states",
+    "explanation": "Paragraph 1 states that North-East India comprises eight states."
+  },
+  {
+    "question": "Which states are commonly described as the 'Land of Seven Sisters'?",
+    "options": [
+      "Tripura, Mizoram, Nagaland, Jharkhand, Chhattisgarh, Assam and Manipur",
+      "Arunachal Pradesh, Sikkim, Meghalaya, Goa, Gujarat, Assam and Nagaland",
+      "Arunachal Pradesh, Assam, Manipur, Meghalaya, Mizoram, Nagaland and Tripura",
+      "Assam, Bihar, Odisha, West Bengal, Sikkim, Manipur and Tripura"
+    ],
+    "answer": "Arunachal Pradesh, Assam, Manipur, Meghalaya, Mizoram, Nagaland and Tripura",
+    "explanation": "The seven contiguous states—Arunachal Pradesh, Assam, Manipur, Meghalaya, Mizoram, Nagaland, and Tripura—are called the 'Land of Seven Sisters'."
+  },
+  {
+    "question": "Why are the seven contiguous states called the 'Land of Seven Sisters'?",
+    "options": [
+      "Because they share the same official language",
+      "Because they have no mountains",
+      "Because they were formed in the same year",
+      "Because of their interdependence on each other"
+    ],
+    "answer": "Because of their interdependence on each other",
+    "explanation": "Paragraph 1 explains that they are called the 'Land of Seven Sisters' because of their interdependence on each other."
+  },
+  {
+    "question": "Why is Sikkim not included in the 'Land of Seven Sisters'?",
+    "options": [
+      "It is geographically not a contiguous part, separated by the Siligudi corridor",
+      "It has no festivals",
+      "It does not border India",
+      "It is smaller than a district"
+    ],
+    "answer": "It is geographically not a contiguous part, separated by the Siligudi corridor",
+    "explanation": "Sikkim is separated from the north-east by the Siligudi corridor, so it is not included among the Seven Sisters."
+  },
+  {
+    "question": "What affectionate role has Sikkim taken up toward the Seven Sisters?",
+    "options": [
+      "A neighbour from abroad",
+      "A little brother",
+      "A guardian",
+      "An elder sister"
+    ],
+    "answer": "A little brother",
+    "explanation": "Paragraph 1 notes that Sikkim has happily taken up the role of being a little brother to the amazing seven sisters."
+  },
+  {
+    "question": "What are many of the festivals of North-East India based on?",
+    "options": [
+      "Industrial mining",
+      "Space exploration",
+      "Agriculture",
+      "Desert trade"
+    ],
+    "answer": "Agriculture",
+    "explanation": "Paragraph 2 states that many festivals of North-East India are based on agriculture."
+  },
+  {
+    "question": "Without what are no festival celebrations complete in North-East India?",
+    "options": [
+      "Book fairs",
+      "Sports tournaments",
+      "Fireworks",
+      "Traditional music and dance"
+    ],
+    "answer": "Traditional music and dance",
+    "explanation": "Paragraph 2 states that no celebration is complete without traditional music and dance."
+  },
+  {
+    "question": "Which mighty river blesses Assam along with lush greenery?",
+    "options": [
+      "The Brahmaputra",
+      "The Godavari",
+      "The Yamuna",
+      "The Ganga"
+    ],
+    "answer": "The Brahmaputra",
+    "explanation": "Paragraph 3 mentions 'lush greenery and the mighty River Brahmaputra' in Assam."
+  },
+  {
+    "question": "How many prominent Bihu festivals are celebrated in Assam?",
+    "options": [
+      "Five",
+      "Three",
+      "Four",
+      "Two"
+    ],
+    "answer": "Three",
+    "explanation": "Bihus are a series of three prominent festivals: Rongali Bihu, Kongali Bihu, and Bhogali Bihu."
+  },
+  {
+    "question": "By what other name is Rongali Bihu known?",
+    "options": [
+      "Kaati Bihu",
+      "Magh Bihu",
+      "Bohag Bihu",
+      "Losar"
+    ],
+    "answer": "Bohag Bihu",
+    "explanation": "Rongali Bihu is also known as Bohag Bihu."
+  },
+  {
+    "question": "When is Rongali Bihu celebrated?",
+    "options": [
+      "Mid-July",
+      "Mid-January",
+      "Mid-October",
+      "Mid-April"
+    ],
+    "answer": "Mid-April",
+    "explanation": "Rongali Bihu is celebrated in mid-April with the onset of spring and the beginning of the sowing season."
+  },
+  {
+    "question": "What does Rongali Bihu mark in Assam?",
+    "options": [
+      "Onset of spring, sowing season, and the New Year",
+      "End of the monsoon",
+      "Full moon of May",
+      "Winter solstice"
+    ],
+    "answer": "Onset of spring, sowing season, and the New Year",
+    "explanation": "Paragraph 3 states it marks spring, the beginning of the sowing season, and the start of a New Year."
+  },
+  {
+    "question": "By what other name is Kongali Bihu known?",
+    "options": [
+      "Bohag Bihu",
+      "Kaati Bihu",
+      "Moastu",
+      "Magh Bihu"
+    ],
+    "answer": "Kaati Bihu",
+    "explanation": "Kongali Bihu is also called Kaati Bihu."
+  },
+  {
+    "question": "When is Kongali (Kaati) Bihu celebrated?",
+    "options": [
+      "Mid-January",
+      "Mid-April",
+      "Mid-October",
+      "December"
+    ],
+    "answer": "Mid-October",
+    "explanation": "Kongali or Kaati Bihu is celebrated in mid-October when fields are lush but barns are empty."
+  },
+  {
+    "question": "What do people do during Kongali Bihu?",
+    "options": [
+      "Hold archery contests",
+      "Sacrifice animals at a temple",
+      "Climb hilltops",
+      "Light lamps and pray for a thriving harvest and souls in heaven"
+    ],
+    "answer": "Light lamps and pray for a thriving harvest and souls in heaven",
+    "explanation": "People light lamps and pray to God for a thriving harvest season and to guide souls to heaven."
+  },
+  {
+    "question": "By what other name is Bhogali Bihu known?",
+    "options": [
+      "Magh Bihu",
+      "Tihaar",
+      "Kaati Bihu",
+      "Bohag Bihu"
+    ],
+    "answer": "Magh Bihu",
+    "explanation": "Bhogali Bihu is also called Magh Bihu."
+  },
+  {
+    "question": "When is Bhogali (Magh) Bihu observed?",
+    "options": [
+      "Mid-April",
+      "Mid-January",
+      "September",
+      "Mid-October"
+    ],
+    "answer": "Mid-January",
+    "explanation": "Bhogali or Magh Bihu is observed in mid-January."
+  },
+  {
+    "question": "What does Bhogali Bihu symbolise?",
+    "options": [
+      "A royal wedding",
+      "The onset of winter",
+      "The end of the harvest season and thanksgiving",
+      "The start of sowing"
+    ],
+    "answer": "The end of the harvest season and thanksgiving",
+    "explanation": "It symbolises the end of the harvest season and is a thanksgiving when barns are full."
+  },
+  {
+    "question": "Which traditional wind instrument made of buffalo horn is played during Bihu?",
+    "options": [
+      "Sitar",
+      "Cymbals",
+      "Gongs",
+      "Pepa"
+    ],
+    "answer": "Pepa",
+    "explanation": "Paragraph 4 describes the pepa as 'a wind instrument made of buffalo horn'."
+  },
+  {
+    "question": "Which Assamese instrument is similar to a drum?",
+    "options": [
+      "Dhol",
+      "Pepa",
+      "Cymbal",
+      "Bamboo clapper"
+    ],
+    "answer": "Dhol",
+    "explanation": "Paragraph 4 mentions 'dhol which is similar to a drum'."
+  },
+  {
+    "question": "Which instruments are listed in the Bihu dance description?",
+    "options": [
+      "Gongs, bells, conch and veena",
+      "Cymbals, bamboo clapper, dhol and pepa",
+      "Tabla, harmonium, flute and sitar",
+      "Trumpet, harp, piano and marimba"
+    ],
+    "answer": "Cymbals, bamboo clapper, dhol and pepa",
+    "explanation": "Paragraph 4 lists cymbals, bamboo clapper, dhol, and pepa."
+  },
+  {
+    "question": "What is the New Year festival of Arunachal Pradesh mentioned in the text?",
+    "options": [
+      "Moastu",
+      "Cheiraoba",
+      "Losar",
+      "Wangala"
+    ],
+    "answer": "Losar",
+    "explanation": "Paragraph 6 identifies Losar as the New Year festival in certain areas of Arunachal Pradesh."
+  },
+  {
+    "question": "What do people do during Losar in Arunachal Pradesh?",
+    "options": [
+      "Wear masks and shoot arrows",
+      "Perform animal sacrifice",
+      "Beat 100 drums in the forest",
+      "Clean their homes and discard the old to welcome the New Year"
+    ],
+    "answer": "Clean their homes and discard the old to welcome the New Year",
+    "explanation": "People clean their homes and discard the old to bring in the New Year."
+  },
+  {
+    "question": "Mopin is the harvest festival of which tribe in Arunachal Pradesh?",
+    "options": [
+      "Galo tribe",
+      "Garo tribe",
+      "Naga tribe",
+      "Bhutia tribe"
+    ],
+    "answer": "Galo tribe",
+    "explanation": "Paragraph 6 states that Mopin is the harvest festival of the Galo tribe."
+  },
+  {
+    "question": "What do people pray for during the Mopin festival?",
+    "options": [
+      "For heavy snow",
+      "To drive away evil spirits and acquire prosperity and wealth",
+      "For ending college exams",
+      "For victory in cricket"
+    ],
+    "answer": "To drive away evil spirits and acquire prosperity and wealth",
+    "explanation": "People worship goddess Mopin to drive away evil spirits and for prosperity and wealth."
+  },
+  {
+    "question": "Which indigenous folk dance is performed by young women during Mopin?",
+    "options": [
+      "Chaam",
+      "Cheraw",
+      "Popir",
+      "Bihu"
+    ],
+    "answer": "Popir",
+    "explanation": "Paragraph 6 mentions 'An indigenous folk dance called Popir is performed by the young women.'"
+  },
+  {
+    "question": "In which month is the Ziro Festival of Music held at Ziro every year?",
+    "options": [
+      "April",
+      "January",
+      "November",
+      "September"
+    ],
+    "answer": "September",
+    "explanation": "The Ziro Festival of Music is held at Ziro in September every year."
+  },
+  {
+    "question": "How many indie bands from across the world are featured in the Ziro Festival of Music?",
+    "options": [
+      "30",
+      "50",
+      "10",
+      "100"
+    ],
+    "answer": "30",
+    "explanation": "Paragraph 6 notes that it features a combination of 30 indie bands from across the world and top folk acts."
+  },
+  {
+    "question": "Is the Ziro Festival of Music an indoor or outdoor festival?",
+    "options": [
+      "Underwater",
+      "Outdoor",
+      "Both equally",
+      "Indoor"
+    ],
+    "answer": "Outdoor",
+    "explanation": "Paragraph 6 describes it as 'An iconic outdoor musical festival of Arunachal Pradesh'."
+  },
+  {
+    "question": "Which Manipur festival binds and revives relationships between married girls and their parents?",
+    "options": [
+      "Losar",
+      "Cheiraoba",
+      "Ningol Chakouba",
+      "Chapchar Kut"
+    ],
+    "answer": "Ningol Chakouba",
+    "explanation": "Paragraph 7 states that Ningol Chakouba binds and revives relationships between married girls and their parents."
+  },
+  {
+    "question": "During Ningol Chakouba, what are married women and their children given?",
+    "options": [
+      "Only books",
+      "Farming tools",
+      "Clay lamps",
+      "A sumptuous feast and gifts"
+    ],
+    "answer": "A sumptuous feast and gifts",
+    "explanation": "The women and their children are given a sumptuous feast and gifts."
+  },
+  {
+    "question": "What is the New Year festival of Manipur celebrated in April?",
+    "options": [
+      "Cheiraoba",
+      "Tihaar",
+      "Ningol Chakouba",
+      "Losoong"
+    ],
+    "answer": "Cheiraoba",
+    "explanation": "Cheiraoba is the Manipur New Year festival celebrated in April."
+  },
+  {
+    "question": "What ritual do villagers perform during Cheiraoba?",
+    "options": [
+      "Burn old boats",
+      "Climb the nearest hilltops",
+      "Swim across the Brahmaputra",
+      "Fast for ten days"
+    ],
+    "answer": "Climb the nearest hilltops",
+    "explanation": "Villagers climb the nearest hilltops believing it helps them rise to a higher plane in life."
+  },
+  {
+    "question": "Chapchar Kut is popularly known in Mizoram as which festival?",
+    "options": [
+      "The Monsoon Festival",
+      "The Autumn Festival",
+      "The Spring Festival",
+      "The Winter Festival"
+    ],
+    "answer": "The Spring Festival",
+    "explanation": "Paragraph 8 identifies Chapchar Kut as the Spring Festival of Mizoram."
+  },
+  {
+    "question": "Which instruments add to the festive air during Chapchar Kut?",
+    "options": [
+      "Pepa and dhol",
+      "Violin and piano",
+      "Flute and tabla",
+      "Drums, gongs and cymbals"
+    ],
+    "answer": "Drums, gongs and cymbals",
+    "explanation": "Paragraph 8 mentions: 'Drums, gongs and cymbals add to the festive air!'"
+  },
+  {
+    "question": "By what other name is Wangala known?",
+    "options": [
+      "The Hundred-drum Festival",
+      "The Festival of Lights",
+      "The Hornbill Festival",
+      "The Spring Festival"
+    ],
+    "answer": "The Hundred-drum Festival",
+    "explanation": "Paragraph 9 calls Wangala the Hundred-drum Festival because 100 drums are beaten together."
+  },
+  {
+    "question": "Which tribe celebrates Wangala in the villages of Meghalaya?",
+    "options": [
+      "The Galos",
+      "The Garos",
+      "The Nagas",
+      "The Bhutias"
+    ],
+    "answer": "The Garos",
+    "explanation": "Wangala is celebrated by the Garos in the villages of Meghalaya."
+  },
+  {
+    "question": "In which month is the Wangala harvest festival celebrated?",
+    "options": [
+      "April",
+      "July",
+      "November",
+      "February"
+    ],
+    "answer": "November",
+    "explanation": "Paragraph 9 states that Wangala is celebrated in November."
+  },
+  {
+    "question": "How is the dance arranged during Wangala?",
+    "options": [
+      "A single circle around a fire",
+      "Solo performances on stage",
+      "Boat races",
+      "Two parallel lines of men and women moving forward rhythmically"
+    ],
+    "answer": "Two parallel lines of men and women moving forward rhythmically",
+    "explanation": "Men and women form two parallel lines in festive costumes and move forward rhythmically while men beat drums."
+  },
+  {
+    "question": "How long is Karachi Puja of Tripura?",
+    "options": [
+      "A week-long festival",
+      "A one-day festival",
+      "A three-day festival",
+      "A month-long festival"
+    ],
+    "answer": "A week-long festival",
+    "explanation": "Paragraph 10 describes Karachi Puja of Tripura as a week-long festival."
+  },
+  {
+    "question": "How many gods/deities are worshipped during Karachi Puja?",
+    "options": [
+      "Twenty-four",
+      "Fourteen",
+      "Eight",
+      "Seven"
+    ],
+    "answer": "Fourteen",
+    "explanation": "It involves worshipping fourteen gods as instructed by Lord Shiva."
+  },
+  {
+    "question": "In which month and place does Karachi Puja take place?",
+    "options": [
+      "October in Kohima",
+      "January in Shillong",
+      "July in old Agartala (Puran Haveli)",
+      "May in Gangtok"
+    ],
+    "answer": "July in old Agartala (Puran Haveli)",
+    "explanation": "Paragraph 10 states it takes place in July in old Agartala or Puran Haveli."
+  },
+  {
+    "question": "What do many dances during festivals in Tripura represent?",
+    "options": [
+      "Space missions",
+      "Cricket matches",
+      "Sea voyages",
+      "Hunting, food-gathering and various other activities"
+    ],
+    "answer": "Hunting, food-gathering and various other activities",
+    "explanation": "Paragraph 11 notes that dances in Tripura often represent hunting, food-gathering, and other activities."
+  },
+  {
+    "question": "What forms the soul of Naga festivals?",
+    "options": [
+      "Songs and dances",
+      "Book exhibitions",
+      "Cinema screenings",
+      "Horse races"
+    ],
+    "answer": "Songs and dances",
+    "explanation": "Paragraph 12 states: 'Songs and Dances form the soul of these festivals.'"
+  },
+  {
+    "question": "How do festivals help preserve Naga heritage?",
+    "options": [
+      "By printing stone tablets",
+      "By preserving and passing down their oral history",
+      "By building museums only",
+      "By banning music"
+    ],
+    "answer": "By preserving and passing down their oral history",
+    "explanation": "Celebrating festivals is an effective means of preserving and passing down oral history."
+  },
+  {
+    "question": "When is Moastu celebrated in Nagaland?",
+    "options": [
+      "At midnight",
+      "Before winter",
+      "After the sowing season",
+      "During midsummer"
+    ],
+    "answer": "After the sowing season",
+    "explanation": "Paragraph 13 states Moastu is celebrated mainly in the villages after the sowing season."
+  },
+  {
+    "question": "With what are the headgears decorated during Moastu?",
+    "options": [
+      "Silver coins and glass beads",
+      "Plastic ribbons",
+      "Paper flowers",
+      "Feathers and wild boar tusks"
+    ],
+    "answer": "Feathers and wild boar tusks",
+    "explanation": "People wear colourful clothes and headgear decorated with feathers and wild boar tusks."
+  },
+  {
+    "question": "How many tribes' cultural heritage does Nagaland's Hornbill Festival showcase?",
+    "options": [
+      "16 tribes",
+      "7 tribes",
+      "30 tribes",
+      "8 tribes"
+    ],
+    "answer": "16 tribes",
+    "explanation": "Paragraph 14 states that the Hornbill Festival showcases the cultural heritage of 16 tribes."
+  },
+  {
+    "question": "How long is the Hornbill Festival and in which month is it held?",
+    "options": [
+      "1 day in November",
+      "10 days in December",
+      "3 days in April",
+      "7 days in July"
+    ],
+    "answer": "10 days in December",
+    "explanation": "It is a 10-day-long cultural dance and sporting event held in December every year."
+  },
+  {
+    "question": "According to which calendar are Sikkim festivals celebrated?",
+    "options": [
+      "Gregorian calendar only",
+      "Roman calendar",
+      "Buddhist calendar",
+      "Hijri calendar"
+    ],
+    "answer": "Buddhist calendar",
+    "explanation": "Paragraph 15 notes that Sikkim festivals are celebrated as per the Buddhist calendar."
+  },
+  {
+    "question": "Which three events of Lord Buddha does Saga Dawa commemorate?",
+    "options": [
+      "First sermon, fasting and exile",
+      "Marriage, travel and coronation",
+      "Childhood, youth and old age",
+      "Birth, enlightenment and death"
+    ],
+    "answer": "Birth, enlightenment and death",
+    "explanation": "Saga Dawa commemorates the birth, enlightenment, and death of Lord Buddha."
+  },
+  {
+    "question": "When is Saga Dawa celebrated?",
+    "options": [
+      "Full moon day in Tibetan lunar month between May and June",
+      "New moon day in January",
+      "Last day of March",
+      "First day of August"
+    ],
+    "answer": "Full moon day in Tibetan lunar month between May and June",
+    "explanation": "Paragraph 15 states it is celebrated on the full moon day between May and June."
+  },
+  {
+    "question": "Which dance is performed by locals wearing brightly coloured masks during Losoong?",
+    "options": [
+      "Kathak",
+      "Chaam dance",
+      "Bihu dance",
+      "Popir dance"
+    ],
+    "answer": "Chaam dance",
+    "explanation": "During Losoong, locals wearing brightly coloured masks perform the Chaam dance."
+  },
+  {
+    "question": "Which contest is held along with feasting during Losoong?",
+    "options": [
+      "Swimming contest",
+      "Marathon",
+      "Archery contest",
+      "Chess contest"
+    ],
+    "answer": "Archery contest",
+    "explanation": "Paragraph 15 mentions an archery contest during Losoong."
+  },
+  {
+    "question": "In Sikkim, when is the Tibetan New Year (Losar) usually held?",
+    "options": [
+      "December",
+      "October",
+      "June",
+      "February"
+    ],
+    "answer": "February",
+    "explanation": "Paragraph 15 states that Losar is usually held in February."
+  },
+  {
+    "question": "Which Sikkimese festival of light is somewhat like Diwali?",
+    "options": [
+      "Tihaar",
+      "Losoong",
+      "Moastu",
+      "Saga Dawa"
+    ],
+    "answer": "Tihaar",
+    "explanation": "Paragraph 15 states: 'Tihaar is the festival of light. It is somewhat like Diwali.'"
+  },
+  {
+    "question": "Besides religious significance, what do festivals in North-East India help encourage (Paragraph 16)?",
+    "options": [
+      "Cutting down forests",
+      "Cultural and artistic activities and natural talent",
+      "Avoiding music",
+      "Isolation from neighbours"
+    ],
+    "answer": "Cultural and artistic activities and natural talent",
+    "explanation": "Paragraph 16 says they encourage cultural and artistic activities and bring out natural talent."
+  },
+  {
+    "question": "What does 'contiguous' mean in the glossary?",
+    "options": [
+      "Far away across oceans",
+      "Underground",
+      "Touching, sharing boundaries with others",
+      "Ancient and forgotten"
+    ],
+    "answer": "Touching, sharing boundaries with others",
+    "explanation": "The glossary defines 'contiguous' as touching or sharing boundaries with others."
+  },
+  {
+    "question": "What does 'interdependence' mean?",
+    "options": [
+      "Independence only",
+      "Rivalry",
+      "Complete isolation",
+      "Depending on each other"
+    ],
+    "answer": "Depending on each other",
+    "explanation": "The glossary defines 'interdependence' as depending on each other."
+  },
+  {
+    "question": "What is a 'corridor' in the glossary?",
+    "options": [
+      "A long narrow strip of land following an important road",
+      "A deep ocean trench",
+      "A palace hall",
+      "A large desert"
+    ],
+    "answer": "A long narrow strip of land following an important road",
+    "explanation": "The glossary defines 'corridor' as a long narrow strip of land."
+  },
+  {
+    "question": "What does 'lush' mean in the glossary?",
+    "options": [
+      "Dark and noisy",
+      "Growing very thickly and well",
+      "Rocky and steep",
+      "Dry and barren"
+    ],
+    "answer": "Growing very thickly and well",
+    "explanation": "The glossary defines 'lush' as growing very thickly and well."
+  },
+  {
+    "question": "What does 'brisk' mean?",
+    "options": [
+      "Heavy and dull",
+      "Slow and tired",
+      "Quick and energetic",
+      "Quiet and shy"
+    ],
+    "answer": "Quick and energetic",
+    "explanation": "The glossary defines 'brisk' as quick and energetic."
+  },
+  {
+    "question": "What does 'picturesque' mean?",
+    "options": [
+      "Flat and boring",
+      "Polluted and crowded",
+      "Dangerous",
+      "Very attractive or charming to look at"
+    ],
+    "answer": "Very attractive or charming to look at",
+    "explanation": "The glossary defines 'picturesque' as very attractive or charming to look at."
+  },
+  {
+    "question": "What does 'discard' mean?",
+    "options": [
+      "To throw away something no longer wanted or needed",
+      "To decorate brightly",
+      "To borrow",
+      "To preserve carefully"
+    ],
+    "answer": "To throw away something no longer wanted or needed",
+    "explanation": "The glossary defines 'discard' as throwing away unwanted things."
+  },
+  {
+    "question": "What is a 'congregation'?",
+    "options": [
+      "A mountain pass",
+      "A group of people meeting together to worship",
+      "A solo singer",
+      "A musical scale"
+    ],
+    "answer": "A group of people meeting together to worship",
+    "explanation": "The glossary defines 'congregation' as a group of people meeting together to worship."
+  },
+  {
+    "question": "What does 'revive' mean?",
+    "options": [
+      "To destroy completely",
+      "To forget",
+      "To make something past exist again; renew",
+      "To postpone"
+    ],
+    "answer": "To make something past exist again; renew",
+    "explanation": "The glossary defines 'revive' as renewing or making something past exist again."
+  },
+  {
+    "question": "What does 'sumptuous' mean?",
+    "options": [
+      "Simple and plain",
+      "Bitter and stale",
+      "Small and scarce",
+      "Very rich and with a lot of variety"
+    ],
+    "answer": "Very rich and with a lot of variety",
+    "explanation": "The glossary defines 'sumptuous' as very rich and with a lot of variety."
+  },
+  {
+    "question": "What is 'oral history'?",
+    "options": [
+      "Historical information passed on by speech rather than writing",
+      "Modern digital records",
+      "Geography maps",
+      "History written in stone"
+    ],
+    "answer": "Historical information passed on by speech rather than writing",
+    "explanation": "The glossary defines 'oral history' as unwritten historical information passed on by people."
+  },
+  {
+    "question": "What does 'commemorate' mean?",
+    "options": [
+      "To celebrate a birthday party",
+      "To remind people of an important person or past event",
+      "To build a bridge",
+      "To cancel a ceremony"
+    ],
+    "answer": "To remind people of an important person or past event",
+    "explanation": "The glossary defines 'commemorate' as reminding people of an important person or past event."
+  },
+  {
+    "question": "What does 'calamity' mean?",
+    "options": [
+      "A good harvest",
+      "A joyful festival",
+      "A sudden bad event causing great damage or unhappiness",
+      "A musical tune"
+    ],
+    "answer": "A sudden bad event causing great damage or unhappiness",
+    "explanation": "The glossary defines 'calamity' as a sudden bad event causing damage or unhappiness."
+  },
+  {
+    "question": "Which sentence using 'hardly' is grammatically correct?",
+    "options": [
+      "I don't hardly know her.",
+      "I can't hardly believe it.",
+      "There isn't hardly any tea.",
+      "I can hardly believe it."
+    ],
+    "answer": "I can hardly believe it.",
+    "explanation": "Section G(b) explains that 'hardly' is already negative and should not be paired with 'not' or 'can't'."
+  },
+  {
+    "question": "Fix the homophone error in: 'Assam is a state in the north-eastern reason of India.'",
+    "options": [
+      "region",
+      "raison",
+      "season",
+      "reasoned"
+    ],
+    "answer": "region",
+    "explanation": "In Section G(c)(i), 'reason' is an incorrect homophone for 'region'."
+  },
+  {
+    "question": "Fix the homophone error in: 'People prey gods for prosperity.'",
+    "options": [
+      "play",
+      "pray to",
+      "praise",
+      "pay"
+    ],
+    "answer": "pray to",
+    "explanation": "In Section G(c)(iii), 'prey' should be replaced with 'pray'."
+  },
+  {
+    "question": "Fix the homophone error in: 'The women and children are given a sumptuous fist.'",
+    "options": [
+      "fast",
+      "first",
+      "feast",
+      "fistful"
+    ],
+    "answer": "feast",
+    "explanation": "In Section G(c)(iv), 'fist' is a homophone error for 'feast'."
+  },
+  {
+    "question": "Complete with the right preposition: 'India consists _____ 28 States and 9 Union Territories.'",
+    "options": [
+      "to",
+      "in",
+      "with",
+      "of"
+    ],
+    "answer": "of",
+    "explanation": "The fixed phrase in Section H(2)(i) is 'consists of'."
+  },
+  {
+    "question": "Complete with the right preposition: 'She is blessed _____ good health.'",
+    "options": [
+      "with",
+      "against",
+      "to",
+      "of"
+    ],
+    "answer": "with",
+    "explanation": "The fixed phrase in Section H(2)(iv) is 'blessed with'."
+  },
+  {
+    "question": "Complete with the right preposition: 'Safety rules prescribe precautions _____ fire.'",
+    "options": [
+      "of",
+      "against",
+      "to",
+      "with"
+    ],
+    "answer": "against",
+    "explanation": "The fixed phrase in Section H(2)(vii) is 'precautions against'."
+  },
+  {
+    "question": "What is the difference between 'made of' and 'made from' in Section H(6)?",
+    "options": [
+      "'Made from' is only for clothes",
+      "They mean the exact opposite in grammar",
+      "'Made of' keeps original material recognizable; 'made from' changes material significantly",
+      "'Made of' is only for liquids"
+    ],
+    "answer": "'Made of' keeps original material recognizable; 'made from' changes material significantly",
+    "explanation": "Section H(6) explains that 'made of' preserves inherent material (e.g., shoes made of leather), while 'made from' involves chemical/physical transformation (e.g., paper made from pulp)."
+  },
+  {
+    "question": "Which phrasal verb means 'to begin' (as in 'Winter sets in')?",
+    "options": [
+      "bring out",
+      "hand down",
+      "get back",
+      "set in"
+    ],
+    "answer": "set in",
+    "explanation": "Section H(3) defines 'sets in' as 'begins'."
+  },
+  {
+    "question": "In passive voice without a 'by-phrase', 'Farmers grow grapes in Hyderabad' becomes:",
+    "options": [
+      "Grapes are grown in Hyderabad.",
+      "Grapes have grown.",
+      "Grapes were grown by farmers.",
+      "Hyderabad grows grapes."
+    ],
+    "answer": "Grapes are grown in Hyderabad.",
+    "explanation": "Section H(4) demonstrates dropping the obvious agent ('by farmers') in passive sentences."
+  },
+  {
+    "question": "Identify the non-finite verb in: 'The pepa is a wind instrument made of a buffalo horn.'",
+    "options": [
+      "horn",
+      "made",
+      "instrument",
+      "is"
+    ],
+    "answer": "made",
+    "explanation": "Section H(5) highlights past-participle (-en) non-finite clauses like 'made of a buffalo horn'."
+  },
+  {
+    "question": "Which festival in the Lead-in is NOT a North-East-specific festival mentioned in the text?",
+    "options": [
+      "Wangala",
+      "Moastu",
+      "Diwali",
+      "Rongali Bihu"
+    ],
+    "answer": "Diwali",
+    "explanation": "The Lead-in lists Diwali among pan-Indian festivals before introducing North-East festivals."
+  },
+  {
+    "question": "Which musical instrument in Assam is made from buffalo horn?",
+    "options": [
+      "Dhol",
+      "Tabla",
+      "Gong",
+      "Pepa"
+    ],
+    "answer": "Pepa",
+    "explanation": "Paragraph 4 specifies that the pepa is a wind instrument made of buffalo horn."
+  },
+  {
+    "question": "What happens to barns during Kongali Bihu in mid-October?",
+    "options": [
+      "They are empty while fields are lush",
+      "They are rebuilt",
+      "They are closed for winter",
+      "They are overflowing with grain"
+    ],
+    "answer": "They are empty while fields are lush",
+    "explanation": "Paragraph 3 notes that during Kongali Bihu, fields are lush but barns are empty."
+  },
+  {
+    "question": "What happens to barns during Bhogali Bihu in mid-January?",
+    "options": [
+      "They are empty",
+      "They are full after harvest",
+      "They are flooded",
+      "They are auctioned"
+    ],
+    "answer": "They are full after harvest",
+    "explanation": "Bhogali Bihu celebrates thanksgiving when crops are harvested and barns are full."
+  },
+  {
+    "question": "Which goddess is worshipped during the Mopin festival?",
+    "options": [
+      "Goddess Lakshmi",
+      "Goddess Durga",
+      "Goddess Mopin",
+      "Goddess Saraswati"
+    ],
+    "answer": "Goddess Mopin",
+    "explanation": "Paragraph 6 states that people worship goddess Mopin during Mopin."
+  },
+  {
+    "question": "At which temple site does Karachi Puja take place in Tripura?",
+    "options": [
+      "Kamakhya Temple",
+      "Lingaraj Temple",
+      "Rumtek Monastery",
+      "Puran Haveli in old Agartala"
+    ],
+    "answer": "Puran Haveli in old Agartala",
+    "explanation": "Paragraph 10 states Karachi Puja takes place in old Agartala or Puran Haveli."
+  },
+  {
+    "question": "What do people offer at monasteries during Saga Dawa?",
+    "options": [
+      "Prayers, water, incense sticks and butter lamps",
+      "Coins and clothes",
+      "Books and pens",
+      "Flowers and coconuts only"
+    ],
+    "answer": "Prayers, water, incense sticks and butter lamps",
+    "explanation": "Paragraph 15 lists prayers, water, incense sticks, and butter lamps."
+  },
+  {
+    "question": "Which festival of Sikkim is compared to Diwali in the chapter?",
+    "options": [
+      "Bihu",
+      "Tihaar",
+      "Losoong",
+      "Saga Dawa"
+    ],
+    "answer": "Tihaar",
+    "explanation": "Paragraph 15 notes that Tihaar is the festival of light, somewhat like Diwali."
+  },
+  {
+    "question": "Which of these is a round-based quiz format described in Section K?",
+    "options": [
+      "Map drawing, singing, and acting",
+      "Dictation, translation, and drama",
+      "One-sentence answer, True/False, and One-word option",
+      "Essay writing, debate, and painting"
+    ],
+    "answer": "One-sentence answer, True/False, and One-word option",
+    "explanation": "Section K outlines three quiz rounds: one-sentence answer, True/False, and one-word option."
+  },
+  {
+    "question": "In Section K's sample Round 3 question, which festival is NOT a New Year festival?",
+    "options": [
+      "Cheiraoba",
+      "Rongali Bihu",
+      "Losar",
+      "Wangala"
+    ],
+    "answer": "Wangala",
+    "explanation": "Wangala is a harvest festival, whereas Cheiraoba, Losar, and Rongali Bihu mark New Year occasions."
+  },
+  {
+    "question": "In Section K's sample Round 2 question, is it true that the Brahmaputra flows through Tripura?",
+    "options": [
+      "False",
+      "Not stated",
+      "True",
+      "Partially true"
+    ],
+    "answer": "False",
+    "explanation": "Section K uses that statement as a False example in Round 2."
+  },
+  {
+    "question": "What does the phrase 'bring out' mean in Section H(3)?",
+    "options": [
+      "To cancel",
+      "To reveal or develop natural talent",
+      "To hide away",
+      "To export"
+    ],
+    "answer": "To reveal or develop natural talent",
+    "explanation": "Celebrations help 'bring out the natural talent of people'."
+  },
+  {
+    "question": "What does the phrase 'drive away' mean in Section H(3)?",
+    "options": [
+      "To park a car",
+      "To invite guests",
+      "To expel or remove (such as evil spirits)",
+      "To travel fast"
+    ],
+    "answer": "To expel or remove (such as evil spirits)",
+    "explanation": "People pray to drive away evil spirits during Mopin."
+  },
+  {
+    "question": "What does 'hand down' mean in the context of Bihu songs?",
+    "options": [
+      "Sell in a market",
+      "Record on video",
+      "Throw away",
+      "Pass from one generation to the next"
+    ],
+    "answer": "Pass from one generation to the next",
+    "explanation": "Paragraph 4 notes that Bihu songs have been handed down through many generations."
+  },
+  {
+    "question": "Which material in Section H(6) is typically 'made of' rather than 'made from'?",
+    "options": [
+      "Leather shoes",
+      "Cheese from milk",
+      "Paper from pulp",
+      "Bread from flour"
+    ],
+    "answer": "Leather shoes",
+    "explanation": "Section H(6) uses 'Shoes are made of leather' as its example of 'made of'."
+  },
+  {
+    "question": "Which material in Section H(6) is typically 'made from' another substance?",
+    "options": [
+      "Iron gate",
+      "Paper from pulp",
+      "Bronze statue",
+      "Wooden chair"
+    ],
+    "answer": "Paper from pulp",
+    "explanation": "Section H(6) uses 'Paper is made from pulp' to show material transformation."
+  },
+  {
+    "question": "Which two aspects of North-East India does the term represent in Paragraph 1?",
+    "options": [
+      "Maritime and trade zone",
+      "Economic and military alliance",
+      "Geographic and administrative division",
+      "Linguistic and religious union"
+    ],
+    "answer": "Geographic and administrative division",
+    "explanation": "Paragraph 1 states it represents both a geographic and administrative division."
+  },
+  {
+    "question": "Which corridor separates Sikkim from the rest of North-East India?",
+    "options": [
+      "Indus corridor",
+      "Khyber corridor",
+      "Wagah corridor",
+      "Siligudi corridor"
+    ],
+    "answer": "Siligudi corridor",
+    "explanation": "Paragraph 1 notes Sikkim is separated from the north-east by the Siligudi corridor."
+  },
+  {
+    "question": "Which season begins in mid-April alongside Rongali Bihu?",
+    "options": [
+      "Spring",
+      "Autumn",
+      "Late monsoon",
+      "Winter"
+    ],
+    "answer": "Spring",
+    "explanation": "Rongali Bihu is celebrated in mid-April with the onset of spring."
+  },
+  {
+    "question": "Which tribe's harvest festival is Mopin in Arunachal Pradesh?",
+    "options": [
+      "Jaintia",
+      "Galo",
+      "Khasi",
+      "Ao"
+    ],
+    "answer": "Galo",
+    "explanation": "Mopin is the harvest festival of the Galo tribe."
+  },
+  {
+    "question": "Where is the Ziro Festival of Music held?",
+    "options": [
+      "Itanagar",
+      "Pasighat",
+      "Ziro",
+      "Tawang"
+    ],
+    "answer": "Ziro",
+    "explanation": "The festival is held at Ziro in September every year."
+  },
+  {
+    "question": "What do villagers believe climbing hilltops during Cheiraoba helps them achieve?",
+    "options": [
+      "Avoid monsoon rains",
+      "Collect more firewood",
+      "Win archery contests",
+      "Rise to a higher plane in life"
+    ],
+    "answer": "Rise to a higher plane in life",
+    "explanation": "Paragraph 7 explains they climb hilltops to rise to a higher plane in this life."
+  },
+  {
+    "question": "How many drums give Wangala its English name?",
+    "options": [
+      "100 drums",
+      "50 drums",
+      "10 drums",
+      "16 drums"
+    ],
+    "answer": "100 drums",
+    "explanation": "Wangala is called the Hundred-drum Festival because 100 drums are beaten together."
+  },
+  {
+    "question": "Which deity is associated with instructing the worship of fourteen gods in Karachi Puja?",
+    "options": [
+      "Lord Brahma",
+      "Lord Shiva",
+      "Lord Indra",
+      "Lord Vishnu"
+    ],
+    "answer": "Lord Shiva",
+    "explanation": "Paragraph 10 states the fourteen gods are worshipped as instructed by Lord Shiva."
+  },
+  {
+    "question": "Which sporting event is mentioned alongside cultural dance at the Hornbill Festival?",
+    "options": [
+      "Polo",
+      "Cricket league",
+      "Sporting events",
+      "Boat racing"
+    ],
+    "answer": "Sporting events",
+    "explanation": "Paragraph 14 describes it as a 10-day cultural dance and sporting event."
+  },
+  {
+    "question": "What do men in warrior costumes showcase at the Hornbill Festival?",
+    "options": [
+      "Painting skills",
+      "Farming tools",
+      "Cooking skills",
+      "Hunting and warring skills"
+    ],
+    "answer": "Hunting and warring skills",
+    "explanation": "Men clad in full warrior costumes show off their hunting and warring skills."
+  },
+  {
+    "question": "Which lunar phase marks Saga Dawa in Sikkim?",
+    "options": [
+      "Full moon day",
+      "New moon day",
+      "Eclipse day",
+      "Half moon day"
+    ],
+    "answer": "Full moon day",
+    "explanation": "Saga Dawa is celebrated on the full moon day in the Tibetan lunar month."
+  },
+  {
+    "question": "Which word in the glossary means 'located'?",
+    "options": [
+      "Discarded",
+      "Situated",
+      "Rumbled",
+      "Clashed"
+    ],
+    "answer": "Situated",
+    "explanation": "The glossary defines 'situated' as 'located'."
+  },
+  {
+    "question": "Which word in the glossary means 'extremely interesting or attractive'?",
+    "options": [
+      "Brisk",
+      "Lunar",
+      "Fascinating",
+      "Lush"
+    ],
+    "answer": "Fascinating",
+    "explanation": "The glossary defines 'fascinating' as extremely interesting or attractive."
+  },
+  {
+    "question": "Which word in the glossary means 'holy'?",
+    "options": [
+      "Oral",
+      "Indie",
+      "Iconic",
+      "Sacred"
+    ],
+    "answer": "Sacred",
+    "explanation": "The glossary defines 'sacred' as 'holy'."
+  },
+  {
+    "question": "Which word in the glossary means 'athletics activity'?",
+    "options": [
+      "Sporting event",
+      "Congregation",
+      "Ritual",
+      "Corridor"
+    ],
+    "answer": "Sporting event",
+    "explanation": "The glossary defines 'sporting event' as athletics activity."
+  },
+  {
+    "question": "Which word in the glossary means 'to remind people of an important past event'?",
+    "options": [
+      "Feature",
+      "Commemorate",
+      "Discard",
+      "Revive"
+    ],
+    "answer": "Commemorate",
+    "explanation": "The glossary defines 'commemorate' as reminding people of an important person or event."
+  },
+  {
+    "question": "Which word in the glossary means 'knowledge and understanding of something'?",
+    "options": [
+      "Heritage",
+      "Prosperity",
+      "Enlightenment",
+      "Plane"
+    ],
+    "answer": "Enlightenment",
+    "explanation": "The glossary defines 'enlightenment' as knowledge about and understanding of something."
+  },
+  {
+    "question": "Which word in the glossary means 'great in amount; sumptuous'?",
+    "options": [
+      "Moist",
+      "Sacred",
+      "Brisk",
+      "Extensive"
+    ],
+    "answer": "Extensive",
+    "explanation": "The glossary defines 'extensive' as great in amount, sumptuous."
+  },
+  {
+    "question": "Which word in the glossary means 'a customary way of celebrating a religion'?",
+    "options": [
+      "Ritual",
+      "Cymbal",
+      "Generation",
+      "Corridor"
+    ],
+    "answer": "Ritual",
+    "explanation": "The glossary defines 'ritual' as religious rites or customary ways of celebrating."
+  },
+  {
+    "question": "Which word in the glossary means 'to include something as an important part'?",
+    "options": [
+      "Rustle",
+      "Feature",
+      "Clash",
+      "Discard"
+    ],
+    "answer": "Feature",
+    "explanation": "The glossary defines 'feature (v)' as including something as an important part."
+  },
+  {
+    "question": "Which word in the glossary means 'a pop group not belonging to a company'?",
+    "options": [
+      "Iconic",
+      "Lunar",
+      "Indie",
+      "Brisk"
+    ],
+    "answer": "Indie",
+    "explanation": "The glossary defines 'indie' as a pop group not belonging to a company."
+  },
+  {
+    "question": "Which word in the glossary means 'all people born around the same time'?",
+    "options": [
+      "Region",
+      "Heritage",
+      "Culture",
+      "Generation"
+    ],
+    "answer": "Generation",
+    "explanation": "The glossary defines 'generation' as people born at about the same time."
+  },
+  {
+    "question": "Which word in the glossary means 'a pair of round metal plates used as an instrument'?",
+    "options": [
+      "Cymbal",
+      "Cane",
+      "Dhol",
+      "Pepa"
+    ],
+    "answer": "Cymbal",
+    "explanation": "The glossary defines 'cymbal' as a pair of round metal plates."
+  },
+  {
+    "question": "Which word in the glossary means 'a state of being successful, especially with money'?",
+    "options": [
+      "Chagrin",
+      "Prosperity",
+      "Disdain",
+      "Calamity"
+    ],
+    "answer": "Prosperity",
+    "explanation": "The glossary defines 'prosperity' as being successful, especially with money."
+  },
+  {
+    "question": "Which word in the glossary means 'a sudden bad event causing damage'?",
+    "options": [
+      "Enlightenment",
+      "Heritage",
+      "Calamity",
+      "Revival"
+    ],
+    "answer": "Calamity",
+    "explanation": "The glossary defines 'calamity' as a sudden bad event causing damage."
+  },
+  {
+    "question": "Which word in the glossary means 'something worn on the head for fashion or religion'?",
+    "options": [
+      "Cymbal",
+      "Costume",
+      "Attire",
+      "Headgear"
+    ],
+    "answer": "Headgear",
+    "explanation": "The glossary defines 'headgear' as something worn on the head."
+  },
+  {
+    "question": "Which word in the glossary means 'traditions and culture existing for a long time'?",
+    "options": [
+      "Heritage",
+      "Lunar month",
+      "Corridor",
+      "Plane"
+    ],
+    "answer": "Heritage",
+    "explanation": "The glossary defines 'heritage' as long-standing traditions, qualities, and culture."
+  },
+  {
+    "question": "Which word in the glossary means 'progress and development'?",
+    "options": [
+      "Calamity",
+      "Plane",
+      "Rumble",
+      "Clash"
+    ],
+    "answer": "Plane",
+    "explanation": "The glossary defines 'plane' (in context) as progress and development."
+  },
+  {
+    "question": "Which word in the glossary means 'to maintain something in its original state'?",
+    "options": [
+      "Discard",
+      "Clash",
+      "Preserve",
+      "Feature"
+    ],
+    "answer": "Preserve",
+    "explanation": "The glossary defines 'preserve' as maintaining something in its original state."
+  },
+  {
+    "question": "Which word in the glossary means 'successful in producing a desired result'?",
+    "options": [
+      "Moist",
+      "Brisk",
+      "Sacred",
+      "Effective"
+    ],
+    "answer": "Effective",
+    "explanation": "The glossary defines 'effective' as successful in producing a desired result."
+  },
+  {
+    "question": "Which word in the glossary means 'a long narrow strip of land'?",
+    "options": [
+      "Corridor",
+      "Barn",
+      "Monastery",
+      "Heath"
+    ],
+    "answer": "Corridor",
+    "explanation": "The glossary defines 'corridor' as a long narrow strip of land."
+  },
+  {
+    "question": "Which word in the glossary means 'average time between one new moon and next'?",
+    "options": [
+      "Harvest",
+      "Lunar month",
+      "Spring season",
+      "Solar year"
+    ],
+    "answer": "Lunar month",
+    "explanation": "The glossary defines 'lunar month' as the time between one new moon and the next."
+  },
+  {
+    "question": "Which word in the glossary means 'to make a sound of leaves rubbing together'?",
+    "options": [
+      "Clash",
+      "March",
+      "Rustle",
+      "Rumble"
+    ],
+    "answer": "Rustle",
+    "explanation": "The glossary defines 'rustle' as leaves moving or rubbing together."
+  },
+  {
+    "question": "Which word in the glossary means 'a fall of rain lasting a short time'?",
+    "options": [
+      "Frost",
+      "Floods",
+      "Mist",
+      "Showers"
+    ],
+    "answer": "Showers",
+    "explanation": "The glossary defines 'showers' as a short fall of rain."
+  },
+  {
+    "question": "Which word in the glossary means 'slightly wet'?",
+    "options": [
+      "Moist",
+      "Dry",
+      "Arid",
+      "Parched"
+    ],
+    "answer": "Moist",
+    "explanation": "The glossary defines 'moist' as slightly wet."
+  },
+  {
+    "question": "Which word in the glossary means 'symbolic'?",
+    "options": [
+      "Oral",
+      "Iconic",
+      "Mundane",
+      "Brisk"
+    ],
+    "answer": "Iconic",
+    "explanation": "The glossary defines 'iconic' as symbolic."
+  },
+  {
+    "question": "Which word in the glossary means 'a group meeting for worship'?",
+    "options": [
+      "Festival",
+      "Carnival",
+      "Congregation",
+      "Parade"
+    ],
+    "answer": "Congregation",
+    "explanation": "The glossary defines 'congregation' as a group meeting together to worship."
+  },
+  {
+    "question": "Which word in the glossary means 'to renew or restore'?",
+    "options": [
+      "Collapse",
+      "Discard",
+      "End",
+      "Revive"
+    ],
+    "answer": "Revive",
+    "explanation": "The glossary defines 'revive' as making something past exist again."
+  },
+  {
+    "question": "Which word in the glossary means 'rich and varied'?",
+    "options": [
+      "Sumptuous",
+      "Meagre",
+      "Plain",
+      "Sparse"
+    ],
+    "answer": "Sumptuous",
+    "explanation": "The glossary defines 'sumptuous' as very rich with variety."
+  },
+  {
+    "question": "Which word in the glossary means 'unwritten historical memory'?",
+    "options": [
+      "Gazette",
+      "Oral history",
+      "Archive",
+      "Chronicle"
+    ],
+    "answer": "Oral history",
+    "explanation": "The glossary defines 'oral history' as unwritten historical information."
+  },
+  {
+    "question": "Which word in the glossary means 'to ask for something'?",
+    "options": [
+      "Hide",
+      "Give away",
+      "Ask for",
+      "Throw out"
+    ],
+    "answer": "Ask for",
+    "explanation": "The glossary lists 'ask for' as saying you would like something."
+  },
+  {
+    "question": "Which word in the glossary means 'to bring out or reveal'?",
+    "options": [
+      "Tear up",
+      "Shut down",
+      "Put away",
+      "Bring out"
+    ],
+    "answer": "Bring out",
+    "explanation": "The glossary includes 'bring out' as a phrasal verb."
+  },
+  {
+    "question": "Which word in the glossary means 'formed from'?",
+    "options": [
+      "Comprise",
+      "Divide",
+      "Exclude",
+      "Separate"
+    ],
+    "answer": "Comprise",
+    "explanation": "The glossary defines 'comprise' as formed from."
+  },
+  {
+    "question": "Which word in the glossary means 'quick and energetic'?",
+    "options": [
+      "Lethargic",
+      "Brisk",
+      "Idle",
+      "Sluggish"
+    ],
+    "answer": "Brisk",
+    "explanation": "The glossary defines 'brisk' as quick and energetic."
+  },
+  {
+    "question": "Which word in the glossary means 'charming to look at'?",
+    "options": [
+      "Grim",
+      "Dull",
+      "Picturesque",
+      "Bleak"
+    ],
+    "answer": "Picturesque",
+    "explanation": "The glossary defines 'picturesque' as attractive or charming to look at."
+  },
+  {
+    "question": "Which word in the glossary means 'to throw away'?",
+    "options": [
+      "Store",
+      "Keep",
+      "Retain",
+      "Discard"
+    ],
+    "answer": "Discard",
+    "explanation": "The glossary defines 'discard' as throwing away unwanted things."
+  },
+  {
+    "question": "Which word in the glossary means 'very large'?",
+    "options": [
+      "Giant",
+      "Petite",
+      "Minute",
+      "Dwarf"
+    ],
+    "answer": "Giant",
+    "explanation": "The glossary defines 'giant' as very large."
+  },
+  {
+    "question": "Which word in the glossary means 'to remind of a past event'?",
+    "options": [
+      "Forget",
+      "Commemorate",
+      "Ignore",
+      "Erase"
+    ],
+    "answer": "Commemorate",
+    "explanation": "The glossary defines 'commemorate' as reminding people of an important event."
+  },
+  {
+    "question": "Which word in the glossary means 'understanding and knowledge'?",
+    "options": [
+      "Ignorance",
+      "Doubt",
+      "Enlightenment",
+      "Confusion"
+    ],
+    "answer": "Enlightenment",
+    "explanation": "The glossary defines 'enlightenment' as knowledge and understanding."
+  },
+  {
+    "question": "Which word in the glossary means 'very attractive'?",
+    "options": [
+      "Tedious",
+      "Repulsive",
+      "Boring",
+      "Fascinating"
+    ],
+    "answer": "Fascinating",
+    "explanation": "The glossary defines 'fascinating' as extremely interesting or attractive."
+  },
+  {
+    "question": "Which word in the glossary means 'abundant and rich'?",
+    "options": [
+      "Extensive",
+      "Scanty",
+      "Narrow",
+      "Limited"
+    ],
+    "answer": "Extensive",
+    "explanation": "The glossary defines 'extensive' as great in amount."
+  },
+  {
+    "question": "Which word in the glossary means 'disaster or misfortune'?",
+    "options": [
+      "Triumph",
+      "Calamity",
+      "Blessing",
+      "Fortune"
+    ],
+    "answer": "Calamity",
+    "explanation": "The glossary defines 'calamity' as a sudden bad event."
+  },
+  {
+    "question": "Which word in the glossary means 'customary religious practice'?",
+    "options": [
+      "Anomaly",
+      "Accident",
+      "Ritual",
+      "Coincidence"
+    ],
+    "answer": "Ritual",
+    "explanation": "The glossary defines 'ritual' as customary religious rites."
+  },
+  {
+    "question": "Which word in the glossary means 'to highlight or include'?",
+    "options": [
+      "Suppress",
+      "Omit",
+      "Delete",
+      "Feature"
+    ],
+    "answer": "Feature",
+    "explanation": "The glossary defines 'feature' as including something as an important part."
+  },
+  {
+    "question": "Which word in the glossary means 'independent music group'?",
+    "options": [
+      "Indie",
+      "Corporate",
+      "Commercial",
+      "State-owned"
+    ],
+    "answer": "Indie",
+    "explanation": "The glossary defines 'indie' as a pop group not belonging to a company."
+  },
+  {
+    "question": "Which word in the glossary means 'people of the same era'?",
+    "options": [
+      "Ancestry",
+      "Generation",
+      "Dynasty",
+      "Clan"
+    ],
+    "answer": "Generation",
+    "explanation": "The glossary defines 'generation' as people born around the same time."
+  },
+  {
+    "question": "Which word in the glossary means 'brass percussion plates'?",
+    "options": [
+      "Flute",
+      "Lute",
+      "Cymbal",
+      "Harp"
+    ],
+    "answer": "Cymbal",
+    "explanation": "The glossary defines 'cymbal' as a pair of round metal plates."
+  },
+  {
+    "question": "Which word in the glossary means 'financial and general success'?",
+    "options": [
+      "Ruination",
+      "Poverty",
+      "Destitution",
+      "Prosperity"
+    ],
+    "answer": "Prosperity",
+    "explanation": "The glossary defines 'prosperity' as being successful."
+  },
+  {
+    "question": "Which word in the glossary means 'clothing worn on the head'?",
+    "options": [
+      "Headgear",
+      "Footwear",
+      "Gloves",
+      "Belt"
+    ],
+    "answer": "Headgear",
+    "explanation": "The glossary defines 'headgear' as something worn on the head."
+  },
+  {
+    "question": "Which word in the glossary means 'long-standing cultural legacy'?",
+    "options": [
+      "Trend",
+      "Heritage",
+      "Fad",
+      "Novelty"
+    ],
+    "answer": "Heritage",
+    "explanation": "The glossary defines 'heritage' as traditions and culture existing for a long time."
+  },
+  {
+    "question": "Which word in the glossary means 'level of progress'?",
+    "options": [
+      "Pit",
+      "Abyss",
+      "Plane",
+      "Trench"
+    ],
+    "answer": "Plane",
+    "explanation": "The glossary defines 'plane' as progress and development."
+  },
+  {
+    "question": "Which word in the glossary means 'keep safe from decay'?",
+    "options": [
+      "Wreck",
+      "Spoil",
+      "Rot",
+      "Preserve"
+    ],
+    "answer": "Preserve",
+    "explanation": "The glossary defines 'preserve' as maintaining something in its original state."
+  },
+  {
+    "question": "Which word in the glossary means 'productive and capable'?",
+    "options": [
+      "Effective",
+      "Ineffective",
+      "Vain",
+      "Futile"
+    ],
+    "answer": "Effective",
+    "explanation": "The glossary defines 'effective' as successful in producing a desired result."
+  },
+  {
+    "question": "Which word in the glossary means 'narrow connecting strip of land'?",
+    "options": [
+      "Atoll",
+      "Corridor",
+      "Archipelago",
+      "Peninsula"
+    ],
+    "answer": "Corridor",
+    "explanation": "The glossary defines 'corridor' as a narrow strip of land."
+  },
+  {
+    "question": "Which word in the glossary means 'moon-based month'?",
+    "options": [
+      "Solar eclipse",
+      "Tropic",
+      "Lunar month",
+      "Equinox"
+    ],
+    "answer": "Lunar month",
+    "explanation": "The glossary defines 'lunar month' as the time between new moons."
+  },
+  {
+    "question": "Which word in the glossary means 'soft whispering leaf sound'?",
+    "options": [
+      "Boom",
+      "Crash",
+      "Roar",
+      "Rustle"
+    ],
+    "answer": "Rustle",
+    "explanation": "The glossary defines 'rustle' as leaves moving or rubbing together."
+  },
+  {
+    "question": "Which word in the glossary means 'brief rainfalls'?",
+    "options": [
+      "Showers",
+      "Blizzards",
+      "Droughts",
+      "Heatwaves"
+    ],
+    "answer": "Showers",
+    "explanation": "The glossary defines 'showers' as short falls of rain."
+  },
+  {
+    "question": "Which word in the glossary means 'dampness in air or soil'?",
+    "options": [
+      "Arid",
+      "Moist",
+      "Scorched",
+      "Parched"
+    ],
+    "answer": "Moist",
+    "explanation": "The glossary defines 'moist' as slightly wet."
+  },
+  {
+    "question": "Which word in the glossary means 'widely recognized symbol'?",
+    "options": [
+      "Anonymous",
+      "Unknown",
+      "Iconic",
+      "Obscure"
+    ],
+    "answer": "Iconic",
+    "explanation": "The glossary defines 'iconic' as symbolic."
+  },
+  {
+    "question": "Which word in the glossary means 'religious gathering'?",
+    "options": [
+      "Quarantine",
+      "Exile",
+      "Solitude",
+      "Congregation"
+    ],
+    "answer": "Congregation",
+    "explanation": "The glossary defines 'congregation' as a group meeting to worship."
+  },
+  {
+    "question": "Which word in the glossary means 'bring back to life or use'?",
+    "options": [
+      "Revive",
+      "Abolish",
+      "Extinct",
+      "Banish"
+    ],
+    "answer": "Revive",
+    "explanation": "The glossary defines 'revive' as making something past exist again."
+  },
+  {
+    "question": "Which word in the glossary means 'lavish and plentiful'?",
+    "options": [
+      "Bare",
+      "Sumptuous",
+      "Scant",
+      "Sparse"
+    ],
+    "answer": "Sumptuous",
+    "explanation": "The glossary defines 'sumptuous' as very rich with variety."
+  },
+  {
+    "question": "Which word in the glossary means 'spoken tradition of past events'?",
+    "options": [
+      "Census",
+      "Written treaty",
+      "Oral history",
+      "Ledger"
+    ],
+    "answer": "Oral history",
+    "explanation": "The glossary defines 'oral history' as unwritten historical information."
+  },
+  {
+    "question": "Which word in the glossary means 'request for something'?",
+    "options": [
+      "Refuse",
+      "Reject",
+      "Deny",
+      "Ask for"
+    ],
+    "answer": "Ask for",
+    "explanation": "The glossary defines 'ask for' as saying you would like something."
+  },
+  {
+    "question": "Which word in the glossary means 'draw out latent ability'?",
+    "options": [
+      "Bring out",
+      "Suppress",
+      "Dampen",
+      "Conceal"
+    ],
+    "answer": "Bring out",
+    "explanation": "The glossary defines 'bring out' in the context of talent."
+  },
+  {
+    "question": "Which word in the glossary means 'consist of'?",
+    "options": [
+      "Detach",
+      "Comprise",
+      "Subtract",
+      "Exclude"
+    ],
+    "answer": "Comprise",
+    "explanation": "The glossary defines 'comprise' as formed from."
+  },
+  {
+    "question": "Which two festivals are celebrated as Bihu harvests/New Year in mid-April and mid-January?",
+    "options": [
+      "Moastu and Hornbill",
+      "Losar and Tihaar",
+      "Rongali Bihu and Bhogali Bihu",
+      "Wangala and Cheiraoba"
+    ],
+    "answer": "Rongali Bihu and Bhogali Bihu",
+    "explanation": "Rongali Bihu marks mid-April spring/New Year and Bhogali Bihu marks mid-January harvest end."
+  },
+  {
+    "question": "Which Assamese Bihu is associated with lush fields but empty barns?",
+    "options": [
+      "Rongali Bihu",
+      "Bohag Bihu",
+      "Bhogali Bihu",
+      "Kongali Bihu"
+    ],
+    "answer": "Kongali Bihu",
+    "explanation": "Paragraph 3 notes that during Kongali/Kaati Bihu, fields are lush but barns are empty."
+  },
+  {
+    "question": "What happens to the crops before Bhogali Bihu is celebrated?",
+    "options": [
+      "They have been harvested",
+      "They are destroyed by frost",
+      "They are newly sown",
+      "They are exported"
+    ],
+    "answer": "They have been harvested",
+    "explanation": "Bhogali Bihu is a thanksgiving when crops have been harvested and barns are full."
+  },
+  {
+    "question": "Which festival in Arunachal Pradesh is celebrated by the Galo tribe?",
+    "options": [
+      "Tihaar",
+      "Mopin",
+      "Wangala",
+      "Karachi Puja"
+    ],
+    "answer": "Mopin",
+    "explanation": "Paragraph 6 identifies Mopin as the harvest festival of the Galo tribe."
+  },
+  {
+    "question": "Which dance is performed by young women during Arunachal Pradesh's Mopin festival?",
+    "options": [
+      "Hornbill",
+      "Chaam",
+      "Popir",
+      "Bihu"
+    ],
+    "answer": "Popir",
+    "explanation": "Paragraph 6 states an indigenous folk dance called Popir is performed by young women."
+  },
+  {
+    "question": "Which Manipur festival celebrates the New Year in April?",
+    "options": [
+      "Losoong",
+      "Saga Dawa",
+      "Ningol Chakouba",
+      "Cheiraoba"
+    ],
+    "answer": "Cheiraoba",
+    "explanation": "Cheiraoba is the Manipur New Year festival celebrated in April."
+  },
+  {
+    "question": "Which Manipur festival honours married girls and their parents with feasts and gifts?",
+    "options": [
+      "Ningol Chakouba",
+      "Losar",
+      "Chapchar Kut",
+      "Cheiraoba"
+    ],
+    "answer": "Ningol Chakouba",
+    "explanation": "Paragraph 7 describes Ningol Chakouba as binding relationships between married girls and parents."
+  },
+  {
+    "question": "What is the Mizoram Spring Festival called?",
+    "options": [
+      "Wangala",
+      "Chapchar Kut",
+      "Moastu",
+      "Tihaar"
+    ],
+    "answer": "Chapchar Kut",
+    "explanation": "Paragraph 8 names Chapchar Kut as the Spring Festival of Mizoram."
+  },
+  {
+    "question": "Which Meghalaya festival features two parallel lines of dancers and 100 drums?",
+    "options": [
+      "Karachi Puja",
+      "Losar",
+      "Wangala",
+      "Saga Dawa"
+    ],
+    "answer": "Wangala",
+    "explanation": "Paragraph 9 describes Wangala (Hundred-drum Festival) in Meghalaya."
+  },
+  {
+    "question": "In which state is the temple housing 14 deities for Karachi Puja located?",
+    "options": [
+      "Nagaland",
+      "Assam",
+      "Sikkim",
+      "Tripura"
+    ],
+    "answer": "Tripura",
+    "explanation": "Paragraph 10 states Karachi Puja is held in old Agartala, Tripura."
+  },
+  {
+    "question": "Which festival in Nagaland is celebrated after the sowing season in villages?",
+    "options": [
+      "Moastu",
+      "Bhogali Bihu",
+      "Tihaar",
+      "Ningol Chakouba"
+    ],
+    "answer": "Moastu",
+    "explanation": "Paragraph 13 states Moastu is celebrated mainly after the sowing season."
+  },
+  {
+    "question": "How many days does Nagaland's Hornbill Festival last?",
+    "options": [
+      "7 days",
+      "10 days",
+      "1 day",
+      "3 days"
+    ],
+    "answer": "10 days",
+    "explanation": "Paragraph 14 describes the Hornbill Festival as a 10-day-long event in December."
+  },
+  {
+    "question": "Which Sikkimese festival commemorates Buddha's birth, enlightenment, and death?",
+    "options": [
+      "Losoong",
+      "Tihaar",
+      "Saga Dawa",
+      "Mopin"
+    ],
+    "answer": "Saga Dawa",
+    "explanation": "Paragraph 15 explains that Saga Dawa commemorates those three events of Lord Buddha."
+  },
+  {
+    "question": "Which Sikkimese festival includes the masked Chaam dance and archery contest?",
+    "options": [
+      "Saga Dawa",
+      "Cheiraoba",
+      "Tihaar",
+      "Losoong"
+    ],
+    "answer": "Losoong",
+    "explanation": "Paragraph 15 states locals perform Chaam dance and archery during Losoong."
+  },
+  {
+    "question": "In which month is the Tibetan New Year (Losar) usually held in Sikkim?",
+    "options": [
+      "February",
+      "July",
+      "November",
+      "April"
+    ],
+    "answer": "February",
+    "explanation": "Paragraph 15 notes Losar is usually held in February."
+  },
+  {
+    "question": "Which Sikkimese festival is described as somewhat like Diwali?",
+    "options": [
+      "Moastu",
+      "Tihaar",
+      "Losoong",
+      "Wangala"
+    ],
+    "answer": "Tihaar",
+    "explanation": "Paragraph 15 states Tihaar is the festival of light, somewhat like Diwali."
+  },
+  {
+    "question": "In Section F matching, which paragraph(s) cover the festivals of Assam?",
+    "options": [
+      "Paragraph 15",
+      "Paragraph 1",
+      "Paragraphs 3 and 4",
+      "Paragraph 8"
+    ],
+    "answer": "Paragraphs 3 and 4",
+    "explanation": "Section F pairs Assamese festivals with paragraphs 3 and 4."
+  },
+  {
+    "question": "In Section F matching, which paragraph(s) cover the festivals of Meghalaya?",
+    "options": [
+      "Paragraph 8",
+      "Paragraph 15",
+      "Paragraph 7",
+      "Paragraph 9"
+    ],
+    "answer": "Paragraph 9",
+    "explanation": "Section F pairs festivals of Meghalaya with paragraph 9."
+  },
+  {
+    "question": "In Section F matching, which paragraph(s) cover the festivals of Mizoram?",
+    "options": [
+      "Paragraph 8",
+      "Paragraph 9",
+      "Paragraph 7",
+      "Paragraph 10"
+    ],
+    "answer": "Paragraph 8",
+    "explanation": "Section F pairs festivals of Mizoram with paragraph 8."
+  },
+  {
+    "question": "In Section F matching, which paragraph(s) cover the festivals of Manipur?",
+    "options": [
+      "Paragraph 8",
+      "Paragraph 7",
+      "Paragraph 9",
+      "Paragraph 10"
+    ],
+    "answer": "Paragraph 7",
+    "explanation": "Section F pairs festivals of Manipur with paragraph 7."
+  },
+  {
+    "question": "In Section F matching, which paragraph covers Sikkimese festivals?",
+    "options": [
+      "Paragraph 9",
+      "Paragraph 7",
+      "Paragraph 15",
+      "Paragraph 1"
+    ],
+    "answer": "Paragraph 15",
+    "explanation": "Section F pairs Sikkimese festivals with paragraph 15."
+  },
+  {
+    "question": "In Section H(2), which preposition completes: 'The movie is based _____ a real life incident.'?",
+    "options": [
+      "with",
+      "of",
+      "to",
+      "on"
+    ],
+    "answer": "on",
+    "explanation": "Section H(2)(ii) uses 'based on'."
+  },
+  {
+    "question": "In Section H(2), which preposition completes: 'Shall I add some sugar _____ your tea?'?",
+    "options": [
+      "to",
+      "on",
+      "for",
+      "with"
+    ],
+    "answer": "to",
+    "explanation": "Section H(2)(v) uses 'add ... to'."
+  },
+  {
+    "question": "In Section H(2), which preposition completes: 'The camel is the only means _____ transportation in deserts.'?",
+    "options": [
+      "for",
+      "of",
+      "against",
+      "with"
+    ],
+    "answer": "of",
+    "explanation": "Section H(2)(vi) uses 'means of'."
+  },
+  {
+    "question": "In Section H(6), which material is paired with 'shoes' in the textbook exercise?",
+    "options": [
+      "wool",
+      "bricks",
+      "leather",
+      "milk"
+    ],
+    "answer": "leather",
+    "explanation": "Section H(6) pairs shoes with leather ('Shoes are made of leather')."
+  },
+  {
+    "question": "In Section H(6), which material is paired with 'blanket' in the textbook exercise?",
+    "options": [
+      "wood",
+      "iron",
+      "flour",
+      "wool"
+    ],
+    "answer": "wool",
+    "explanation": "Section H(6) pairs blanket with wool."
+  }
+]
