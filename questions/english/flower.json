@@ -1,12 +1,2202 @@
-{
-  "questionEnglish": "Which movement was started to protect trees from being cut down by embracing them?",
-  "questionOdia": "ଗଛଗୁଡ଼ିକୁ କୁଣ୍ଢାଇ ଧରି କାଟିବାରୁ ରକ୍ଷା କରିବା ପାଇଁ କେଉଁ ଆନ୍ଦୋଳନ ଆରମ୍ଭ ହୋଇଥିଲା?",
-  "options": [
-    "Chipko Movement",
-    "Silent Valley Movement",
-    "Narmada Bachao Andolan",
-    "Bhoodan Movement"
-  ],
-  "answer": "Chipko Movement",
-  "explanation": "The Chipko Movement involved villagers embracing trees to prevent their cutting and protect forest resources."
-}
+[
+  {
+    "question": "Who is the poet of 'The Flower-School'?",
+    "options": [
+      "Rabindranath Tagore",
+      "William Wordsworth",
+      "Lord Eustace Percy",
+      "Dr. Reeta S. Mani"
+    ],
+    "answer": "Rabindranath Tagore",
+    "explanation": "The poem 'The Flower-School' was written by Rabindranath Tagore."
+  },
+  {
+    "question": "When was Rabindranath Tagore born?",
+    "options": [
+      "2nd October 1869",
+      "7th May 1861",
+      "15th August 1861",
+      "7th May 1871"
+    ],
+    "answer": "7th May 1861",
+    "explanation": "According to 'About the Poet', Rabindranath Tagore was born on 7th May 1861."
+  },
+  {
+    "question": "Where was Rabindranath Tagore born?",
+    "options": [
+      "Mumbai",
+      "Bengaluru",
+      "Kolkata",
+      "Bhubaneswar"
+    ],
+    "answer": "Kolkata",
+    "explanation": "Rabindranath Tagore was born in Kolkata on 7th May 1861."
+  },
+  {
+    "question": "What is the lifespan of Rabindranath Tagore given in the textbook?",
+    "options": [
+      "1851–1941",
+      "1861–1951",
+      "1871–1941",
+      "1861–1941"
+    ],
+    "answer": "1861–1941",
+    "explanation": "The textbook lists Rabindranath Tagore's lifespan as (1861-1941)."
+  },
+  {
+    "question": "In which year did Rabindranath Tagore win the Nobel Prize for Literature?",
+    "options": [
+      "1913",
+      "1911",
+      "1915",
+      "1920"
+    ],
+    "answer": "1913",
+    "explanation": "Rabindranath Tagore became the first Asian to win the Nobel Prize for Literature in 1913."
+  },
+  {
+    "question": "For which collection of poems did Rabindranath Tagore win the Nobel Prize?",
+    "options": [
+      "Gora",
+      "Gitanjali",
+      "Geetanjali Stories",
+      "The Flower-School"
+    ],
+    "answer": "Gitanjali",
+    "explanation": "He won the Nobel Prize for Literature in 1913 for his collection of poems, 'Gitanjali'."
+  },
+  {
+    "question": "Which distinction did Tagore earn in 1913 regarding the Nobel Prize?",
+    "options": [
+      "He won the Nobel Prize for Peace",
+      "He became the youngest writer ever",
+      "He became the first Asian to win the Nobel Prize for Literature",
+      "He won the Nobel Prize twice"
+    ],
+    "answer": "He became the first Asian to win the Nobel Prize for Literature",
+    "explanation": "The textbook states he became the first Asian to win the Nobel Prize for Literature in 1913."
+  },
+  {
+    "question": "What is the common theme in Rabindranath Tagore's writing?",
+    "options": [
+      "City traffic",
+      "Space travel",
+      "War and politics",
+      "Nature"
+    ],
+    "answer": "Nature",
+    "explanation": "According to 'About the Poet', the common theme in his writing is nature."
+  },
+  {
+    "question": "What did nature inculcate in Rabindranath Tagore?",
+    "options": [
+      "A sense of freedom",
+      "A hatred of cities",
+      "A desire for wealth",
+      "A fear of storms"
+    ],
+    "answer": "A sense of freedom",
+    "explanation": "Nature left a deep-seated impression on him and inculcated a sense of freedom in him."
+  },
+  {
+    "question": "What is described as 'the inner voice of his poetry'?",
+    "options": [
+      "Science",
+      "Nature",
+      "History",
+      "Wealth"
+    ],
+    "answer": "Nature",
+    "explanation": "The textbook states that nature 'is also the inner voice of his poetry.'"
+  },
+  {
+    "question": "Which of the following is NOT listed as a role of Rabindranath Tagore in 'About the Poet'?",
+    "options": [
+      "Painter",
+      "Playwright",
+      "Doctor",
+      "Educationist"
+    ],
+    "answer": "Doctor",
+    "explanation": "He is described as a poet, painter, patriot, playwright, novelist, storyteller, philosopher and educationist—not a doctor."
+  },
+  {
+    "question": "Besides literature, what else is Tagore well known for contributing to?",
+    "options": [
+      "Sports and politics",
+      "Medicine and law",
+      "Engineering and maths",
+      "Art and music"
+    ],
+    "answer": "Art and music",
+    "explanation": "'About the Poet' notes: 'He is also well known for his contribution to art and music.'"
+  },
+  {
+    "question": "According to the Lead-in, whose beautiful creation are flowers?",
+    "options": [
+      "God",
+      "Farmers",
+      "Scientists",
+      "Gardeners"
+    ],
+    "answer": "God",
+    "explanation": "The Lead-in begins: 'Flowers are a beautiful creation of God.'"
+  },
+  {
+    "question": "According to the Lead-in, why do we smell the fragrance of flowers?",
+    "options": [
+      "To fall asleep",
+      "To refresh our mind",
+      "To avoid rain",
+      "To learn maths"
+    ],
+    "answer": "To refresh our mind",
+    "explanation": "The Lead-in says: 'We enjoy their beauty, smell their fragrance to refresh our mind.'"
+  },
+  {
+    "question": "According to 'About the Poem', what is the speaker excitedly watching?",
+    "options": [
+      "A passing train",
+      "A cricket match",
+      "The monsoon rain and small flowers",
+      "A sunset over the sea"
+    ],
+    "answer": "The monsoon rain and small flowers",
+    "explanation": "'About the Poem' states the speaker is excitedly watching the monsoon rain and noticing small flowers blooming."
+  },
+  {
+    "question": "What does the speaker wonder about the flowers all the year round?",
+    "options": [
+      "Who watered them",
+      "What colour they were",
+      "How tall they grew",
+      "Where they had been"
+    ],
+    "answer": "Where they had been",
+    "explanation": "He wonders where the flowers had been all the year round and imagines they must have been in school."
+  },
+  {
+    "question": "What does the speaker conclude that the flowers too need?",
+    "options": [
+      "The warmth and love of their mother",
+      "Brighter sunlight only",
+      "A larger garden",
+      "More homework"
+    ],
+    "answer": "The warmth and love of their mother",
+    "explanation": "'About the Poem' concludes: 'He concludes that they too need the warmth and love of their mother.'"
+  },
+  {
+    "question": "In the poem, who is the speaker sharing his thoughts with?",
+    "options": [
+      "His teacher",
+      "His mother",
+      "His father",
+      "His friend"
+    ],
+    "answer": "His mother",
+    "explanation": "The speaker addresses 'Mother' directly in stanzas 2 and 4."
+  },
+  {
+    "question": "Which season is described in 'The Flower-School'?",
+    "options": [
+      "Autumn",
+      "Summer",
+      "Rainy season (monsoon)",
+      "Winter"
+    ],
+    "answer": "Rainy season (monsoon)",
+    "explanation": "The poem describes June showers, storm-clouds, and the moist east wind of the rainy/monsoon season."
+  },
+  {
+    "question": "Which month is specifically mentioned in the first line of the poem?",
+    "options": [
+      "August",
+      "May",
+      "July",
+      "June"
+    ],
+    "answer": "June",
+    "explanation": "The opening line reads: 'When storm-clouds rumble in the sky and June showers come down.'"
+  },
+  {
+    "question": "What rumbles in the sky in the first line of the poem?",
+    "options": [
+      "Storm-clouds",
+      "Airplanes",
+      "Giant stars",
+      "Thunder-birds"
+    ],
+    "answer": "Storm-clouds",
+    "explanation": "Line 1 says: 'When storm-clouds rumble in the sky'."
+  },
+  {
+    "question": "What comes down when storm-clouds rumble in the sky?",
+    "options": [
+      "Hailstones",
+      "June showers",
+      "Snowflakes",
+      "Dry leaves"
+    ],
+    "answer": "June showers",
+    "explanation": "The poem states: 'and June showers come down'."
+  },
+  {
+    "question": "Which wind comes marching over the heath?",
+    "options": [
+      "The dry west wind",
+      "The hot south wind",
+      "The moist east wind",
+      "The cold north wind"
+    ],
+    "answer": "The moist east wind",
+    "explanation": "Line 3 states: 'The moist east wind comes marching over the heath'."
+  },
+  {
+    "question": "Which word tells us that the east wind is not dry?",
+    "options": [
+      "Wild",
+      "Marching",
+      "East",
+      "Moist"
+    ],
+    "answer": "Moist",
+    "explanation": "According to the glossary, 'moist' means 'slightly wet', showing the wind is not dry."
+  },
+  {
+    "question": "Where does the moist east wind come marching over?",
+    "options": [
+      "The heath",
+      "The ocean",
+      "The hill",
+      "The desert"
+    ],
+    "answer": "The heath",
+    "explanation": "The wind 'comes marching over the heath'."
+  },
+  {
+    "question": "What musical instrument does the east wind blow among the bamboos?",
+    "options": [
+      "Flute",
+      "Bagpipes",
+      "Violin",
+      "Drums"
+    ],
+    "answer": "Bagpipes",
+    "explanation": "The poem says: 'to blow its bagpipes among the bamboos.'"
+  },
+  {
+    "question": "Among which trees/plants does the east wind blow its bagpipes?",
+    "options": [
+      "Pine trees",
+      "Coconut trees",
+      "Bamboos",
+      "Banyan trees"
+    ],
+    "answer": "Bamboos",
+    "explanation": "The east wind blows its bagpipes 'among the bamboos'."
+  },
+  {
+    "question": "How do the crowds of flowers come out?",
+    "options": [
+      "One by one from a basket",
+      "Slowly in a straight line",
+      "Only at night",
+      "Out of a sudden, from nobody knows where"
+    ],
+    "answer": "Out of a sudden, from nobody knows where",
+    "explanation": "The poem states: 'Then crowds of flowers come out of a sudden, from nobody knows where'."
+  },
+  {
+    "question": "Where do the crowds of flowers dance?",
+    "options": [
+      "Upon the grass",
+      "In the sky",
+      "Upon the bamboos",
+      "Inside the classroom"
+    ],
+    "answer": "Upon the grass",
+    "explanation": "They 'dance upon the grass in wild glee.'"
+  },
+  {
+    "question": "How do the flowers dance upon the grass?",
+    "options": [
+      "In quiet fear",
+      "In wild glee",
+      "In slow motion",
+      "In deep sorrow"
+    ],
+    "answer": "In wild glee",
+    "explanation": "The poem describes them dancing 'in wild glee'—in a very excited and happy way."
+  },
+  {
+    "question": "Where does the speaker think the flowers go to school?",
+    "options": [
+      "In the sky",
+      "On top of a hill",
+      "Underground",
+      "Across the sea"
+    ],
+    "answer": "Underground",
+    "explanation": "The speaker says: 'Mother, I really think the flowers go to school underground.'"
+  },
+  {
+    "question": "How do the flowers do their lessons at school?",
+    "options": [
+      "With doors wide open",
+      "Under a tree",
+      "In the rain",
+      "With doors shut"
+    ],
+    "answer": "With doors shut",
+    "explanation": "The poem states: 'They do their lessons with doors shut'."
+  },
+  {
+    "question": "What happens if the flowers want to come out to play before it is time?",
+    "options": [
+      "Their master makes them stand in a corner",
+      "They are rewarded with sweets",
+      "They are sent home early",
+      "They are given extra holidays"
+    ],
+    "answer": "Their master makes them stand in a corner",
+    "explanation": "If they want to play before it is time, 'their master makes them stand in a corner.'"
+  },
+  {
+    "question": "Who does 'their master' refer to in the poem?",
+    "options": [
+      "The gardener",
+      "The teacher",
+      "The wind",
+      "The cloud"
+    ],
+    "answer": "The teacher",
+    "explanation": "The glossary defines 'master' as 'here, the teacher'."
+  },
+  {
+    "question": "How is the flower-children's master described through his punishment?",
+    "options": [
+      "Absent",
+      "Careless",
+      "Strict",
+      "Lenient"
+    ],
+    "answer": "Strict",
+    "explanation": "Making them stand in a corner for wanting to play early shows their master is strict."
+  },
+  {
+    "question": "When do the flowers have their holidays?",
+    "options": [
+      "At the advent of summer",
+      "In mid-winter",
+      "During school exams",
+      "When the rains come"
+    ],
+    "answer": "When the rains come",
+    "explanation": "The text clearly states: 'When the rains come they have their holidays.'"
+  },
+  {
+    "question": "What do branches do in the forest when the rains come?",
+    "options": [
+      "Clash together",
+      "Fall to sleep",
+      "Stop moving",
+      "Turn into flowers"
+    ],
+    "answer": "Clash together",
+    "explanation": "The poem reads: 'Branches clash together in the forest'."
+  },
+  {
+    "question": "What do the leaves do in the wild wind?",
+    "options": [
+      "Sing a lullaby",
+      "Rustle",
+      "Hide underground",
+      "Stand in a corner"
+    ],
+    "answer": "Rustle",
+    "explanation": "The poem says: 'and the leaves rustle in the wild wind'."
+  },
+  {
+    "question": "What do the thunder-clouds do when the rains come?",
+    "options": [
+      "Blow bagpipes",
+      "Close their doors",
+      "Clap their giant hands",
+      "Hide behind stars"
+    ],
+    "answer": "Clap their giant hands",
+    "explanation": "The poem personifies thunder-clouds: 'the thunder-clouds clap their giant hands'."
+  },
+  {
+    "question": "In dresses of which colours do the flower children rush out?",
+    "options": [
+      "Red, blue and green",
+      "Black, brown and grey",
+      "Orange, purple and gold",
+      "Pink, yellow and white"
+    ],
+    "answer": "Pink, yellow and white",
+    "explanation": "The poem states: 'the flower children rush out in dresses of pink and yellow and white.'"
+  },
+  {
+    "question": "Where is the home of the flower children?",
+    "options": [
+      "In the sky, where the stars are",
+      "Underground",
+      "In the sea",
+      "In the forest"
+    ],
+    "answer": "In the sky, where the stars are",
+    "explanation": "The speaker says: 'Do you know, Mother, their home is in the sky, where the stars are.'"
+  },
+  {
+    "question": "Why are the flower children in such a hurry?",
+    "options": [
+      "They want to hide from the rain",
+      "They are eager to get to their home in the sky",
+      "They are afraid of the wind",
+      "They are late for school"
+    ],
+    "answer": "They are eager to get to their home in the sky",
+    "explanation": "They are eager to go to their home in the sky where their mother lives."
+  },
+  {
+    "question": "To whom do the flower children raise their arms?",
+    "options": [
+      "To the heath",
+      "To their strict master",
+      "To their mother in the sky",
+      "To the bamboos"
+    ],
+    "answer": "To their mother in the sky",
+    "explanation": "The speaker guesses: 'I can guess to whom they raise their arms; they have their mother as I have my own.'"
+  },
+  {
+    "question": "Which line tells us that the speaker also has/longs for his own mother?",
+    "options": [
+      "When the rains come they have their holidays.",
+      "Branches clash together in the forest.",
+      "Mother, I really think the flowers go to school underground.",
+      "They have their mother as I have my own."
+    ],
+    "answer": "They have their mother as I have my own.",
+    "explanation": "The closing line directly compares the flowers' mother to the speaker's own mother."
+  },
+  {
+    "question": "What does 'rumble' mean according to the glossary?",
+    "options": [
+      "To make a long deep sound or series of sounds",
+      "To whisper softly",
+      "To flash brightly",
+      "To fall silently"
+    ],
+    "answer": "To make a long deep sound or series of sounds",
+    "explanation": "The glossary defines 'rumble' as 'to make a long deep sound or series of sounds'."
+  },
+  {
+    "question": "What are 'showers' according to the glossary?",
+    "options": [
+      "Heavy snowfall",
+      "A fall of rain lasting a short time",
+      "A strong dust storm",
+      "A dry wind"
+    ],
+    "answer": "A fall of rain lasting a short time",
+    "explanation": "The glossary defines 'showers' as 'a fall of rain lasting a short time'."
+  },
+  {
+    "question": "What does 'moist' mean in the glossary?",
+    "options": [
+      "Boiling hot",
+      "Completely dry",
+      "Slightly wet",
+      "Frozen solid"
+    ],
+    "answer": "Slightly wet",
+    "explanation": "The glossary defines 'moist' as 'slightly wet'."
+  },
+  {
+    "question": "What is a 'heath' according to the glossary?",
+    "options": [
+      "A deep lake",
+      "A dense snowy mountain",
+      "A crowded city market",
+      "A large open area of wild unfarmed land covered with rough grass and small wild plants"
+    ],
+    "answer": "A large open area of wild unfarmed land covered with rough grass and small wild plants",
+    "explanation": "That is the exact definition of 'heath' given in Section G."
+  },
+  {
+    "question": "What are 'bagpipes' according to the glossary?",
+    "options": [
+      "A musical instrument",
+      "Water pipes",
+      "Farm tools",
+      "A type of flower"
+    ],
+    "answer": "A musical instrument",
+    "explanation": "The glossary defines 'bagpipes' as 'a musical instrument'."
+  },
+  {
+    "question": "What does 'in wild glee' mean?",
+    "options": [
+      "In a sleepy way",
+      "In a very excited and happy way",
+      "In a very angry way",
+      "In a quiet and shy way"
+    ],
+    "answer": "In a very excited and happy way",
+    "explanation": "The glossary defines 'in wild glee' as 'in a very excited and happy way'."
+  },
+  {
+    "question": "What does 'clash' mean in the poem?",
+    "options": [
+      "Bloom brightly",
+      "Sing in harmony",
+      "Hit against one another during a storm",
+      "Dissolve in water"
+    ],
+    "answer": "Hit against one another during a storm",
+    "explanation": "In the glossary, 'clash' means 'here, hit against one another during a storm'."
+  },
+  {
+    "question": "What does 'rustle' mean?",
+    "options": [
+      "To freeze in winter",
+      "To grow underground",
+      "To clap loudly",
+      "To make a sound of leaves moving or rubbing together"
+    ],
+    "answer": "To make a sound of leaves moving or rubbing together",
+    "explanation": "The glossary defines 'rustle' as 'to make a sound of leaves moving or rubbing together'."
+  },
+  {
+    "question": "What does 'giant' mean in the glossary?",
+    "options": [
+      "Very large",
+      "Very small",
+      "Very old",
+      "Very weak"
+    ],
+    "answer": "Very large",
+    "explanation": "The glossary defines 'giant' as 'very large'."
+  },
+  {
+    "question": "What poetic device gives human qualities to non-human things, ideas, or animals?",
+    "options": [
+      "Metaphor",
+      "Personification",
+      "Alliteration",
+      "Simile"
+    ],
+    "answer": "Personification",
+    "explanation": "Section I(B)(1) defines personification as giving human qualities to a thing, idea, or animal."
+  },
+  {
+    "question": "Which of the following is an example of personification from the poem?",
+    "options": [
+      "June showers come down",
+      "Where the stars are",
+      "The thunder-clouds clap their giant hands",
+      "Pink and yellow and white"
+    ],
+    "answer": "The thunder-clouds clap their giant hands",
+    "explanation": "Clapping hands is a human action attributed to thunder-clouds."
+  },
+  {
+    "question": "Which line shows the east wind personified as a soldier or musician?",
+    "options": [
+      "When the rains come they have their holidays",
+      "They do their lessons with doors shut",
+      "Do you know, Mother, their home is in the sky",
+      "The moist east wind comes marching over the heath to blow its bagpipes"
+    ],
+    "answer": "The moist east wind comes marching over the heath to blow its bagpipes",
+    "explanation": "'Marching' and 'blow its bagpipes' are human actions given to the east wind."
+  },
+  {
+    "question": "In the poem, 'crowds of flowers ... dance upon the grass' is an example of which poetic device?",
+    "options": [
+      "Personification",
+      "Oxymoron",
+      "Pun",
+      "Irony"
+    ],
+    "answer": "Personification",
+    "explanation": "Dancing in wild glee is a human action attributed to flowers."
+  },
+  {
+    "question": "In the poem, 'they raise their arms' gives which human feature to the flowers?",
+    "options": [
+      "Eyes",
+      "Arms",
+      "Ears",
+      "Feet"
+    ],
+    "answer": "Arms",
+    "explanation": "Flowers are personified as children raising their arms toward their mother in the sky."
+  },
+  {
+    "question": "In Section I(B)(2), what are the bamboos compared to?",
+    "options": [
+      "Dresses",
+      "Doors",
+      "Bagpipes",
+      "Corners"
+    ],
+    "answer": "Bagpipes",
+    "explanation": "The textbook gives the example: 'the bamboos — bagpipes'."
+  },
+  {
+    "question": "In Section I(B)(2), what are the flowers compared to?",
+    "options": [
+      "Teachers",
+      "Storm-clouds",
+      "Stars",
+      "School children"
+    ],
+    "answer": "School children",
+    "explanation": "The poem explicitly calls them 'the flower children'."
+  },
+  {
+    "question": "In the poem, what is the underground compared to?",
+    "options": [
+      "A school",
+      "A forest",
+      "A playground",
+      "A heath"
+    ],
+    "answer": "A school",
+    "explanation": "The speaker imagines the flowers go to school underground."
+  },
+  {
+    "question": "What do the 'dresses of pink and yellow and white' represent?",
+    "options": [
+      "Stars in the sky",
+      "The colourful petals of the flowers",
+      "Raincoats",
+      "School uniforms"
+    ],
+    "answer": "The colourful petals of the flowers",
+    "explanation": "Pink, yellow and white dresses are a poetic comparison for the flowers' colourful petals."
+  },
+  {
+    "question": "What is the poet's longing for his deceased mother said to create in the reader's mind (Section I-4)?",
+    "options": [
+      "Panic",
+      "Pity",
+      "Pathos",
+      "Pride"
+    ],
+    "answer": "Pathos",
+    "explanation": "Section I(4) gives the options pity, panic, pathos, pride; pathos is the deep sorrow/emotion evoked by the longing."
+  },
+  {
+    "question": "Which of the following ideas does NOT support the theme of 'The Flower-School'?",
+    "options": [
+      "Imagination of a flower school",
+      "Appreciation of nature",
+      "Longing for the mother",
+      "Lauding the schoolmaster"
+    ],
+    "answer": "Lauding the schoolmaster",
+    "explanation": "The poem presents a strict schoolmaster who punishes children, not one who is praised/lauded."
+  },
+  {
+    "question": "Which idea from Section I(3) IS a major theme of 'The Flower-School'?",
+    "options": [
+      "Longing for the mother",
+      "Praise of God",
+      "Lauding the schoolmaster",
+      "Love for wildlife"
+    ],
+    "answer": "Longing for the mother",
+    "explanation": "The poem strongly features appreciation of nature, imagination of a flower school, dislike for strict schooling, and longing for the mother."
+  },
+  {
+    "question": "Why does the speaker think the flowers are in a hurry to leave the earth?",
+    "options": [
+      "They want to find shade",
+      "They want to reach their mother in the sky",
+      "They fear the gardener",
+      "They are hungry"
+    ],
+    "answer": "They want to reach their mother in the sky",
+    "explanation": "Their home is in the sky where the stars are, and their mother lives there."
+  },
+  {
+    "question": "Which two words in the poem describe the wind?",
+    "options": [
+      "Hot and dry",
+      "Cold and silent",
+      "Moist and wild",
+      "Soft and gentle"
+    ],
+    "answer": "Moist and wild",
+    "explanation": "The poem mentions 'the moist east wind' and 'the wild wind'."
+  },
+  {
+    "question": "What is the colour of the dresses mentioned in the poem?",
+    "options": [
+      "Red, green and blue",
+      "Purple and orange",
+      "Black and white",
+      "Pink, yellow and white"
+    ],
+    "answer": "Pink, yellow and white",
+    "explanation": "The flower children rush out in dresses of pink and yellow and white."
+  },
+  {
+    "question": "In the Role-play dialogue (Section J-1), which two characters speak to each other?",
+    "options": [
+      "Small Boy and Flower Child",
+      "Teacher and Poet",
+      "Wind and Cloud",
+      "Mother and Master"
+    ],
+    "answer": "Small Boy and Flower Child",
+    "explanation": "Section J(1) instructs students to play the roles of 'Small Boy' and 'Flower Child'."
+  },
+  {
+    "question": "In the Role-play dialogue, what does the Flower Child say when asked if anybody disturbs them at school?",
+    "options": [
+      "Yes, the wind disturbs us.",
+      "No, not at all. We do our lessons with doors shut.",
+      "Only on Sundays.",
+      "Yes, the birds sing loudly."
+    ],
+    "answer": "No, not at all. We do our lessons with doors shut.",
+    "explanation": "The Flower Child replies: 'No, not at all. We do our lessons with doors shut.'"
+  },
+  {
+    "question": "In the Role-play dialogue, what does the Flower Child say about their master?",
+    "options": [
+      "He's very lazy.",
+      "He's very funny.",
+      "He's very strict.",
+      "He never comes to school."
+    ],
+    "answer": "He's very strict.",
+    "explanation": "The Flower Child answers: 'He's very strict. He makes us stand in a corner when we play before the school is over.'"
+  },
+  {
+    "question": "In the Role-play dialogue, what does the Small Boy say at the very end?",
+    "options": [
+      "I don't like rain.",
+      "I want to go to school too.",
+      "Goodbye forever.",
+      "Oh really? My mother also lives there."
+    ],
+    "answer": "Oh really? My mother also lives there.",
+    "explanation": "When the Flower Child says its mother lives in the sky, the Small Boy replies: 'Oh really? My mother also lives there.'"
+  },
+  {
+    "question": "Correct the error in: 'When the storm clouds rumble on the earth, June showers come down.'",
+    "options": [
+      "in the sky",
+      "underground",
+      "in the sea",
+      "on the hill"
+    ],
+    "answer": "in the sky",
+    "explanation": "According to Section J(2)(i) and the poem, storm clouds rumble 'in the sky', not on the earth."
+  },
+  {
+    "question": "Correct the error in: 'The moist west wind comes marching over the heath.'",
+    "options": [
+      "north wind",
+      "east wind",
+      "south wind",
+      "dry wind"
+    ],
+    "answer": "east wind",
+    "explanation": "According to Section J(2)(ii) and the poem, it is the moist 'east wind', not the west wind."
+  },
+  {
+    "question": "Correct the error in: 'The wind blows the bagpipes among the pine trees.'",
+    "options": [
+      "banyan trees",
+      "palm trees",
+      "bamboos",
+      "mango trees"
+    ],
+    "answer": "bamboos",
+    "explanation": "According to Section J(2)(iii), the wind blows its bagpipes among the 'bamboos', not pine trees."
+  },
+  {
+    "question": "Correct the error in: 'The crowds of flowers dance upon the bamboos in a very excited way.'",
+    "options": [
+      "rocks",
+      "clouds",
+      "branches",
+      "grass"
+    ],
+    "answer": "grass",
+    "explanation": "According to Section J(2)(iv), the flowers dance upon the 'grass', not the bamboos."
+  },
+  {
+    "question": "Correct the error in: 'The flowers go to school on the top of a hill.'",
+    "options": [
+      "underground",
+      "near a river",
+      "in the sky",
+      "in the forest"
+    ],
+    "answer": "underground",
+    "explanation": "According to Section J(2)(v), the flowers go to school 'underground', not on top of a hill."
+  },
+  {
+    "question": "Correct the error in: 'The flower children do their lessons with their classroom doors open.'",
+    "options": [
+      "broken",
+      "shut",
+      "painted",
+      "locked with chains"
+    ],
+    "answer": "shut",
+    "explanation": "According to Section J(2)(vi), they do their lessons with doors 'shut', not open."
+  },
+  {
+    "question": "Correct the error in: 'Their teacher makes them stand under a tree.'",
+    "options": [
+      "in the rain",
+      "on a chair",
+      "in a corner",
+      "outside the gate"
+    ],
+    "answer": "in a corner",
+    "explanation": "According to Section J(2)(vii), their master makes them stand 'in a corner', not under a tree."
+  },
+  {
+    "question": "Correct the error in: 'They have their holidays at the advent of summer.'",
+    "options": [
+      "in autumn",
+      "in winter",
+      "during exams",
+      "when the rains come"
+    ],
+    "answer": "when the rains come",
+    "explanation": "According to Section J(2)(viii), they have their holidays 'when the rains come', not at the advent of summer."
+  },
+  {
+    "question": "Correct the error in: 'Their home is in the sea.'",
+    "options": [
+      "in the sky",
+      "in the bamboo grove",
+      "underground",
+      "in the heath"
+    ],
+    "answer": "in the sky",
+    "explanation": "According to Section J(2)(ix), their home is 'in the sky', not in the sea."
+  },
+  {
+    "question": "Correct the error in: 'The flowers are eager to go to their school.'",
+    "options": [
+      "to the river",
+      "to their home in the sky",
+      "to the forest",
+      "to the market"
+    ],
+    "answer": "to their home in the sky",
+    "explanation": "According to Section J(2)(x), the flowers are eager to go to their home in the sky (where their mother is)."
+  },
+  {
+    "question": "Fill in the blank from the poem summary: 'After the first shower of June, when the _____ wind approaches...'",
+    "options": [
+      "north",
+      "cold",
+      "east",
+      "west"
+    ],
+    "answer": "east",
+    "explanation": "The summary in Section J(3) begins: 'when the east wind approaches blowing its bagpipes...'."
+  },
+  {
+    "question": "Fill in the blank from the summary: '...blowing its _____ to herald the advance of rain.'",
+    "options": [
+      "horns",
+      "drums",
+      "flutes",
+      "bagpipes"
+    ],
+    "answer": "bagpipes",
+    "explanation": "The word from the Help Box is 'bagpipes'."
+  },
+  {
+    "question": "Fill in the blank from the summary: '...to herald the advance of _____.'",
+    "options": [
+      "rain",
+      "sunshine",
+      "autumn",
+      "snow"
+    ],
+    "answer": "rain",
+    "explanation": "The word from the Help Box is 'rain'."
+  },
+  {
+    "question": "Fill in the blank from the summary: 'the _____ bloom and dance upon the grass.'",
+    "options": [
+      "leaves",
+      "flowers",
+      "stars",
+      "clouds"
+    ],
+    "answer": "flowers",
+    "explanation": "The word from the Help Box is 'flowers'."
+  },
+  {
+    "question": "Fill in the blank from the summary: '...bloom and _____ upon the grass in great happiness.'",
+    "options": [
+      "sleep",
+      "sit",
+      "dance",
+      "cry"
+    ],
+    "answer": "dance",
+    "explanation": "The word from the Help Box is 'dance'."
+  },
+  {
+    "question": "Fill in the blank from the summary: '...in _____ happiness.'",
+    "options": [
+      "little",
+      "quiet",
+      "sad",
+      "great"
+    ],
+    "answer": "great",
+    "explanation": "The word from the Help Box is 'great'."
+  },
+  {
+    "question": "Fill in the blank from the summary: 'the flowers go to a school _____ and learn their lesson.'",
+    "options": [
+      "underground",
+      "by the sea",
+      "on the hill",
+      "in the sky"
+    ],
+    "answer": "underground",
+    "explanation": "The word from the Help Box is 'underground'."
+  },
+  {
+    "question": "Fill in the blank from the summary: 'The sky is their home towards which they raise their _____.'",
+    "options": [
+      "books",
+      "arms",
+      "legs",
+      "eyes"
+    ],
+    "answer": "arms",
+    "explanation": "The word from the Help Box is 'arms'."
+  },
+  {
+    "question": "Fill in the blank from the summary: '...because their _____ lives there.'",
+    "options": [
+      "friend",
+      "poet",
+      "mother",
+      "master"
+    ],
+    "answer": "mother",
+    "explanation": "The word from the Help Box is 'mother'."
+  },
+  {
+    "question": "Fill in the blank from the summary: '...and they are always in a _____ to go home.'",
+    "options": [
+      "corner",
+      "dream",
+      "storm",
+      "hurry"
+    ],
+    "answer": "hurry",
+    "explanation": "The word from the Help Box is 'hurry'."
+  },
+  {
+    "question": "Fill in the blank: 'When storm-clouds rumble _____ the sky.'",
+    "options": [
+      "in",
+      "by",
+      "on",
+      "at"
+    ],
+    "answer": "in",
+    "explanation": "The poem says: 'When storm-clouds rumble in the sky'."
+  },
+  {
+    "question": "Fill in the blank: 'The moist east wind comes marching _____ the heath.'",
+    "options": [
+      "into",
+      "over",
+      "under",
+      "between"
+    ],
+    "answer": "over",
+    "explanation": "The poem says: 'comes marching over the heath'."
+  },
+  {
+    "question": "Fill in the blank: 'to blow its bagpipes _____ the bamboos.'",
+    "options": [
+      "with",
+      "under",
+      "among",
+      "above"
+    ],
+    "answer": "among",
+    "explanation": "The poem says: 'to blow its bagpipes among the bamboos.'"
+  },
+  {
+    "question": "Fill in the blank: 'Then crowds of flowers come out _____ a sudden.'",
+    "options": [
+      "at",
+      "for",
+      "in",
+      "of"
+    ],
+    "answer": "of",
+    "explanation": "The exact phrase in the poem is 'of a sudden'."
+  },
+  {
+    "question": "Fill in the blank: 'and dance _____ the grass in wild glee.'",
+    "options": [
+      "upon",
+      "inside",
+      "under",
+      "against"
+    ],
+    "answer": "upon",
+    "explanation": "The poem says: 'and dance upon the grass in wild glee.'"
+  },
+  {
+    "question": "Fill in the blank: 'They do their lessons _____ doors shut.'",
+    "options": [
+      "on",
+      "with",
+      "at",
+      "by"
+    ],
+    "answer": "with",
+    "explanation": "The poem reads: 'They do their lessons with doors shut.'"
+  },
+  {
+    "question": "Fill in the blank: 'their master makes them stand _____ a corner.'",
+    "options": [
+      "by",
+      "on",
+      "in",
+      "at"
+    ],
+    "answer": "in",
+    "explanation": "The poem states: 'their master makes them stand in a corner.'"
+  },
+  {
+    "question": "Fill in the blank: 'Branches clash together _____ the forest.'",
+    "options": [
+      "to",
+      "on",
+      "at",
+      "in"
+    ],
+    "answer": "in",
+    "explanation": "The poem reads: 'Branches clash together in the forest'."
+  },
+  {
+    "question": "Fill in the blank: 'and the leaves rustle _____ the wild wind.'",
+    "options": [
+      "in",
+      "by",
+      "from",
+      "on"
+    ],
+    "answer": "in",
+    "explanation": "The poem says: 'and the leaves rustle in the wild wind'."
+  },
+  {
+    "question": "Fill in the blank: 'the flower children rush out in dresses _____ pink and yellow and white.'",
+    "options": [
+      "at",
+      "of",
+      "in",
+      "with"
+    ],
+    "answer": "of",
+    "explanation": "The poem reads: 'in dresses of pink and yellow and white.'"
+  },
+  {
+    "question": "Fill in the blank: 'Don't you know why they are in such a _____?'",
+    "options": [
+      "storm",
+      "lesson",
+      "hurry",
+      "corner"
+    ],
+    "answer": "hurry",
+    "explanation": "The line reads: 'Don't you know why they are in such a hurry?'"
+  },
+  {
+    "question": "In the poem, what does 'come out of a sudden' mean?",
+    "options": [
+      "Come out very slowly",
+      "Appear one by one over months",
+      "Never appear",
+      "Appear unexpectedly and quickly"
+    ],
+    "answer": "Appear unexpectedly and quickly",
+    "explanation": "'Of a sudden' means suddenly or unexpectedly."
+  },
+  {
+    "question": "What does 'marching over the heath' suggest about the east wind?",
+    "options": [
+      "It moves steadily and strongly like a soldier",
+      "It sleeps on the grass",
+      "It stays inside a room",
+      "It stops moving"
+    ],
+    "answer": "It moves steadily and strongly like a soldier",
+    "explanation": "The word 'marching' creates a vivid image of steady, forceful movement."
+  },
+  {
+    "question": "Which natural element 'claps its giant hands' in the poem?",
+    "options": [
+      "Flowers",
+      "Thunder-clouds",
+      "Stars",
+      "Bamboos"
+    ],
+    "answer": "Thunder-clouds",
+    "explanation": "The poem says: 'the thunder-clouds clap their giant hands'."
+  },
+  {
+    "question": "Which natural elements 'clash together in the forest'?",
+    "options": [
+      "Clouds",
+      "Flowers",
+      "Branches",
+      "Stars"
+    ],
+    "answer": "Branches",
+    "explanation": "The poem says: 'Branches clash together in the forest'."
+  },
+  {
+    "question": "What happens to the leaves in the wild wind?",
+    "options": [
+      "They march",
+      "They bloom",
+      "They shut doors",
+      "They rustle"
+    ],
+    "answer": "They rustle",
+    "explanation": "The poem reads: 'the leaves rustle in the wild wind'."
+  },
+  {
+    "question": "In the letter-writing prompt (Section J-3-2), where is the Flower School said to be situated?",
+    "options": [
+      "Underground",
+      "In the sky",
+      "In the desert",
+      "On a mountain"
+    ],
+    "answer": "Underground",
+    "explanation": "The prompt begins: 'The school is situated underground.'"
+  },
+  {
+    "question": "Who is the letter in Section J(3)(2) addressed to?",
+    "options": [
+      "Father",
+      "Mother",
+      "Friend",
+      "Teacher"
+    ],
+    "answer": "Mother",
+    "explanation": "The letter begins with 'Dear Mother,' and ends with 'I miss you a lot, Mom.'"
+  },
+  {
+    "question": "What is the opposite of 'moist'?",
+    "options": [
+      "Wet",
+      "Soft",
+      "Dry",
+      "Damp"
+    ],
+    "answer": "Dry",
+    "explanation": "'Moist' means slightly wet; its opposite is 'dry'."
+  },
+  {
+    "question": "What is the opposite of 'shut'?",
+    "options": [
+      "Tight",
+      "Locked",
+      "Closed",
+      "Open"
+    ],
+    "answer": "Open",
+    "explanation": "The opposite of 'shut' is 'open'."
+  },
+  {
+    "question": "What is the opposite of 'wild' as in 'wild glee'?",
+    "options": [
+      "Calm",
+      "Excited",
+      "Loud",
+      "Fierce"
+    ],
+    "answer": "Calm",
+    "explanation": "The opposite of 'wild' is 'calm' or gentle."
+  },
+  {
+    "question": "What is the opposite of 'giant'?",
+    "options": [
+      "Big",
+      "Tiny",
+      "Huge",
+      "Large"
+    ],
+    "answer": "Tiny",
+    "explanation": "'Giant' means very large; its opposite is 'tiny' or small."
+  },
+  {
+    "question": "What is the opposite of 'strict'?",
+    "options": [
+      "Harsh",
+      "Firm",
+      "Lenient",
+      "Stern"
+    ],
+    "answer": "Lenient",
+    "explanation": "Question H(13) explicitly contrasts 'strict' with 'lenient'."
+  },
+  {
+    "question": "What is the opposite of 'eager'?",
+    "options": [
+      "Anxious",
+      "Ready",
+      "Keen",
+      "Reluctant"
+    ],
+    "answer": "Reluctant",
+    "explanation": "'Reluctant' (unwilling) is the opposite of 'eager'."
+  },
+  {
+    "question": "What is the opposite of 'hurry'?",
+    "options": [
+      "Delay",
+      "Speed",
+      "Haste",
+      "Rush"
+    ],
+    "answer": "Delay",
+    "explanation": "The opposite of 'hurry' is 'delay' or slowness."
+  },
+  {
+    "question": "What is the opposite of 'before'?",
+    "options": [
+      "Prior",
+      "After",
+      "Soon",
+      "Early"
+    ],
+    "answer": "After",
+    "explanation": "The opposite of 'before' is 'after'."
+  },
+  {
+    "question": "What is the opposite of 'underground'?",
+    "options": [
+      "Deep",
+      "Below",
+      "Above ground",
+      "Beneath"
+    ],
+    "answer": "Above ground",
+    "explanation": "The opposite of 'underground' is 'above ground'."
+  },
+  {
+    "question": "What is the opposite of 'deceased'?",
+    "options": [
+      "Late",
+      "Dead",
+      "Departed",
+      "Living"
+    ],
+    "answer": "Living",
+    "explanation": "'Deceased' means dead; its opposite is 'living'."
+  },
+  {
+    "question": "What is the opposite of 'beautiful'?",
+    "options": [
+      "Ugly",
+      "Attractive",
+      "Lovely",
+      "Pretty"
+    ],
+    "answer": "Ugly",
+    "explanation": "The opposite of 'beautiful' is 'ugly'."
+  },
+  {
+    "question": "What is the opposite of 'freedom'?",
+    "options": [
+      "Joy",
+      "Restriction",
+      "Independence",
+      "Liberty"
+    ],
+    "answer": "Restriction",
+    "explanation": "The Lead-in contrasts 'full freedom' with 'some restrictions'."
+  },
+  {
+    "question": "What is a synonym of 'glee'?",
+    "options": [
+      "Anger",
+      "Sorrow",
+      "Joy",
+      "Fear"
+    ],
+    "answer": "Joy",
+    "explanation": "'Glee' means great delight or 'joy'."
+  },
+  {
+    "question": "What is a synonym of 'eager'?",
+    "options": [
+      "Tired",
+      "Lazy",
+      "Bored",
+      "Keen"
+    ],
+    "answer": "Keen",
+    "explanation": "'Eager' means very keen or enthusiastic."
+  },
+  {
+    "question": "What is a synonym of 'hurry'?",
+    "options": [
+      "Rush",
+      "Rest",
+      "Wait",
+      "Pause"
+    ],
+    "answer": "Rush",
+    "explanation": "'In a hurry' means in a 'rush'."
+  },
+  {
+    "question": "What is a synonym of 'fragrance'?",
+    "options": [
+      "Loud sound",
+      "Sweet smell",
+      "Bright colour",
+      "Rough surface"
+    ],
+    "answer": "Sweet smell",
+    "explanation": "'Fragrance' means a pleasant or sweet smell."
+  },
+  {
+    "question": "What is a synonym of 'master' in the poem?",
+    "options": [
+      "Student",
+      "Gardener",
+      "Teacher",
+      "Neighbour"
+    ],
+    "answer": "Teacher",
+    "explanation": "The glossary defines 'master' as 'here, the teacher'."
+  },
+  {
+    "question": "What is a synonym of 'enchanted'?",
+    "options": [
+      "Frightened",
+      "Annoyed",
+      "Bored",
+      "Delighted"
+    ],
+    "answer": "Delighted",
+    "explanation": "'He was enchanted by nature' means nature greatly delighted or charmed him."
+  },
+  {
+    "question": "What is a synonym of 'inculcated'?",
+    "options": [
+      "Instilled",
+      "Removed",
+      "Forgot",
+      "Erased"
+    ],
+    "answer": "Instilled",
+    "explanation": "'Inculcated a sense of freedom' means instilled or taught that feeling."
+  },
+  {
+    "question": "What is a synonym of 'herald' in the summary?",
+    "options": [
+      "Destroy",
+      "Announce",
+      "Stop",
+      "Hide"
+    ],
+    "answer": "Announce",
+    "explanation": "'To herald the advance of rain' means to announce its coming."
+  },
+  {
+    "question": "What is a synonym of 'deceased'?",
+    "options": [
+      "Young",
+      "Happy",
+      "Dead",
+      "Alive"
+    ],
+    "answer": "Dead",
+    "explanation": "'Deceased mother' refers to the poet's late/dead mother."
+  },
+  {
+    "question": "What is a synonym of 'pathos'?",
+    "options": [
+      "Sudden panic",
+      "Great pride",
+      "Wild joy",
+      "Deep sadness or pity"
+    ],
+    "answer": "Deep sadness or pity",
+    "explanation": "'Pathos' is a quality that evokes deep sorrow or compassion."
+  },
+  {
+    "question": "What is the plural form of 'bamboo'?",
+    "options": [
+      "bamboos",
+      "bambos",
+      "bambooes",
+      "bambis"
+    ],
+    "answer": "bamboos",
+    "explanation": "The poem uses the plural 'bamboos'."
+  },
+  {
+    "question": "What is the plural form of 'branch'?",
+    "options": [
+      "branche",
+      "branches",
+      "branchs",
+      "branchies"
+    ],
+    "answer": "branches",
+    "explanation": "The poem uses 'branches': 'Branches clash together in the forest'."
+  },
+  {
+    "question": "What is the plural form of 'leaf'?",
+    "options": [
+      "leafs",
+      "leavs",
+      "leaves",
+      "leafes"
+    ],
+    "answer": "leaves",
+    "explanation": "The poem uses 'leaves': 'and the leaves rustle'."
+  },
+  {
+    "question": "What is the plural form of 'dress'?",
+    "options": [
+      "dressies",
+      "dresss",
+      "dreses",
+      "dresses"
+    ],
+    "answer": "dresses",
+    "explanation": "The poem uses 'dresses': 'in dresses of pink and yellow and white'."
+  },
+  {
+    "question": "What is the plural form of 'holiday'?",
+    "options": [
+      "holidays",
+      "holidaies",
+      "holidayes",
+      "holidies"
+    ],
+    "answer": "holidays",
+    "explanation": "The poem uses 'holidays': 'When the rains come they have their holidays.'"
+  },
+  {
+    "question": "What is the plural form of 'child'?",
+    "options": [
+      "childes",
+      "children",
+      "childrens",
+      "childs"
+    ],
+    "answer": "children",
+    "explanation": "The poem uses 'flower children'."
+  },
+  {
+    "question": "What is the plural form of 'star'?",
+    "options": [
+      "staries",
+      "stares",
+      "stars",
+      "starrs"
+    ],
+    "answer": "stars",
+    "explanation": "The poem says: 'where the stars are.'"
+  },
+  {
+    "question": "What is the plural form of 'shower'?",
+    "options": [
+      "showeries",
+      "showerss",
+      "showeres",
+      "showers"
+    ],
+    "answer": "showers",
+    "explanation": "The poem says: 'June showers come down.'"
+  },
+  {
+    "question": "What is the plural form of 'crowd'?",
+    "options": [
+      "crowds",
+      "crowdes",
+      "crowdies",
+      "crowdss"
+    ],
+    "answer": "crowds",
+    "explanation": "The poem says: 'crowds of flowers'."
+  },
+  {
+    "question": "What is the plural form of 'lesson'?",
+    "options": [
+      "lessonss",
+      "lessons",
+      "lessonies",
+      "lessones"
+    ],
+    "answer": "lessons",
+    "explanation": "The poem says: 'They do their lessons with doors shut.'"
+  },
+  {
+    "question": "What is the past tense of 'come'?",
+    "options": [
+      "coming",
+      "comes",
+      "came",
+      "comed"
+    ],
+    "answer": "came",
+    "explanation": "The past tense of 'come' is 'came'."
+  },
+  {
+    "question": "What is the past tense of 'blow'?",
+    "options": [
+      "blowing",
+      "blown",
+      "blowed",
+      "blew"
+    ],
+    "answer": "blew",
+    "explanation": "The past tense of 'blow' is 'blew'."
+  },
+  {
+    "question": "What is the past tense of 'stand'?",
+    "options": [
+      "stood",
+      "standing",
+      "stands",
+      "standed"
+    ],
+    "answer": "stood",
+    "explanation": "The past tense of 'stand' is 'stood'."
+  },
+  {
+    "question": "What is the past tense of 'make'?",
+    "options": [
+      "maked",
+      "made",
+      "making",
+      "makes"
+    ],
+    "answer": "made",
+    "explanation": "The past tense of 'make' is 'made'."
+  },
+  {
+    "question": "What is the past tense of 'think'?",
+    "options": [
+      "thinked",
+      "thinks",
+      "thought",
+      "thinking"
+    ],
+    "answer": "thought",
+    "explanation": "The past tense of 'think' is 'thought'."
+  },
+  {
+    "question": "What is the past tense of 'know'?",
+    "options": [
+      "known",
+      "knowed",
+      "knowing",
+      "knew"
+    ],
+    "answer": "knew",
+    "explanation": "The past tense of 'know' is 'knew'."
+  },
+  {
+    "question": "What is the past tense of 'see'?",
+    "options": [
+      "saw",
+      "seed",
+      "seeing",
+      "seen"
+    ],
+    "answer": "saw",
+    "explanation": "The past tense of 'see' is 'saw'."
+  },
+  {
+    "question": "What is the past tense of 'do'?",
+    "options": [
+      "done",
+      "did",
+      "doed",
+      "doing"
+    ],
+    "answer": "did",
+    "explanation": "The past tense of 'do' is 'did'."
+  },
+  {
+    "question": "What is the past tense of 'have'?",
+    "options": [
+      "haved",
+      "having",
+      "had",
+      "has"
+    ],
+    "answer": "had",
+    "explanation": "The past tense of 'have' is 'had'."
+  },
+  {
+    "question": "What is the past tense of 'go'?",
+    "options": [
+      "going",
+      "goed",
+      "gone",
+      "went"
+    ],
+    "answer": "went",
+    "explanation": "The past tense of 'go' is 'went'."
+  },
+  {
+    "question": "What is the '-ing' form of 'dance'?",
+    "options": [
+      "dancing",
+      "danceing",
+      "danccing",
+      "dancyng"
+    ],
+    "answer": "dancing",
+    "explanation": "Drop the final silent 'e' before adding '-ing': dance → dancing."
+  },
+  {
+    "question": "What is the '-ing' form of 'come'?",
+    "options": [
+      "comeing",
+      "coming",
+      "comming",
+      "comyng"
+    ],
+    "answer": "coming",
+    "explanation": "Drop the final 'e': come → coming."
+  },
+  {
+    "question": "What is the '-ing' form of 'raise'?",
+    "options": [
+      "raiseing",
+      "raisyng",
+      "raising",
+      "raissing"
+    ],
+    "answer": "raising",
+    "explanation": "Drop the final 'e': raise → raising."
+  },
+  {
+    "question": "What is the '-ing' form of 'clap'?",
+    "options": [
+      "clappng",
+      "claping",
+      "clapeing",
+      "clapping"
+    ],
+    "answer": "clapping",
+    "explanation": "Double the final consonant 'p': clap → clapping."
+  },
+  {
+    "question": "What is the '-ing' form of 'shut'?",
+    "options": [
+      "shutting",
+      "shuting",
+      "shuteing",
+      "shuttng"
+    ],
+    "answer": "shutting",
+    "explanation": "Double the final consonant 't': shut → shutting."
+  },
+  {
+    "question": "What is the '-ing' form of 'rustle'?",
+    "options": [
+      "rusteling",
+      "rustling",
+      "rustlling",
+      "rustleing"
+    ],
+    "answer": "rustling",
+    "explanation": "Drop the final 'e': rustle → rustling."
+  },
+  {
+    "question": "What is the '-ing' form of 'rumble'?",
+    "options": [
+      "rumbleing",
+      "rumblling",
+      "rumbling",
+      "rumbeling"
+    ],
+    "answer": "rumbling",
+    "explanation": "Drop the final 'e': rumble → rumbling."
+  },
+  {
+    "question": "What is the '-ing' form of 'march'?",
+    "options": [
+      "marchyng",
+      "marcheing",
+      "marchhing",
+      "marching"
+    ],
+    "answer": "marching",
+    "explanation": "Simply add '-ing': march → marching."
+  },
+  {
+    "question": "What is the '-ing' form of 'rush'?",
+    "options": [
+      "rushing",
+      "rusheing",
+      "rushyng",
+      "rushhing"
+    ],
+    "answer": "rushing",
+    "explanation": "Simply add '-ing': rush → rushing."
+  },
+  {
+    "question": "What is the '-ing' form of 'blow'?",
+    "options": [
+      "bloing",
+      "blowing",
+      "bloweing",
+      "blowwing"
+    ],
+    "answer": "blowing",
+    "explanation": "Simply add '-ing': blow → blowing."
+  },
+  {
+    "question": "Which part of speech is 'moist' in 'the moist east wind'?",
+    "options": [
+      "Noun",
+      "Verb",
+      "Adjective",
+      "Adverb"
+    ],
+    "answer": "Adjective",
+    "explanation": "'Moist' describes the noun 'wind', so it is an adjective."
+  },
+  {
+    "question": "Which part of speech is 'underground' in 'go to school underground'?",
+    "options": [
+      "Conjunction",
+      "Preposition",
+      "Pronoun",
+      "Adverb"
+    ],
+    "answer": "Adverb",
+    "explanation": "Here 'underground' modifies the verb 'go' by telling where."
+  },
+  {
+    "question": "Which part of speech is 'wild' in 'wild glee'?",
+    "options": [
+      "Adjective",
+      "Adverb",
+      "Verb",
+      "Noun"
+    ],
+    "answer": "Adjective",
+    "explanation": "'Wild' describes the noun 'glee', so it is an adjective."
+  },
+  {
+    "question": "Which part of speech is 'giant' in 'giant hands'?",
+    "options": [
+      "Adverb",
+      "Adjective",
+      "Pronoun",
+      "Verb"
+    ],
+    "answer": "Adjective",
+    "explanation": "'Giant' describes the noun 'hands', functioning as an adjective."
+  },
+  {
+    "question": "Which part of speech is 'sudden' in 'of a sudden'?",
+    "options": [
+      "Pronoun",
+      "Conjunction",
+      "Noun (in an adverbial phrase)",
+      "Verb"
+    ],
+    "answer": "Noun (in an adverbial phrase)",
+    "explanation": "In the fixed idiom 'of a sudden', 'sudden' follows the article 'a'."
+  },
+  {
+    "question": "Which sentence type is 'Do you know, Mother, their home is in the sky, where the stars are.'?",
+    "options": [
+      "Negative",
+      "Exclamatory",
+      "Imperative",
+      "Interrogative"
+    ],
+    "answer": "Interrogative",
+    "explanation": "It begins with 'Do you know' and asks a question."
+  },
+  {
+    "question": "Which sentence type is 'Haven't you seen how eager they are to get there?'?",
+    "options": [
+      "Negative interrogative",
+      "Imperative",
+      "Declarative",
+      "Exclamatory"
+    ],
+    "answer": "Negative interrogative",
+    "explanation": "It begins with 'Haven't you' and ends with a question mark."
+  },
+  {
+    "question": "Which sentence type is 'Don't you know why they are in such a hurry?'?",
+    "options": [
+      "Positive statement",
+      "Negative interrogative",
+      "Exclamatory",
+      "Imperative"
+    ],
+    "answer": "Negative interrogative",
+    "explanation": "It begins with 'Don't you know' and asks a question."
+  },
+  {
+    "question": "Which sentence type is 'Of course, I can guess to whom they raise their arms;'?",
+    "options": [
+      "Imperative",
+      "Interrogative",
+      "Declarative (Statement)",
+      "Exclamatory"
+    ],
+    "answer": "Declarative (Statement)",
+    "explanation": "It makes a confident statement."
+  },
+  {
+    "question": "What does the phrase 'all the year round' mean in 'About the Poem'?",
+    "options": [
+      "Only in June",
+      "During a storm",
+      "Once a week",
+      "Throughout the entire year"
+    ],
+    "answer": "Throughout the entire year",
+    "explanation": "'All the year round' means during the whole year."
+  },
+  {
+    "question": "What does 'nobody knows where' emphasize about the flowers?",
+    "options": [
+      "They seem to appear mysteriously",
+      "They grow in a known shop",
+      "They are planted in rows",
+      "They come from school buses"
+    ],
+    "answer": "They seem to appear mysteriously",
+    "explanation": "It adds a sense of wonder and magic to the sudden blooming of monsoon flowers."
+  },
+  {
+    "question": "How many times does the speaker directly address 'Mother' in the poem?",
+    "options": [
+      "Four times",
+      "Twice (in stanzas 2 and 4)",
+      "Three times",
+      "Once"
+    ],
+    "answer": "Twice (in stanzas 2 and 4)",
+    "explanation": "He says 'Mother, I really think...' and 'Do you know, Mother...'."
+  },
+  {
+    "question": "How many stanzas are in the poem 'The Flower-School' as printed in the textbook?",
+    "options": [
+      "Six",
+      "Two",
+      "Four",
+      "Eight"
+    ],
+    "answer": "Four",
+    "explanation": "The text is arranged into four distinct stanzas."
+  },
+  {
+    "question": "What happens in nature right before the flowers rush out in dresses of pink, yellow and white?",
+    "options": [
+      "The sun shines brightly in winter",
+      "The river dries up",
+      "Snow falls softly",
+      "Branches clash, leaves rustle, and thunder-clouds clap"
+    ],
+    "answer": "Branches clash, leaves rustle, and thunder-clouds clap",
+    "explanation": "Stanza 3 describes those exact storm-time events heralding the flowers' holidays."
+  },
+  {
+    "question": "Why does the speaker think the flowers are in school underground during the rest of the year?",
+    "options": [
+      "Because they stay hidden beneath the soil until the rains bring them out",
+      "Because he saw their classroom",
+      "Because they told him directly",
+      "Because he read it in a newspaper"
+    ],
+    "answer": "Because they stay hidden beneath the soil until the rains bring them out",
+    "explanation": "In reality, bulbs/seeds stay dormant underground until monsoon rains cause them to sprout and bloom."
+  },
+  {
+    "question": "What is the real-life natural reason behind flowers blooming in June?",
+    "options": [
+      "School holidays",
+      "The arrival of monsoon showers and moisture",
+      "Teachers closing doors",
+      "Stars falling from the sky"
+    ],
+    "answer": "The arrival of monsoon showers and moisture",
+    "explanation": "Monsoon rain provides the water needed for dormant seeds and plants to bloom."
+  },
+  {
+    "question": "Which word in the poem suggests a joyful, energetic celebration by the flowers?",
+    "options": [
+      "Strict master",
+      "Shut doors",
+      "Wild glee",
+      "Stand in a corner"
+    ],
+    "answer": "Wild glee",
+    "explanation": "'Dance upon the grass in wild glee' conveys pure excitement and joy."
+  },
+  {
+    "question": "What is the noun form of 'beautiful'?",
+    "options": [
+      "Beautifully",
+      "Beauteous",
+      "Beautify",
+      "Beauty"
+    ],
+    "answer": "Beauty",
+    "explanation": "The noun form of 'beautiful' is 'beauty'."
+  },
+  {
+    "question": "What is the noun form of 'eager'?",
+    "options": [
+      "Eagerness",
+      "Eagering",
+      "Eagerful",
+      "Eagerly"
+    ],
+    "answer": "Eagerness",
+    "explanation": "The noun form of 'eager' is 'eagerness'."
+  },
+  {
+    "question": "What is the noun form of 'free'?",
+    "options": [
+      "Freely",
+      "Freedom",
+      "Freeing",
+      "Freezer"
+    ],
+    "answer": "Freedom",
+    "explanation": "The noun form used in 'About the Poet' is 'freedom'."
+  },
+  {
+    "question": "What is the noun form of 'appreciate'?",
+    "options": [
+      "Appreciative",
+      "Appreciated",
+      "Appreciation",
+      "Appreciating"
+    ],
+    "answer": "Appreciation",
+    "explanation": "The noun form of 'appreciate' is 'appreciation'."
+  },
+  {
+    "question": "What is the noun form of 'imagine'?",
+    "options": [
+      "Imagining",
+      "Imaginative",
+      "Imaginary",
+      "Imagination"
+    ],
+    "answer": "Imagination",
+    "explanation": "The noun form of 'imagine' is 'imagination'."
+  },
+  {
+    "question": "What is the noun form of 'educate'?",
+    "options": [
+      "Education",
+      "Educated",
+      "Educationist",
+      "Educating"
+    ],
+    "answer": "Education",
+    "explanation": "The noun form of 'educate' is 'education'."
+  },
+  {
+    "question": "What is the noun form of 'strict'?",
+    "options": [
+      "Stricted",
+      "Strictness",
+      "Stricting",
+      "Strictly"
+    ],
+    "answer": "Strictness",
+    "explanation": "The noun form of 'strict' is 'strictness'."
+  },
+  {
+    "question": "What is the noun form of 'happy'?",
+    "options": [
+      "Happily",
+      "Happen",
+      "Happiness",
+      "Unhappy"
+    ],
+    "answer": "Happiness",
+    "explanation": "The noun form used in the summary is 'happiness'."
+  },
+  {
+    "question": "What is the noun form of 'warm'?",
+    "options": [
+      "Warmly",
+      "Warmed",
+      "Warming",
+      "Warmth"
+    ],
+    "answer": "Warmth",
+    "explanation": "The noun form used in 'About the Poem' is 'warmth'."
+  },
+  {
+    "question": "What is the noun form of 'restrict'?",
+    "options": [
+      "Restriction",
+      "Restricting",
+      "Restrictive",
+      "Restricted"
+    ],
+    "answer": "Restriction",
+    "explanation": "The noun form used in the Lead-in is 'restriction' (plural: restrictions)."
+  },
+  {
+    "question": "What is the adjective form of 'nature'?",
+    "options": [
+      "Naturalist",
+      "Natural",
+      "Naturally",
+      "Natures"
+    ],
+    "answer": "Natural",
+    "explanation": "The adjective form of 'nature' is 'natural'."
+  },
+  {
+    "question": "What is the adjective form of 'colour'?",
+    "options": [
+      "Colours",
+      "Colourfully",
+      "Colourful",
+      "Colouring"
+    ],
+    "answer": "Colourful",
+    "explanation": "The adjective form used in the summary is 'colourful'."
+  },
+  {
+    "question": "What is the adjective form of 'excitement'?",
+    "options": [
+      "Excite",
+      "Excites",
+      "Excitingly",
+      "Excited"
+    ],
+    "answer": "Excited",
+    "explanation": "The glossary uses 'excited' ('in a very excited and happy way')."
+  },
+  {
+    "question": "What is the adjective form of 'music'?",
+    "options": [
+      "Musical",
+      "Musically",
+      "Musician",
+      "Musics"
+    ],
+    "answer": "Musical",
+    "explanation": "The glossary describes bagpipes as 'a musical instrument'."
+  },
+  {
+    "question": "What is the adverb form of 'sudden'?",
+    "options": [
+      "Suddenness",
+      "Suddenly",
+      "Suddener",
+      "Suddenest"
+    ],
+    "answer": "Suddenly",
+    "explanation": "Adding '-ly' forms the adverb 'suddenly'."
+  },
+  {
+    "question": "What is the adverb form of 'real'?",
+    "options": [
+      "Realness",
+      "Realise",
+      "Really",
+      "Reality"
+    ],
+    "answer": "Really",
+    "explanation": "The poem uses 'really': 'Mother, I really think...'."
+  },
+  {
+    "question": "What is the adverb form of 'excited'?",
+    "options": [
+      "Excite",
+      "Excitement",
+      "Exciting",
+      "Excitedly"
+    ],
+    "answer": "Excitedly",
+    "explanation": "'About the Poem' uses 'excitedly': 'the speaker is excitedly watching'."
+  },
+  {
+    "question": "What is the adverb form of 'loud'?",
+    "options": [
+      "Aloud / Loudly",
+      "Loudness",
+      "Loudest",
+      "Louder"
+    ],
+    "answer": "Aloud / Loudly",
+    "explanation": "Section B says 'reads the poem aloud'."
+  },
+  {
+    "question": "What is the adverb form of 'silently' derived from?",
+    "options": [
+      "Silence",
+      "Silent",
+      "Silencing",
+      "Silencer"
+    ],
+    "answer": "Silent",
+    "explanation": "Section C says 'Read the poem silently'; 'silently' comes from 'silent'."
+  },
+  {
+    "question": "What is the meaning of 'patriot' used in 'About the Poet'?",
+    "options": [
+      "A person who paints walls",
+      "A person who travels abroad",
+      "A person who loves and defends their country",
+      "A person who teaches maths"
+    ],
+    "answer": "A person who loves and defends their country",
+    "explanation": "Rabindranath Tagore is described as a great poet, painter, and patriot."
+  },
+  {
+    "question": "What is the meaning of 'playwright'?",
+    "options": [
+      "A person who flies planes",
+      "A person who plays music",
+      "A person who repairs roads",
+      "A person who writes plays"
+    ],
+    "answer": "A person who writes plays",
+    "explanation": "A playwright is an author of plays/dramas."
+  }
+]
